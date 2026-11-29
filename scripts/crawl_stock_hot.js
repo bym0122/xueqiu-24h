@@ -108,7 +108,9 @@ if (!targets.length) { console.log("用法: node scripts/crawl_stock_hot.js SH60
         })),
       };
       fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
-      console.log(JSON.stringify({ ticker, file, stop: v.stop, fetched: v.fetched, today_total: v.today.length, hot: hot.length }));
+      const trunc = hot.filter((x) => /…$|\.\.\.$/.test(String(x.text).trim())).length;
+      console.log(JSON.stringify({ ticker, file, stop: v.stop, fetched: v.fetched, today_total: v.today.length, hot: hot.length, truncated: trunc }));
+      if (trunc > 0) console.error(`⚠️ ${ticker}: ${trunc} 条高赞正文被列表接口截断（~150字摘要），收尾必须跑 fill_full_text.js`);
       await new Promise((s) => setTimeout(s, 1000));
     }
   } finally { ws.close(); }

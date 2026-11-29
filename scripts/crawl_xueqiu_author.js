@@ -100,7 +100,9 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
         } catch (e) { console.error("[warn] 合并失败: " + e.message); }
       }
       fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
-      console.log(JSON.stringify({ uid, file, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count }));
+      const trunc = rec.posts.filter((x) => /…$|\.\.\.$/.test(String(x.text).trim())).length;
+      console.log(JSON.stringify({ uid, file, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count, truncated: trunc }));
+      if (trunc > 0) console.error(`⚠️ ${uid}: ${trunc} 条正文被截断（~150字摘要），收尾必须跑 fill_full_text.js`);
       await new Promise((s) => setTimeout(s, 1000));
     }
   } finally { ws.close(); }
