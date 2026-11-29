@@ -64,6 +64,14 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
   await new Promise((r) => (ws.onopen = r));
 
   try {
+    // 页签可能停在别的域（查完微博登录态后常见），相对路径 fetch 会拿到 0 条
+    const host = await send("Runtime.evaluate", { expression: "location.host", returnByValue: true });
+    if (!host || !host.result || !String(host.result.value).includes("xueqiu")) {
+      await send("Page.enable");
+      await send("Page.navigate", { url: "https://xueqiu.com/" });
+      await new Promise((r) => setTimeout(r, 3000));
+      console.log("[nav] 页签不在雪球域，已跳回 https://xueqiu.com/");
+    }
     const { expression } = {
       expression: `(async () => {
         const TODAY = ${JSON.stringify(today)};

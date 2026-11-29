@@ -1,0 +1,25 @@
+{
+  "user_id": "1910783512",
+  "profile_url": "https://xueqiu.com/u/1910783512",
+  "window": "today",
+  "posts": [
+    {
+      "id": "419087187",
+      "created_at": "2026-11-29T04:22:54.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/419087187",
+      "text": "绝大部分人不了解9.24的背景，自然就也就无法了解11.27的背景。成不成功另说，但你如果连背景都无法看透，自然就属瞎猜。继续下潜。",
+      "likes": 74,
+      "comments": 14,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null
+    }
+  ],
+  "crawled_at_beijing": "2026-11-29T11:00:30.883Z",
+  "crawled_date": "2026-11-29",
+  "deep": false,
+  "post_count": 1,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday"
+}

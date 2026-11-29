@@ -1,0 +1,98 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/11/29 19:00:54",
+  "crawled_date": "2026-11-29",
+  "harvested": 12,
+  "in24h": 7,
+  "login_wall": false,
+  "post_count": 7,
+  "posts": [
+    {
+      "id": "5370665382711098",
+      "created_at": "2026-11-29T10:57:52.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtEkqbnho",
+      "text": "#公考生为挤掉对手虚假报名700多次#\n只要有个人身份数据，ai一键报名一下子增加几百几千个报名人数不再话下。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 1,
+      "pics": []
+    },
+    {
+      "id": "5370633854124171",
+      "created_at": "2026-11-29T08:52:34.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/RtDvzhiST",
+      "text": "她们想要的是特权，不是女权。//@蘸盐:西方和国内都能见到一种论调，把黑罩袍洗成“女性自己的自主选择”//@Claudex:女权是最不可能对沙漠教哈气的不管是国内还是国外//@蘸盐:只能说右边想多了。有沙特公共投资基金（PIF）、阿联酋主权基金、卡塔尔政府捐赠、海湾合作委员会（GCC）专...全文",
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 0,
+      "attitudes": 4,
+      "pics": []
+    },
+    {
+      "id": "5370584368419804",
+      "created_at": "2026-11-29T05:35:57.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/RtCdKzkni",
+      "text": "这都能洗？果然是鹅媒",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 4,
+      "pics": []
+    },
+    {
+      "id": "5370535397557098",
+      "created_at": "2026-11-29T02:21:21.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtAWLvHWG",
+      "text": "#沪深交易所系列指数迎来重大调整#\n全民接盘科技，不割完最后一颗韭菜不罢休了。",
+      "source": "iPhone 16",
+      "reposts": 4,
+      "comments": 8,
+      "attitudes": 55,
+      "pics": []
+    },
+    {
+      "id": "5370527947426503",
+      "created_at": "2026-11-29T01:51:45.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtAKKv9Yj",
+      "text": "#证监会查处南京路宝宝总编造误导信息#\n罚酒三杯，批评教育。\n九阳豆浆为何不查？账户都实名制的，谁跑得掉啊？万一后面十几个跌停，谁来背锅？",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 25,
+      "pics": []
+    },
+    {
+      "id": "5370527023891597",
+      "created_at": "2026-11-29T01:48:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtAJggknH",
+      "text": "#网约车大会司机发言太震撼#\n以后都普及自动驾驶，网约车司机生存空间会被大幅度压缩。\n我们需要扩展上下游产业链提供更多的就业岗位，提高劳动者收入，而不是一味的降本。",
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 1,
+      "attitudes": 17,
+      "pics": []
+    },
+    {
+      "id": "5370526139682240",
+      "created_at": "2026-11-29T01:44:34.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtAHPECNa",
+      "text": "#39岁梅西全年50场41球21助#\n当之无愧的足坛第一人，第三代球王。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 9,
+      "pics": []
+    }
+  ]
+}

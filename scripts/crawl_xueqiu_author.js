@@ -22,6 +22,14 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
   ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id && pend.has(m.id)) { pend.get(m.id)(m.result); pend.delete(m.id); } };
   await new Promise((r) => (ws.onopen = r));
   try {
+    // 页签可能停在别的域（比如查完微博登录态），相对路径 fetch 会打到错误域 → 必然 0 条
+    const host = await send("Runtime.evaluate", { expression: "location.host", returnByValue: true });
+    if (!host || !host.result || !String(host.result.value).includes("xueqiu")) {
+      await send("Page.enable");
+      await send("Page.navigate", { url: "https://xueqiu.com/" });
+      await new Promise((r) => setTimeout(r, 3000));
+      console.log("[nav] 页签不在雪球域，已跳回 https://xueqiu.com/");
+    }
     for (const uid of uids) {
       const expression = `(async () => {
         const DAY_START = ${DAY_START};
