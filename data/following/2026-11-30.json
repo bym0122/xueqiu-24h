@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-30",
+  "window": "today",
+  "source": "xueqiu-home-timeline-cdp",
+  "min_like": 10,
+  "crawled_at_beijing": "2026/11/30 03:16:27",
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "fetched_total": 16,
+  "today_total": 10,
+  "hot_total": 2,
+  "posts": [
+    {
+      "id": "419123387",
+      "url": "https://xueqiu.com/4111857140/419123387",
+      "author": "山行",
+      "author_id": 4111857140,
+      "created_at": "2026-11-29T17:20:44.000Z",
+      "created_at_bj": "2026/11/30 01:20:44",
+      "like_count": 20,
+      "reply_count": 0,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "retweet_from": null,
+      "text": "真是一个蛤蟆一个蟾蜍",
+      "time_before": "今天 01:20"
+    },
+    {
+      "id": "419122185",
+      "url": "https://xueqiu.com/9598793634/419122185",
+      "author": "陈达美股投资",
+      "author_id": 9598793634,
+      "created_at": "2026-11-29T16:15:39.000Z",
+      "created_at_bj": "2026/11/30 00:15:39",
+      "like_count": 20,
+      "reply_count": 12,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "retweet_from": "陈达美股投资",
+      "text": "哎呀我说的C7的意思是一年现金流7位数 是cashflow不是cash。C是增量A是存量。",
+      "time_before": "今天 00:15"
+    }
+  ],
+  "first_crawled_at": "2026/11/30 03:16:27"
+}

@@ -1,0 +1,12 @@
+{
+  "ticker": "SZ000933",
+  "name": "神火股份",
+  "date": "2026-11-30",
+  "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
+  "stop_reason": "reached-yesterday",
+  "today_total": 1,
+  "hot_count": 0,
+  "min_like": 10,
+  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "hot": []
+}
