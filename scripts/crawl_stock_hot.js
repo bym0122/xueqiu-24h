@@ -29,6 +29,7 @@ if (!targets.length && !ONLY_POST) { console.log("用法: node scripts/crawl_sto
 
 async function fetchReplies(send, postId, maxPages) {
   const expression = `(async () => {
+    const MIN_LIKE = ${MIN_LIKE};
     const out = new Map();
     const clean = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
     const push = (c, parent) => {
@@ -49,7 +50,8 @@ async function fetchReplies(send, postId, maxPages) {
     };
     let max = '-1', pages = 0, stop = 'max-pages', total = null;
     for (let p = 1; p <= ${maxPages}; p++) {
-      const u = '/statuses/v3/comments.json?id=' + ${JSON.stringify(String(postId))} + '&count=20&page=' + p + '&max_id=' + max;
+      // type=4 = 最热（服务端按点赞降序，实测 size=20 真的给 20 条）
+      const u = '/statuses/v3/comments.json?id=' + ${JSON.stringify(String(postId))} + '&type=4&size=20&max_id=' + max;
       let j = null;
       for (let t = 0; t < 3; t++) {
         const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
@@ -61,11 +63,18 @@ async function fetchReplies(send, postId, maxPages) {
       pages++;
       if (j.comment_tl_count != null) total = j.comment_tl_count;
       const list = j.comments || [];
+      let lowestLike = Infinity, maxChildLike = 0;
       for (const c of list) {
         push(c, '');
-        for (const ch of (c.child_comments || [])) push(ch, (c.user && c.user.screen_name) || '');
+        lowestLike = Math.min(lowestLike, c.like_count || 0);
+        for (const ch of (c.child_comments || [])) {
+          push(ch, (c.user && c.user.screen_name) || '');
+          maxChildLike = Math.max(maxChildLike, ch.like_count || 0);
+        }
       }
       if (!list.length) { stop = 'empty'; break; }
+      // 已经按赞降序，这页最低都不到阈值了，后面只会更低 → 提前收工
+      if (lowestLike <= MIN_LIKE && maxChildLike <= MIN_LIKE) { stop = 'below-threshold'; break; }
       if (j.next_max_id == null || String(j.next_max_id) === '-1') { stop = 'end'; break; }
       max = String(j.next_max_id);
       await new Promise((s) => setTimeout(s, 1200));

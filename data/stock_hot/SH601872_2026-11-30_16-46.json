@@ -1,0 +1,246 @@
+{
+  "ticker": "SH601872",
+  "name": "招商轮船",
+  "date": "2026-11-30",
+  "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
+  "stop_reason": "reached-yesterday",
+  "today_total": 117,
+  "hot_count": 13,
+  "min_like": 10,
+  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "hot": [
+    {
+      "like": 46,
+      "comment": 51,
+      "user": "莫问是谁",
+      "created_at": "2026-11-30T03:35:56.000Z",
+      "date": "2026/11/30 11:35:56",
+      "text": "$招商轮船(SH601872)$ $中远海能(SH600026)$我这个技术菜鸡好像看出来了，最近以及未来几个交易日，应该是筹码整理优化阶段。所以可以大胆做T，大胆在老登小登之间做轮动切换。我从来不反对做T做波段做轮动，不过我自己从来不做，因为我对自己的技术没什么信心。",
+      "link": "https://xueqiu.com/4531216350/419175325",
+      "replies_scanned": 47,
+      "replies_total": 23,
+      "replies_stop": "below-threshold",
+      "replies_hot": [
+        {
+          "id": "430654876",
+          "like": 12,
+          "reply_count": 0,
+          "user": "莫问是谁",
+          "user_id": 4531216350,
+          "created_at": "2026-11-30T06:27:00.000Z",
+          "text": "虽然涨得不多，但我感觉良好，未来可期。",
+          "is_child": true,
+          "reply_to": "大爱仙尊-1999"
+        }
+      ]
+    },
+    {
+      "like": 35,
+      "comment": 54,
+      "user": "曾是海控老水手",
+      "created_at": "2026-11-30T02:11:20.000Z",
+      "date": "2026/11/30 10:11:20",
+      "text": "$招商轮船(SH601872)$ $中远海能(SH600026)$ 长期无忧，但KK之前说月中货盘放量，也迟迟没有见到，这也是市场担忧的地方吧，感觉就是薛定谔的猫",
+      "link": "https://xueqiu.com/9252324442/419152323",
+      "replies_scanned": 33,
+      "replies_total": 20,
+      "replies_stop": "end",
+      "replies_hot": [
+        {
+          "id": "430618741",
+          "like": 27,
+          "reply_count": 24,
+          "user": "非飞飞_ng",
+          "user_id": 9162168391,
+          "created_at": "2026-11-30T02:18:14.000Z",
+          "text": "货盘积累到下一波，估计晚半个月，跟集运停船报价差不多吧",
+          "is_child": false,
+          "reply_to": ""
+        },
+        {
+          "id": "430622059",
+          "like": 21,
+          "reply_count": 0,
+          "user": "非飞飞_ng",
+          "user_id": 9162168391,
+          "created_at": "2026-11-30T02:36:41.000Z",
+          "text": "半个月yanbu有条改装的管道要好了。还是那句话，船可以等货，货越产越多。",
+          "is_child": true,
+          "reply_to": "非飞飞_ng"
+        }
+      ]
+    },
+    {
+      "like": 27,
+      "comment": 6,
+      "user": "投机倒把囤积居奇",
+      "created_at": "2026-11-30T03:34:06.000Z",
+      "date": "2026/11/30 11:34:06",
+      "text": "$中远海能(SH600026)$ $招商轮船(SH601872)$ 早割早轻松！外面很精彩，慢走不送！",
+      "link": "https://xueqiu.com/1365314983/419174850",
+      "replies_scanned": 6,
+      "replies_total": 4,
+      "replies_stop": "end",
+      "replies_hot": [
+        {
+          "id": "430639784",
+          "like": 12,
+          "reply_count": 0,
+          "user": "投机倒把囤积居奇",
+          "user_id": 1365314983,
+          "created_at": "2026-11-30T04:31:17.000Z",
+          "text": "能子目前年k落后吊毛船20％，我也是词穷了。只能说这个油运大周期真牛逼",
+          "is_child": true,
+          "reply_to": "祛魅Pro"
+        }
+      ]
+    },
+    {
+      "like": 19,
+      "comment": 1,
+      "user": "风卷红旗过大关",
+      "created_at": "2026-11-30T01:32:08.000Z",
+      "date": "2026/11/30 09:32:08",
+      "text": "油运新周期\n，\n充分博弈出来的运价波动区间下限其实更重要\n，\n这是衡量防守价值的基础\n，\n如果从当前收敛的稳态运价重拾升势\n，\n市场就会深思当前运价支撑背后的深层逻辑逐渐接受高运价的常态化\n，\n并开始交易运价波动区间下限所定义极端便宜的防守与运价上浮阶段的弹性\n。\n\n如果当前的稳态运价被证实是油运新周期的运价波动区间下限\n，\n那么就可以大致预估油运新周期的单季度业绩\n，\n上限：今年四季度\n，\n因为这期间的高运价已经严重限制了长途航线货盘的经济性\n，\n这代表了当前中东局势下博弈的极限\n，\n但是这个靓丽的业绩不会仅出现一个季度\n。\n下限：明年一季度\n，\n前提条件是当前的稳态运价可以止跌回升\n，\n这就意味着博弈的均衡\n。\n\n油轮运价虽然波动非常剧烈\n，\n但是公司业绩的波动幅度会小很多\n，\n这是运价波动中枢的体现\n。\n\n集运市场明年运力过剩的情况更加突出\n，\n全靠市场集中度来控制运力投放以支撑运价\n，\n油运双雄即使按照运价波动区间下限来衡量的业绩\n，\n超过集运巨头也是大概率事件\n。\n\n基于推理的个人预期\n，\n需要时间来证实\n，\n不作投资建议\n。\n\n$招商轮船(SH601872)$ $中远海能(SH600026)$ $中远海能(01138)$",
+      "link": "https://xueqiu.com/2979842247/419139318",
+      "replies_scanned": 1,
+      "replies_total": 1,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 524
+    },
+    {
+      "like": 18,
+      "comment": 8,
+      "user": "股海魔丸",
+      "created_at": "2026-11-30T03:41:19.000Z",
+      "date": "2026/11/30 11:41:19",
+      "text": "$招商轮船(SH601872)$ 等我有钱了，回家上船，等我",
+      "link": "https://xueqiu.com/8967797477/419176635",
+      "replies_scanned": 8,
+      "replies_total": 6,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 16,
+      "comment": 5,
+      "user": "投机倒把囤积居奇",
+      "created_at": "2026-11-30T06:57:41.000Z",
+      "date": "2026/11/30 14:57:41",
+      "text": "$招商轮船(SH601872)$ $中远海能(SH600026)$ 差不多一个月了，纯纯得跟着指数晃荡。没啥抛压了，也没啥出手的。",
+      "link": "https://xueqiu.com/1365314983/419213029",
+      "replies_scanned": 5,
+      "replies_total": 4,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 14,
+      "comment": 3,
+      "user": "怼天怼地怼股价",
+      "created_at": "2026-11-30T07:52:27.000Z",
+      "date": "2026/11/30 15:52:27",
+      "text": "涨跌都是产业链，是不是招商轮船就不能买，不能聊，只要看多就是产业链，那就看多，运价见底，20年大周期，筹码稳定，先看30$招商轮船(SH601872)$ $招商南油(SH601975)$ $中远海能(SH600026)$",
+      "link": "https://xueqiu.com/9014435251/419224508",
+      "replies_scanned": 3,
+      "replies_total": 2,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 13,
+      "comment": 5,
+      "user": "会飞的猪lp",
+      "created_at": "2026-11-30T05:36:36.000Z",
+      "date": "2026/11/30 13:36:36",
+      "text": "$招商轮船(SH601872)$ 吹涨的吹子们别叫了，这就一潭死水，天天吹牛忽悠韭菜进来接盘 ，没吃过屎的就来这里",
+      "link": "https://xueqiu.com/7664796782/419195044",
+      "replies_scanned": 4,
+      "replies_total": 2,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 12,
+      "comment": 1,
+      "user": "一只金猫猫",
+      "created_at": "2026-11-30T05:32:20.000Z",
+      "date": "2026/11/30 13:32:20",
+      "text": "$招商轮船(SH601872)$ 买了油运，这辈子造的孽也算还清了吧",
+      "link": "https://xueqiu.com/2155962733/419194113",
+      "replies_scanned": 1,
+      "replies_total": 1,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 12,
+      "comment": 0,
+      "user": "一键清空轮船",
+      "created_at": "2026-11-30T05:12:11.000Z",
+      "date": "2026/11/30 13:12:11",
+      "text": "$招商轮船(SH601872)$ 忍受不了30%的下跌，就无法享受1%的暴涨",
+      "link": "https://xueqiu.com/6629556543/419189964",
+      "replies_scanned": 0,
+      "replies_total": 0,
+      "replies_stop": "empty",
+      "replies_hot": []
+    },
+    {
+      "like": 12,
+      "comment": 1,
+      "user": "谨慎的金条小宇宙",
+      "created_at": "2026-11-30T04:14:50.000Z",
+      "date": "2026/11/30 12:14:50",
+      "text": "$招商轮船(SH601872)$ 给科技提鞋都不配",
+      "link": "https://xueqiu.com/2626219751/419182114",
+      "replies_scanned": 1,
+      "replies_total": 1,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 11,
+      "comment": 15,
+      "user": "谋定而后动手",
+      "created_at": "2026-11-30T07:36:16.000Z",
+      "date": "2026/11/30 15:36:16",
+      "text": "$招商轮船(SH601872)$ 不看好的走了就行了，走了的这两天抓到了大反弹，我们这些水手也替你们高兴，但是我不理解的就是，走了又回来嘲讽油运，不知道是什么心理，是想显示自己的明智？还是赚了要回来炫耀一下？何必呢？",
+      "link": "https://xueqiu.com/1655629647/419221848",
+      "replies_scanned": 13,
+      "replies_total": 3,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 11,
+      "comment": 30,
+      "user": "管不住手就销户",
+      "created_at": "2026-11-30T07:27:02.000Z",
+      "date": "2026/11/30 15:27:02",
+      "text": "$招商轮船(SH601872)$\n以前三师姐天天说有产业链\n，\n我感觉不太可能\n，\n但最近跌成这样子\n，\n还这么多无脑看多的\n，\n或许真的有产业链\n，\n具体是谁你们自行判断\n，\n发了两个贴想让深套的船友多看看别的机会\n，\n竟然还有信徒来私信嘲讽我\n。\n\n人家老水手这种看的明白的也清了\n，\n不清楚有没有抓到科技反弹\n。\n现在科技股在这里已经成了碰都不能碰的标的\n，\n被深套去别的标的博放量反弹不是人之常情吗？",
+      "link": "https://xueqiu.com/3689477839/419220064",
+      "replies_scanned": 24,
+      "replies_total": 12,
+      "replies_stop": "below-threshold",
+      "replies_hot": [
+        {
+          "id": "430669338",
+          "like": 14,
+          "reply_count": 3,
+          "user": "怼天怼地怼股价",
+          "user_id": 9014435251,
+          "created_at": "2026-11-30T07:52:27.000Z",
+          "text": "涨跌都是产业链，是不是招商轮船就不能买，不能聊，只要看多就是产业链，那就看多，运价见底，20年大周期，筹码稳定，先看30$招商轮船(SH601872)$ $招商南油(SH601975)$ $中远海能(SH600026)$",
+          "is_child": false,
+          "reply_to": ""
+        }
+      ],
+      "text_full": true,
+      "text_len_page": 204
+    }
+  ],
+  "text_filled_at": "2026/11/30 16:48:04"
+}
