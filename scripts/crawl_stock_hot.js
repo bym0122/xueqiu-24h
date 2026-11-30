@@ -14,11 +14,69 @@ const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year
 const hhmm = new Intl.DateTimeFormat("zh-CN", { timeZone: "Asia/Shanghai", hour: "2-digit", minute: "2-digit", hour12: false }).format(now).replace(":", "-");
 const DAY_START = Date.parse(`${today}T00:00:00+08:00`);
 
-const targets = process.argv.slice(2).map((a) => {
+
+// 高赞贴的回复串：只留点赞 > MIN_LIKE 的（含楼中楼 child_comments）
+// 接口 /statuses/v3/comments.json 每页最多给 10 条，用 max_id 往前翻
+const REPLIES_MAX_PAGES = Math.max(1, Number(process.env.REPLIES_MAX_PAGES || 5));
+const ONLY_POST = (process.argv.find((a) => a.startsWith("--only-post=")) || "").split("=")[1] || "";
+
+const targets = process.argv.slice(2).filter((a) => !a.startsWith("--")).map((a) => {
   const [ticker, name] = a.split(":");
   return { ticker, name: name || ticker };
 }).filter((t) => /^[A-Z]{2}\d{6}$/.test(t.ticker));
-if (!targets.length) { console.log("用法: node scripts/crawl_stock_hot.js SH601872:招商轮船 SZ000933:神火股份"); process.exit(1); }
+if (!targets.length && !ONLY_POST) { console.log("用法: node scripts/crawl_stock_hot.js SH601872:招商轮船 SZ000933:神火股份 [--only-post=<帖子URL>]"); process.exit(1); }
+
+
+async function fetchReplies(send, postId, maxPages) {
+  const expression = `(async () => {
+    const out = new Map();
+    const clean = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
+    const push = (c, parent) => {
+      if (!c || c.id == null) return;
+      const k = String(c.id);
+      if (out.has(k)) return;
+      out.set(k, {
+        id: k,
+        like: c.like_count || 0,
+        reply_count: c.reply_count || 0,
+        user: (c.user && c.user.screen_name) || c.reply_screenName || '',
+        user_id: c.user_id || '',
+        created_at: c.created_at ? new Date(c.created_at).toISOString() : '',
+        text: clean(c.text || c.description || ''),
+        is_child: !!parent,
+        reply_to: parent || '',
+      });
+    };
+    let max = '-1', pages = 0, stop = 'max-pages', total = null;
+    for (let p = 1; p <= ${maxPages}; p++) {
+      const u = '/statuses/v3/comments.json?id=' + ${JSON.stringify(String(postId))} + '&count=20&page=' + p + '&max_id=' + max;
+      let j = null;
+      for (let t = 0; t < 3; t++) {
+        const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
+        const txt = await r.text();
+        if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
+        await new Promise((s) => setTimeout(s, [4000, 9000, 18000][t] || 18000));
+      }
+      if (!j) { stop = 'blocked'; break; }
+      pages++;
+      if (j.comment_tl_count != null) total = j.comment_tl_count;
+      const list = j.comments || [];
+      for (const c of list) {
+        push(c, '');
+        for (const ch of (c.child_comments || [])) push(ch, (c.user && c.user.screen_name) || '');
+      }
+      if (!list.length) { stop = 'empty'; break; }
+      if (j.next_max_id == null || String(j.next_max_id) === '-1') { stop = 'end'; break; }
+      max = String(j.next_max_id);
+      await new Promise((s) => setTimeout(s, 1200));
+    }
+    return { ok: true, stop, pages, total, comments: out.size, list: [...out.values()] };
+  })()`;
+  const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+  const v = res && res.result ? res.result.value : null;
+  if (!v || !v.ok) throw new Error("取回复失败: " + JSON.stringify(res).slice(0, 160));
+  return v;
+}
 
 (async () => {
   const list = await (await fetch(`${CDP}/json/list`)).json();
@@ -38,6 +96,17 @@ if (!targets.length) { console.log("用法: node scripts/crawl_stock_hot.js SH60
       await new Promise((r) => setTimeout(r, 3000));
       console.log("[nav] 页签不在雪球域，已跳回 https://xueqiu.com/");
     }
+
+    // --only-post=<帖子URL>：只测这一条帖子的回复串，不动任何文件
+    if (ONLY_POST) {
+      const pid = ONLY_POST.split("/").filter(Boolean).pop();
+      const r = await fetchReplies(send, pid, REPLIES_MAX_PAGES);
+      const hotR = r.list.filter((x) => x.like > MIN_LIKE).sort((a, b) => b.like - a.like);
+      console.log(JSON.stringify({ post: ONLY_POST, post_id: pid, stop: r.stop, pages: r.pages, comments_scanned: r.comments, total: r.total, hot_replies: hotR.length }, null, 2));
+      for (const x of hotR) console.log(`  ${x.like}赞 ${x.user}${x.is_child ? "（楼中楼 回 " + x.reply_to + "）" : ""}: ${x.text.slice(0, 100)}`);
+      return;
+    }
+
     for (const { ticker, name } of targets) {
       const expression = `(async () => {
         const DAY_START = ${DAY_START};
@@ -84,6 +153,27 @@ if (!targets.length) { console.log("用法: node scripts/crawl_stock_hot.js SH60
       if (!v || !v.ok) { console.error(`[${ticker}] 失败: ` + JSON.stringify(res).slice(0, 200)); continue; }
 
       const hot = v.today.filter((p) => p.like > MIN_LIKE).sort((a, b) => b.like - a.like);
+
+      // 每条高赞帖：抓回复串，只留点赞 > MIN_LIKE 的（含楼中楼）
+      if (process.env.SKIP_REPLIES !== "1") {
+        for (const p of hot) {
+          const pid = String(p.link).split("/").filter(Boolean).pop();
+          try {
+            const r = await fetchReplies(send, pid, REPLIES_MAX_PAGES);
+            p.replies_scanned = r.comments;
+            p.replies_total = r.total;
+            p.replies_stop = r.stop;
+            p.replies_hot = r.list.filter((x) => x.like > MIN_LIKE).sort((a, b) => b.like - a.like);
+          } catch (e) {
+            p.replies_scanned = 0;
+            p.replies_stop = "error";
+            p.replies_hot = [];
+            console.error(`  [回复] ${pid} 失败: ${e.message}`);
+          }
+          await new Promise((s) => setTimeout(s, 900));
+        }
+      }
+
       const dir = path.join(ROOT, "data", "stock_hot");
       fs.mkdirSync(dir, { recursive: true });
       const file = path.join(dir, `${ticker}_${today}_${hhmm}.json`);
@@ -105,11 +195,16 @@ if (!targets.length) { console.log("用法: node scripts/crawl_stock_hot.js SH60
           date: new Date(p.created_at).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false }),
           text: p.text,
           link: p.link,
+          replies_scanned: p.replies_scanned ?? null,
+          replies_total: p.replies_total ?? null,
+          replies_stop: p.replies_stop ?? null,
+          replies_hot: p.replies_hot || [],
         })),
       };
       fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
       const trunc = hot.filter((x) => /…$|\.\.\.$/.test(String(x.text).trim())).length;
-      console.log(JSON.stringify({ ticker, file, stop: v.stop, fetched: v.fetched, today_total: v.today.length, hot: hot.length, truncated: trunc }));
+      const replyCount = hot.reduce((a, p) => a + (p.replies_hot ? p.replies_hot.length : 0), 0);
+      console.log(JSON.stringify({ ticker, file, stop: v.stop, fetched: v.fetched, today_total: v.today.length, hot: hot.length, truncated: trunc, hot_replies: replyCount }));
       if (trunc > 0) console.error(`⚠️ ${ticker}: ${trunc} 条高赞正文被列表接口截断（~150字摘要），收尾必须跑 fill_full_text.js`);
       await new Promise((s) => setTimeout(s, 1000));
     }
