@@ -2,11 +2,72 @@
   "user_id": "1910783512",
   "profile_url": "https://xueqiu.com/u/1910783512",
   "window": "today",
-  "posts": [],
-  "crawled_at_beijing": "2026-11-29T19:16:03.550Z",
+  "posts": [
+    {
+      "id": "419187142",
+      "created_at": "2026-11-30T04:57:23.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/419187142",
+      "text": "明年应该否极泰来了。",
+      "likes": 15,
+      "comments": 2,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "剑王子123"
+    },
+    {
+      "id": "419182742",
+      "created_at": "2026-11-30T04:19:37.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/419182742",
+      "text": "一家地处江苏，每年用电量1亿千瓦时左右的企业负责人前两天告诉我，明年的长协电价，目前吹风是涨5-6分。",
+      "likes": 46,
+      "comments": 8,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null
+    },
+    {
+      "id": "419181484",
+      "created_at": "2026-11-30T04:09:35.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/419181484",
+      "text": "回复@1快乐: 如果居民收入占GDP的比例没有提升，经济结构没有转型。很难。//@1快乐:回复@看好股市的新人:新人总，综合考虑人口结构和部分新兴产业的发展，未来经济增速能稳在2%左右吗",
+      "likes": 16,
+      "comments": 6,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "看好股市的新人"
+    },
+    {
+      "id": "419181341",
+      "created_at": "2026-11-30T04:08:27.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/419181341",
+      "text": "未来一段时间，市场的风险偏好会明显提升，可以出来说说话了。",
+      "likes": 59,
+      "comments": 21,
+      "retweets": 2,
+      "symbol": null,
+      "retweet_from": null
+    },
+    {
+      "id": "419133291",
+      "created_at": "2026-11-30T00:59:12.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/419133291",
+      "text": "924和1127的相同点在哪里呢？我先不说，等以后跌的时候，我再说。",
+      "likes": 54,
+      "comments": 25,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null
+    }
+  ],
+  "crawled_at_beijing": "2026-11-30T05:50:09.934Z",
   "crawled_date": "2026-11-30",
   "deep": false,
-  "post_count": 0,
+  "post_count": 5,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday"
 }
