@@ -2,11 +2,24 @@
   "user_id": "8790885129",
   "profile_url": "https://xueqiu.com/u/8790885129",
   "window": "today",
-  "posts": [],
-  "crawled_at_beijing": "2026-11-30T05:50:11.260Z",
+  "posts": [
+    {
+      "id": "419214592",
+      "created_at": "2026-11-30T07:04:02.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/8790885129/419214592",
+      "text": "游戏仓去年底是1712.5，（50扣了），这个月亏了155个，今年到现在只赚了14.5个电解铝仓位35% 煤炭17.2%电力15.2% 金铜2.6%煤化工2.4%，商业地产3.7%，石油4.2%，剩下都是仙晶火鸡",
+      "likes": 1543,
+      "comments": 313,
+      "retweets": 9,
+      "symbol": null,
+      "retweet_from": null
+    }
+  ],
+  "crawled_at_beijing": "2026-11-30T14:12:29.459Z",
   "crawled_date": "2026-11-30",
   "deep": false,
-  "post_count": 0,
+  "post_count": 1,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday"
 }

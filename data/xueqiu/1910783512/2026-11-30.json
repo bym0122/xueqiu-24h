@@ -4,14 +4,26 @@
   "window": "today",
   "posts": [
     {
+      "id": "419264298",
+      "created_at": "2026-11-30T13:12:22.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/419264298",
+      "text": "回复@平安是福2019: 轮椅这是要把阳谋进行到底。不过主力似乎不喜欢//@平安是福2019:回复@看好股市的新人:老哥，起床干活！轮椅发布了2027年与中石化的关联交易不超过300亿！ 这是不是说明：2027年量价有了，业绩也稳了！",
+      "likes": 24,
+      "comments": 3,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "剑王子123"
+    },
+    {
       "id": "419187142",
       "created_at": "2026-11-30T04:57:23.000Z",
       "kind": "retweet",
       "url": "https://xueqiu.com/1910783512/419187142",
       "text": "明年应该否极泰来了。",
-      "likes": 15,
-      "comments": 2,
-      "retweets": 0,
+      "likes": 27,
+      "comments": 9,
+      "retweets": 1,
       "symbol": null,
       "retweet_from": "剑王子123"
     },
@@ -21,8 +33,8 @@
       "kind": "status",
       "url": "https://xueqiu.com/1910783512/419182742",
       "text": "一家地处江苏，每年用电量1亿千瓦时左右的企业负责人前两天告诉我，明年的长协电价，目前吹风是涨5-6分。",
-      "likes": 46,
-      "comments": 8,
+      "likes": 55,
+      "comments": 11,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null
@@ -33,7 +45,7 @@
       "kind": "retweet",
       "url": "https://xueqiu.com/1910783512/419181484",
       "text": "回复@1快乐: 如果居民收入占GDP的比例没有提升，经济结构没有转型。很难。//@1快乐:回复@看好股市的新人:新人总，综合考虑人口结构和部分新兴产业的发展，未来经济增速能稳在2%左右吗",
-      "likes": 16,
+      "likes": 20,
       "comments": 6,
       "retweets": 0,
       "symbol": null,
@@ -45,8 +57,8 @@
       "kind": "status",
       "url": "https://xueqiu.com/1910783512/419181341",
       "text": "未来一段时间，市场的风险偏好会明显提升，可以出来说说话了。",
-      "likes": 59,
-      "comments": 21,
+      "likes": 75,
+      "comments": 24,
       "retweets": 2,
       "symbol": null,
       "retweet_from": null
@@ -57,17 +69,17 @@
       "kind": "status",
       "url": "https://xueqiu.com/1910783512/419133291",
       "text": "924和1127的相同点在哪里呢？我先不说，等以后跌的时候，我再说。",
-      "likes": 54,
-      "comments": 25,
+      "likes": 57,
+      "comments": 27,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null
     }
   ],
-  "crawled_at_beijing": "2026-11-30T05:50:09.934Z",
+  "crawled_at_beijing": "2026-11-30T14:12:28.183Z",
   "crawled_date": "2026-11-30",
   "deep": false,
-  "post_count": 5,
+  "post_count": 6,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday"
 }
