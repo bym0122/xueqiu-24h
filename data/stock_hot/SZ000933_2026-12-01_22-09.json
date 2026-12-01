@@ -5,9 +5,9 @@
   "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
   "stop_reason": "end-of-pages",
   "today_total": 19,
-  "hot_count": 5,
+  "hot_count": 11,
   "min_like": 10,
-  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "note": "today_total 仅为原始本轮接口抓到的讨论数，不是全天完整总数；hot 含此前快照补回帖，旧快照赞数未更新。原始 stop_reason 保留供审计。",
   "hot": [
     {
       "like": 73,
@@ -90,6 +90,23 @@
       ],
       "text_full": true,
       "text_len_page": 427
+    },
+    {
+      "like": 62,
+      "comment": 34,
+      "user": "一起25",
+      "created_at": "2026-12-01T01:26:11.000Z",
+      "date": "2026/12/1 09:26:11",
+      "text": "我仔细复盘和观察了\n。\n\n我后续准备在电解铝股价靠近紫金股价时\n，\n就慢慢换股到紫金\n。\n一旦差价拉大后\n，\n换回来\n。\n\n并且我想了\n，\n同属有色优质公司\n，\n不会存在换了会大错\n。\n\n比如紫金21\n，\n电解铝20出头时就可以考虑换\n，\n一旦紫金比电解铝高3-4块时\n，\n又可以慢慢换回来\n。\n\n本来他们只有20块钱左右\n，\n如果成功换一次\n，\n至少可以挣2-3块\n。\n\n没办法\n，\n只有想办法降低成本耐心持股\n。\n\n$神火股份(SZ000933)$ $紫金矿业(SH601899)$",
+      "link": "https://xueqiu.com/4220494951/419307994",
+      "replies_scanned": 25,
+      "replies_total": 10,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 243,
+      "recovered_from_snapshot": "SZ000933_2026-12-01_14-00.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
     },
     {
       "like": 49,
@@ -211,6 +228,53 @@
       "text_len_page": 253
     },
     {
+      "like": 23,
+      "comment": 8,
+      "user": "一起25",
+      "created_at": "2026-12-01T01:54:59.000Z",
+      "date": "2026/12/1 09:54:59",
+      "text": "8月24日，紫金35元，神火26元。这个差价……。我认为应该是可行的。有没有意外呢，比如单独走逻辑，那就耐心持有各自的仓位，越涨差价越大越换。$紫金矿业(SH601899)$",
+      "link": "https://xueqiu.com/4220494951/419317500",
+      "replies_scanned": 8,
+      "replies_total": 4,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "recovered_from_snapshot": "SZ000933_2026-12-01_11-22.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
+    },
+    {
+      "like": 21,
+      "comment": 7,
+      "user": "用时间换钱",
+      "created_at": "2026-11-30T23:31:48.000Z",
+      "date": "2026/12/1 07:31:48",
+      "text": "为什么我不买业绩稳定吃股息的红利股\n，\n而选择红利和周期相结合的神火和海控\n，\n海控就不用说了\n，\n近五年股息率吊打所谓的红利股\n，\n今年碰到航运大年反而是中远三剑客里面业绩稳定性最强的那一个\n，\n电解铝以前是周期股\n，\n今年是神火的重要转折年\n，\n向高股息红利股弱周期股的方向前进\n，\n但需要时间来证明\n，\n如果我判断错了\n，\n那么我会毫不犹豫斩仓换海控去了\n。",
+      "link": "https://xueqiu.com/5148781553/419296677",
+      "replies_scanned": 7,
+      "replies_total": 3,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 182,
+      "recovered_from_snapshot": "SZ000933_2026-12-01_14-00.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
+    },
+    {
+      "like": 20,
+      "comment": 0,
+      "user": "发财小民b",
+      "created_at": "2026-12-01T01:42:54.000Z",
+      "date": "2026/12/1 09:42:54",
+      "text": "$神火股份(SZ000933)$ 有额度就买呗",
+      "link": "https://xueqiu.com/7293411693/419313611",
+      "replies_scanned": 0,
+      "replies_total": 0,
+      "replies_stop": "empty",
+      "replies_hot": [],
+      "recovered_from_snapshot": "SZ000933_2026-12-01_14-00.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
+    },
+    {
       "like": 19,
       "comment": 0,
       "user": "夏虫不可语冰-",
@@ -226,6 +290,23 @@
       "text_len_page": 412
     },
     {
+      "like": 14,
+      "comment": 2,
+      "user": "安静凝神",
+      "created_at": "2026-12-01T02:14:56.000Z",
+      "date": "2026/12/1 10:14:56",
+      "text": "$神火股份(SZ000933)$ $云铝股份(SZ000807)$ $宏桥控股(SZ002379)$ 持仓的时候感觉怎么看怎么香\n，\n天天感觉市场错看了\n，\n清仓一段时间后再看真旁观者清了\n，\n国家强限制产能结果分红就是不提高\n，\n还要各种想着法去海外扩建卷自己\n，\n真的是活该低估\n。\n现在的期货走势也说明了大资金真的未卜先知",
+      "link": "https://xueqiu.com/7263083975/419323831",
+      "replies_scanned": 2,
+      "replies_total": 2,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 164,
+      "recovered_from_snapshot": "SZ000933_2026-12-01_14-00.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
+    },
+    {
       "like": 12,
       "comment": 1,
       "user": "用时间换钱",
@@ -239,7 +320,25 @@
       "replies_hot": [],
       "text_full": true,
       "text_len_page": 189
+    },
+    {
+      "like": 12,
+      "comment": 0,
+      "user": "一臂之力ge7",
+      "created_at": "2026-12-01T00:49:46.000Z",
+      "date": "2026/12/1 08:49:46",
+      "text": "$神火股份(SZ000933)$我说一下我为什么现在重仓神火股份而不是电投、西矿？试问这三家公司有哪家能在2026 2027 2028 年这三年总共净利润能挣回公司一半市值？投资于当下的1+1=2的小孩都知道，当然三年之后就不一定了， 你投资是立足于长远三年之后的就另当别论",
+      "link": "https://xueqiu.com/8335132275/419302219",
+      "replies_scanned": 0,
+      "replies_total": 0,
+      "replies_stop": "empty",
+      "replies_hot": [],
+      "recovered_from_snapshot": "SZ000933_2026-12-01_14-00.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
     }
   ],
-  "text_filled_at": "2026/12/1 22:12:16"
+  "text_filled_at": "2026/12/1 22:12:16",
+  "current_run_hot_count": 5,
+  "recovered_hot_count": 6,
+  "coverage": "incomplete-snapshot-recovery"
 }

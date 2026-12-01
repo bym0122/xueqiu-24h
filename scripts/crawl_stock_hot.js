@@ -121,6 +121,7 @@ async function fetchReplies(send, postId, maxPages) {
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
         const all = new Map();
+        const pageStats = [];
         let stop = 'max-pages';
         for (let p = 1; p <= 60; p++) {
           const u = '/query/v1/symbol/search/status.json?comment=0&symbol=${ticker}&hl=0&source=user&sort=time&q=&type=11&page=' + p + '&count=20';
@@ -133,7 +134,9 @@ async function fetchReplies(send, postId, maxPages) {
           }
           if (!j) { stop = 'blocked'; break; }
           const arr = j.list || [];
+          pageStats.push({ page: p, count: arr.length });
           if (!arr.length) { stop = 'empty'; break; }
+          const before = all.size;
           let minMs = Infinity;
           for (const s of arr) {
             if (s.created_at < minMs) minMs = s.created_at;
@@ -150,12 +153,13 @@ async function fetchReplies(send, postId, maxPages) {
             });
           }
           if (minMs < DAY_START) { stop = 'reached-yesterday'; break; }
-          if (arr.length < 20) { stop = 'end-of-pages'; break; }
-          await new Promise((s) => setTimeout(s, 900));
+          // 搜索接口可能过滤部分结果，短页不代表末页，必须继续翻。
+          if (all.size === before) { stop = 'no-progress'; break; }
+          await new Promise((s) => setTimeout(s, 1200));
         }
         const todays = [...all.values()].filter((x) => new Date(x.created_at).getTime() >= DAY_START)
           .sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
-        return { ok: true, stop, fetched: all.size, today: todays };
+        return { ok: true, stop, fetched: all.size, page_stats: pageStats, today: todays };
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
       const v = res && res.result ? res.result.value : null;
@@ -192,7 +196,10 @@ async function fetchReplies(send, postId, maxPages) {
         date: today,
         source: "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
         stop_reason: v.stop,
+        coverage: v.stop === 'reached-yesterday' ? 'reached-day-boundary' : 'unverified',
+        page_stats: v.page_stats,
         today_total: v.today.length,
+        posts: v.today,
         hot_count: hot.length,
         min_like: MIN_LIKE,
         note: `口径: today_total=当天讨论全量, hot=当天点赞>${MIN_LIKE} 的子集`,
