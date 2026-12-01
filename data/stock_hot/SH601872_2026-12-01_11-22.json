@@ -1,0 +1,81 @@
+{
+  "ticker": "SH601872",
+  "name": "招商轮船",
+  "date": "2026-12-01",
+  "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
+  "stop_reason": "reached-yesterday",
+  "today_total": 53,
+  "hot_count": 5,
+  "min_like": 10,
+  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "hot": [
+    {
+      "like": 91,
+      "comment": 7,
+      "user": "笨笨的投资者2",
+      "created_at": "2026-12-01T00:49:05.000Z",
+      "date": "2026/12/1 08:49:05",
+      "text": "$招商轮船(SH601872)$ 公告其实就是按现在的价格给明年的长约报个价，然后大概率按实际情况多退少补，没啥利空利多的。油运就是盯库存，看供需。结果都是水到渠成的事！这是个长达数年的大周期，不计一城一池得失。",
+      "link": "https://xueqiu.com/4364582897/419302156",
+      "replies_scanned": 7,
+      "replies_total": 6,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 28,
+      "comment": 3,
+      "user": "辽北韭菜范德彪",
+      "created_at": "2026-12-01T00:12:40.000Z",
+      "date": "2026/12/1 08:12:40",
+      "text": "$招商轮船(SH601872)$ 每天睁开眼，洗漱，到公司，上雪球骂骂轮船，上班，开盘后抽空骂骂轮船，吃午饭，睡午觉，睁眼骂骂轮船，上班，收盘骂骂轮船，上班，下班，吃完饭，睡觉。总之一句话，轮船，我烤嫰酿",
+      "link": "https://xueqiu.com/1242137997/419299015",
+      "replies_scanned": 2,
+      "replies_total": 3,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 22,
+      "comment": 16,
+      "user": "曾是海控老水手",
+      "created_at": "2026-12-01T02:00:05.000Z",
+      "date": "2026/12/1 10:00:05",
+      "text": "$招商轮船(SH601872)$ $中远海能(SH600026)$ 明显开始走U了，除非运价在此基础继续大跌，否则目前运价配现在的股价是非常高性价比的",
+      "link": "https://xueqiu.com/9252324442/419319148",
+      "replies_scanned": 16,
+      "replies_total": 10,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 17,
+      "comment": 8,
+      "user": "洪湖东路小散",
+      "created_at": "2026-11-30T16:48:30.000Z",
+      "date": "2026/12/1 00:48:30",
+      "text": "$招商轮船(SH601872)$首先\n，\n作为一名银行从业人员\n，\n我很羡慕招商银行有这么多优质的兄弟单位\n。\n\n其次\n，\n我觉得大家还是冷静看待\n，\n方向是对的\n，\n但没有那么夸张和精准\n。\n比如到9月\n，\n今年和中石化的运输租金完成数是51.36亿\n，\n原来全年预算是60亿（肯定不够）\n，\n所以增加了100亿\n，\n为啥增加100亿这个数\n，\n其实很简单\n，\n就是为了凑整\n，\n然后留有余量\n。\n\n2026年160亿额度我认为是用不完的（2026年的租金管理层肯定是有账了）\n，\n2027年的300亿也是按现在的判断留了很大的余量的（为啥留余量\n，\n主要还是因为央企流程麻烦\n，\n按招商轮船公告\n，\n关联交易额度要先上审计委员会\n，\n再上董事会\n，\n再上股东会\n。\n一般来讲\n，\n企业内部和集团内部肯定还要上其他会的）\n。\n\n最后\n，\n方向是指明了的\n，\n招商轮船管理层的指引就是2027年的运价中枢是远高于2026年的\n，\n但多大的幅度\n，\n说实话\n，\n很模糊\n。",
+      "link": "https://xueqiu.com/6314999095/419284697",
+      "replies_scanned": 8,
+      "replies_total": 5,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 435
+    },
+    {
+      "like": 11,
+      "comment": 3,
+      "user": "-马到功成-",
+      "created_at": "2026-12-01T02:17:18.000Z",
+      "date": "2026/12/1 10:17:18",
+      "text": "$招商轮船(SH601872)$ 等一根标志性粗壮擎天巨阳，然后强势干他丫！",
+      "link": "https://xueqiu.com/1884905876/419324814",
+      "replies_scanned": 3,
+      "replies_total": 1,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    }
+  ],
+  "text_filled_at": "2026/12/1 11:23:48"
+}

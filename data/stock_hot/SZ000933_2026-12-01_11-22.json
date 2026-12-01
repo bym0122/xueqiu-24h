@@ -1,0 +1,70 @@
+{
+  "ticker": "SZ000933",
+  "name": "神火股份",
+  "date": "2026-12-01",
+  "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
+  "stop_reason": "reached-yesterday",
+  "today_total": 21,
+  "hot_count": 4,
+  "min_like": 10,
+  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "hot": [
+    {
+      "like": 52,
+      "comment": 31,
+      "user": "一起25",
+      "created_at": "2026-12-01T01:26:11.000Z",
+      "date": "2026/12/1 09:26:11",
+      "text": "我仔细复盘和观察了\n。\n\n我后续准备在电解铝股价靠近紫金股价时\n，\n就慢慢换股到紫金\n。\n一旦差价拉大后\n，\n换回来\n。\n\n并且我想了\n，\n同属有色优质公司\n，\n不会存在换了会大错\n。\n\n比如紫金21\n，\n电解铝20出头时就可以考虑换\n，\n一旦紫金比电解铝高3-4块时\n，\n又可以慢慢换回来\n。\n\n本来他们只有20块钱左右\n，\n如果成功换一次\n，\n至少可以挣2-3块\n。\n\n没办法\n，\n只有想办法降低成本耐心持股\n。\n\n$神火股份(SZ000933)$ $紫金矿业(SH601899)$",
+      "link": "https://xueqiu.com/4220494951/419307994",
+      "replies_scanned": 24,
+      "replies_total": 9,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 243
+    },
+    {
+      "like": 23,
+      "comment": 8,
+      "user": "一起25",
+      "created_at": "2026-12-01T01:54:59.000Z",
+      "date": "2026/12/1 09:54:59",
+      "text": "8月24日，紫金35元，神火26元。这个差价……。我认为应该是可行的。有没有意外呢，比如单独走逻辑，那就耐心持有各自的仓位，越涨差价越大越换。$紫金矿业(SH601899)$",
+      "link": "https://xueqiu.com/4220494951/419317500",
+      "replies_scanned": 8,
+      "replies_total": 4,
+      "replies_stop": "below-threshold",
+      "replies_hot": []
+    },
+    {
+      "like": 18,
+      "comment": 7,
+      "user": "用时间换钱",
+      "created_at": "2026-11-30T23:31:48.000Z",
+      "date": "2026/12/1 07:31:48",
+      "text": "为什么我不买业绩稳定吃股息的红利股\n，\n而选择红利和周期相结合的神火和海控\n，\n海控就不用说了\n，\n近五年股息率吊打所谓的红利股\n，\n今年碰到航运大年反而是中远三剑客里面业绩稳定性最强的那一个\n，\n电解铝以前是周期股\n，\n今年是神火的重要转折年\n，\n向高股息红利股弱周期股的方向前进\n，\n但需要时间来证明\n，\n如果我判断错了\n，\n那么我会毫不犹豫斩仓换海控去了\n。",
+      "link": "https://xueqiu.com/5148781553/419296677",
+      "replies_scanned": 7,
+      "replies_total": 3,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "text_full": true,
+      "text_len_page": 182
+    },
+    {
+      "like": 16,
+      "comment": 0,
+      "user": "发财小民b",
+      "created_at": "2026-12-01T01:42:54.000Z",
+      "date": "2026/12/1 09:42:54",
+      "text": "$神火股份(SZ000933)$ 有额度就买呗",
+      "link": "https://xueqiu.com/7293411693/419313611",
+      "replies_scanned": 0,
+      "replies_total": 0,
+      "replies_stop": "empty",
+      "replies_hot": []
+    }
+  ],
+  "text_filled_at": "2026/12/1 11:23:54"
+}

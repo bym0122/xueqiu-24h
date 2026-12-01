@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-01",
+  "window": "today",
+  "source": "xueqiu-home-timeline-cdp",
+  "min_like": 10,
+  "crawled_at_beijing": "2026/12/1 11:23:43",
+  "pages": 18,
+  "stop_reason": "reached-yesterday",
+  "fetched_total": 286,
+  "today_total": 0,
+  "hot_total": 0,
+  "posts": [],
+  "first_crawled_at": "2026/12/1 11:23:43"
+}

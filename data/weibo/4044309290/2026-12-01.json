@@ -1,0 +1,38 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/1 11:23:00",
+  "crawled_date": "2026-12-01",
+  "harvested": 12,
+  "in24h": 2,
+  "login_wall": false,
+  "post_count": 2,
+  "posts": [
+    {
+      "id": "5371249142006335",
+      "created_at": "2026-12-01T01:37:31.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/4044309290/RtTvY8pWf",
+      "text": "#教官猥亵15岁女生案终审获刑8年#\n我们高中和大学军训，都有教官和女生谈恋爱的。\n大学军训结束时，一帮女生跑到教官的大巴面前哭送，哭得可伤心了。过几年这帮女生变身拳师，在网上对男生拳打脚踢。\n这些东西在心理学上都有一些专有名词的，我不记得叫啥了，反正就是对训练和调教自己的上位者有崇拜心 ...全文",
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 8,
+      "attitudes": 32,
+      "pics": []
+    },
+    {
+      "id": "5371246068106979",
+      "created_at": "2026-12-01T01:25:18.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtTr0y0ZJ",
+      "text": "#伊朗遭遇历史性货币贬值#\n伊朗股市今年涨了90%",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 5,
+      "attitudes": 16,
+      "pics": []
+    }
+  ]
+}
