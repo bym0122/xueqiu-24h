@@ -8,6 +8,7 @@ DATE="${1:-$(TZ=Asia/Shanghai date +%F)}"
 MIN_LIKE="${MIN_LIKE:-10}"
 STOCKS="${STOCKS:-SH601872:招商轮船 SZ000933:神火股份}"
 fail=0
+node scripts/test_crawl_regressions.js || exit 1
 
 echo "=== 1/5 三作者雪球（$DATE）==="
 node scripts/crawl_xueqiu_author.js 9493911686 1910783512 8790885129 || fail=1
@@ -15,6 +16,7 @@ sleep 2
 
 echo "=== 2/5 个股讨论 ==="
 node scripts/crawl_stock_hot.js $STOCKS || fail=1
+node scripts/recover_stock_hot_snapshots.js "$DATE" || fail=1
 sleep 2
 
 echo "=== 3/5 三作者微博 ==="

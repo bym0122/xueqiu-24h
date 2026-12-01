@@ -164,7 +164,11 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     if (!v || v.ok !== true) throw new Error("抓取失败: v=" + JSON.stringify(v).slice(0, 200) + " res=" + JSON.stringify(res).slice(0, 600));
 
     const all = v.items || [];
-    const todays = all.filter((p) => p.created_at_bj.startsWith(today.replace(/-/g, "/")));
+    // toLocaleString 的月份/日期可能不补零，不能用字符串前缀筛日期。
+    const todays = all.filter((p) => {
+      const ms = Date.parse(p.created_at);
+      return ms >= dayStartMs && ms < dayStartMs + 86400000;
+    });
     const hot = todays
       .filter((p) => p.like_count > MIN_LIKE)
       .sort((a, b) => b.like_count - a.like_count);
