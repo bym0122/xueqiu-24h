@@ -3,13 +3,495 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/1 14:00:43",
+  "crawled_at_beijing": "2026/12/1 22:09:52",
   "crawled_date": "2026-12-01",
-  "harvested": 30,
-  "in24h": 29,
+  "harvested": 70,
+  "in24h": 69,
   "login_wall": false,
-  "post_count": 29,
+  "post_count": 69,
   "posts": [
+    {
+      "id": "5371427910062311",
+      "created_at": "2026-12-01T13:27:53.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtYaj0gd1",
+      "text": "回复@小贪吃鬼春天穿雨衣:我也希望女性越来越强，比如数学家王虹，但是欧洲一帮拿下最高权力的女政治家的现实告诉我们，女人当家，墙倒房塌//@小贪吃鬼春天穿雨衣:回复@挖地瓜的超级鹿鼎公:能够全面接受教育的女性也就这么20年不到的事，要不是独生子女政策家里有男的的都是供男的读书，而且当年要不是...全文",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 10,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371412561003165",
+      "created_at": "2026-12-01T12:26:53.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXLy4cY5",
+      "text": "转发微博",
+      "source": "微博网页版",
+      "reposts": 13,
+      "comments": 19,
+      "attitudes": 150,
+      "pics": []
+    },
+    {
+      "id": "5371412451427229",
+      "created_at": "2026-12-01T12:26:26.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXLn5ZhP",
+      "text": "转发微博",
+      "source": "微博网页版",
+      "reposts": 7,
+      "comments": 3,
+      "attitudes": 78,
+      "pics": []
+    },
+    {
+      "id": "5371411897781116",
+      "created_at": "2026-12-01T12:24:15.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXKtwEdS",
+      "text": "哈哈哈哈哈//@宽容公正麦卡锡:有道理啊",
+      "source": "微博网页版",
+      "reposts": 21,
+      "comments": 17,
+      "attitudes": 115,
+      "pics": []
+    },
+    {
+      "id": "5371410866245967",
+      "created_at": "2026-12-01T12:20:09.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXIOqcRp",
+      "text": "所以母系社会发展几千年，都没有进步，一直到父系社会出来，才从原始社会进不到奴隶制，封建社会，资本主义，社会主义//@船夫说历史:中国古代拥有数万年的母系社会历史，以及先秦数千年的男女平等历史，甚至这种平等制度一直影响了汉唐，一度在唐朝达到了女尊男卑的极端，而真正所谓男尊女卑或者...全文",
+      "source": "微博网页版",
+      "reposts": 6,
+      "comments": 10,
+      "attitudes": 114,
+      "pics": []
+    },
+    {
+      "id": "5371408708535575",
+      "created_at": "2026-12-01T12:11:35.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtXFkzOuz",
+      "text": "古代的重男轻女尊母制度，确实有很深的道理",
+      "source": "微博网页版",
+      "reposts": 19,
+      "comments": 31,
+      "attitudes": 326,
+      "pics": []
+    },
+    {
+      "id": "5371407422720846",
+      "created_at": "2026-12-01T12:06:28.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXDgbpOC",
+      "text": "回复@胥孟熙:我大概是最早唱空皮带哥的投资者，多元化做粮油水，确实错哪里去都不知道了//@胥孟熙:现在回头看皮带哥奢靡生活作风，当时报道就很多。现在只是具体化报道。看过历史的都知道象箸之忧，西晋大臣斗富。历史上生活奢靡化的人，最终结果大都很凄惨。但凡有点历史基础的，都不至于被皮带坑的那...全文",
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 3,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371406537458400",
+      "created_at": "2026-12-01T12:02:56.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXBPvigM",
+      "text": "回复@lenew了牛:上海交大机电系本硕，硬碰硬的学霸//@lenew了牛:我印象中方太二代热衷国学，员工读经典啥的//@挖地瓜的超级鹿鼎公:万向好像算不上成功，方太是真的青出于蓝胜于蓝//@Homesun38:万向，方太",
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 1,
+      "attitudes": 97,
+      "pics": []
+    },
+    {
+      "id": "5371406103872070",
+      "created_at": "2026-12-01T12:01:13.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtXB8gfiK",
+      "text": "回复@先别划_想正事:古人为什么有这个制度呢？？？是因为他们傻吗//@先别划_想正事:女儿接班的障碍，主要不是能力，而是指定规则——宗法继承下，儿子是默认继承人，女儿是「嫁出去的人」。所以观察到的「女儿接班少」，不能直接推导出「女儿没法接班」。这是把制度性排除的结果，误读成了能力上的不可...全文",
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 8,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371405860602694",
+      "created_at": "2026-12-01T12:00:16.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtXAK2wMS",
+      "text": "12月杭州卖地有两块宝地\n今天翠苑马云母校杭师院地块经过3小时18分酣战，中海地产以33.33亿，楼面价5.7万拿下翠苑地块。\n本月底，浙工大之江院区容积率1.01的低密地块，将再战江湖，该地块每平米起拍价4.04万，总价51.5亿起拍，预计成交价应该轻松破80亿",
+      "source": "微博网页版",
+      "reposts": 6,
+      "comments": 5,
+      "attitudes": 118,
+      "pics": []
+    },
+    {
+      "id": "5371388883894726",
+      "created_at": "2026-12-01T10:52:47.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtX9mglca",
+      "text": "回复@有些小帅的acer:一颗赛欧大师群里？？？//@有些小帅的acer:老舅我才看到一个分析雅戈尔的 评论配图",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 10,
+      "attitudes": 88,
+      "pics": []
+    },
+    {
+      "id": "5371388521091000",
+      "created_at": "2026-12-01T10:51:22.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtX8M4zOM",
+      "text": "万向好像算不上成功，方太是真的青出于蓝胜于蓝//@Homesun38:万向，方太",
+      "source": "微博网页版",
+      "reposts": 8,
+      "comments": 10,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371387700577374",
+      "created_at": "2026-12-01T10:48:06.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/3962719063/RtX7s2qcu",
+      "text": "确实，大部分富二代儿子并没有能力接班企业家老子的事业，一部分是可以接班的。仅有少数儿子能青出于蓝胜于蓝。\n\n但是绝大部分富二代女儿，是没办法接班的，可以说超过90%没法接班，比例上来讲，成功接班女儿的比例，也是大大低于儿子成功接班的。\n\n不要犟，不要拿个案来说，我自己认识的企业家也算不 ...全文",
+      "source": "微博网页版",
+      "reposts": 41,
+      "comments": 78,
+      "attitudes": 314,
+      "pics": []
+    },
+    {
+      "id": "5371372878692382",
+      "created_at": "2026-12-01T09:49:11.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtWJxAthI",
+      "text": "2026-12 年度长协价728，环比涨1元，同比涨32元",
+      "source": "微博网页版",
+      "reposts": 11,
+      "comments": 13,
+      "attitudes": 324,
+      "pics": []
+    },
+    {
+      "id": "5371372568054593",
+      "created_at": "2026-12-01T09:47:58.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtWJ2xNmN",
+      "text": "2026年12 月 1 日CCI指数\n5500大卡 1017 （-）\n5000大卡 902 （-）\n4500大卡 780 （-）",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 2,
+      "attitudes": 177,
+      "pics": []
+    },
+    {
+      "id": "5371341939409923",
+      "created_at": "2026-12-01T07:46:16.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVVDDtWX",
+      "text": "回复@伯牙_绝弦香辣蟹:新城的那个至少合格//@伯牙_绝弦香辣蟹:哪个二代做的好？",
+      "source": "微博网页版",
+      "reposts": 8,
+      "comments": 22,
+      "attitudes": 166,
+      "pics": []
+    },
+    {
+      "id": "5371337929394067",
+      "created_at": "2026-12-01T07:30:20.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVPaDpPd",
+      "text": "回复@我和土豆过生活:肯定电子书啊，起点，番茄//@我和土豆过生活:公公现在是看纸质书多还是电子书多//@挖地瓜的超级鹿鼎公:回复@刘老二哟:是的//@刘老二哟:公公，这本吗？ 评论配图 //@挖地瓜的超级鹿鼎公:回复@晴朗的天123456lucky:70年代的书，一...全文",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 3,
+      "comments": 7,
+      "attitudes": 115,
+      "pics": []
+    },
+    {
+      "id": "5371335719259873",
+      "created_at": "2026-12-01T07:21:33.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtVLBCQUN",
+      "text": "现在AI真的太牛B了，我随口说的四十多年前的一本书，很快就被人挖出来了",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 22,
+      "comments": 121,
+      "attitudes": 331,
+      "pics": [
+        "https://wx4.sinaimg.cn/mw2000/ec324b57gy1ijlehze7fmj20u01skdhz.jpg"
+      ]
+    },
+    {
+      "id": "5371334537773281",
+      "created_at": "2026-12-01T07:16:50.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVJHwCbv",
+      "text": "回复@刘老二哟:是的//@刘老二哟:公公，这本吗？ 评论配图 //@挖地瓜的超级鹿鼎公:回复@晴朗的天123456lucky:70年代的书，一个卖机械产品的德国经理写的//@晴朗的天123456lucky:公公，请问是这本书吗？： 《推销技巧——怎样赢得顾客》 谢毅斌译，中国农业机械出版社 中...全文",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 8,
+      "comments": 15,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371330771552726",
+      "created_at": "2026-12-01T07:01:53.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVDD6vVY",
+      "text": "回复@晴朗的天123456lucky:70年代的书，一个卖机械产品的德国经理写的//@晴朗的天123456lucky:公公，请问是这本书吗？： 《推销技巧——怎样赢得顾客》 谢毅斌译，中国农业机械出版社 中文版出版于1984年//@挖地瓜的超级鹿鼎公:回复@静待花开的山泉水:销售技巧，德国人写的，忘记作者了，大学图书馆赔...全文",
+      "source": "微博网页版",
+      "reposts": 10,
+      "comments": 5,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371330153154369",
+      "created_at": "2026-12-01T06:59:26.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVCDdeAV",
+      "text": "回复@老钱中肯:换了我宁可交给职业经理人//@老钱中肯:只能说不够有魄力，私生子上位多好",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 13,
+      "attitudes": 172,
+      "pics": []
+    },
+    {
+      "id": "5371329333428778",
+      "created_at": "2026-12-01T06:56:09.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVBjenYS",
+      "text": "回复@冷夜习习风:正常季节性累库-----------读前5个字//@冷夜习习风:老舅如果继续累库，现货价格还是这样升高这算是价格见顶么",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 3,
+      "attitudes": 139,
+      "pics": []
+    },
+    {
+      "id": "5371329039829517",
+      "created_at": "2026-12-01T06:55:00.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVAPFf6B",
+      "text": "回复@summer小螃蟹007:这个案例绝对不准确，张近东21年才离职董事长一职，17年之后的投资恒大等等都是他自己的手笔//@summer小螃蟹007:苏宁张老板表示不同意。",
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 10,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371327931745798",
+      "created_at": "2026-12-01T06:50:36.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVz37ka2",
+      "text": "转发微博",
+      "source": "微博网页版",
+      "reposts": 10,
+      "comments": 7,
+      "attitudes": 129,
+      "pics": []
+    },
+    {
+      "id": "5371327267734971",
+      "created_at": "2026-12-01T06:47:58.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVxYwsdB",
+      "text": "谁不是呢",
+      "source": "微博网页版",
+      "reposts": 38,
+      "comments": 17,
+      "attitudes": 225,
+      "pics": []
+    },
+    {
+      "id": "5371326959190806",
+      "created_at": "2026-12-01T06:46:43.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVxtCyWO",
+      "text": "哈哈哈哈",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 12,
+      "attitudes": 117,
+      "pics": []
+    },
+    {
+      "id": "5371326229383390",
+      "created_at": "2026-12-01T06:43:50.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVwiDn30",
+      "text": "强烈建议婚前必须强制婚检",
+      "source": "微博网页版",
+      "reposts": 51,
+      "comments": 25,
+      "attitudes": 410,
+      "pics": []
+    },
+    {
+      "id": "5371325354873010",
+      "created_at": "2026-12-01T06:40:22.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtVuTkrGW",
+      "text": "某食品企业但凡交有一个成年的儿子，也不至于今天这个样子",
+      "source": "微博网页版",
+      "reposts": 32,
+      "comments": 168,
+      "attitudes": 963,
+      "pics": []
+    },
+    {
+      "id": "5371324698723439",
+      "created_at": "2026-12-01T06:37:44.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVtPABmD",
+      "text": "回复@老实198901:因为你还有好奇心，愿意学习//@老实198901:就喜欢听或者谈论国际形势，难道我不是女的//@挖地瓜的超级鹿鼎公:回复@风中花姐:跟女生谈国际形势，大部分女的都会直接皱眉头//@风中花姐:我反而觉得女孩子要跟男青年聊聊经济国际形势历史教育这些，了解他的素养三观，光聊吃的玩的实...全文",
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 7,
+      "attitudes": 102,
+      "pics": []
+    },
+    {
+      "id": "5371322169298131",
+      "created_at": "2026-12-01T06:27:42.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVpKD0RR",
+      "text": "回复@_美式要加浓_:你果砸熬吧，你葛该是温普话//@_美式要加浓_:可以了莫！（温州地区）",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 11,
+      "attitudes": 122,
+      "pics": []
+    },
+    {
+      "id": "5371321468586701",
+      "created_at": "2026-12-01T06:24:55.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVoCA1Nb",
+      "text": "为什么一定要上纲上线，普遍情况整体水平，跟个案有什么关系，你这种典型的原教旨主义//@暴上定缩必W:的确，以性别来归类爱好是一个错误。就像挑拨离间男女关系一样，男的说女的渣，女的说男的渣，都是二极管 //@孤独的局内人:她不一样，她懂明史",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 10,
+      "attitudes": 112,
+      "pics": []
+    },
+    {
+      "id": "5371320808246671",
+      "created_at": "2026-12-01T06:22:18.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVnyyBkP",
+      "text": "回复@www雪山飞狐www:三头一掌，但是我独爱小烧饼//@www雪山飞狐www:衢州有啥好吃的",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 11,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371320720428370",
+      "created_at": "2026-12-01T06:21:57.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVnq1Nrc",
+      "text": "回复@挖地瓜变富:对头//@挖地瓜变富:啷个楞个啷个耶，重庆话//@挖地瓜的超级鹿鼎公:回复@Evan2031:我啷个就不能是自个学的吗，//@Evan2031:公公是不是家里有四川人？//@挖地瓜的超级鹿鼎公:回复@欢颜女生:你嚯我索//@欢颜女生:公公，现在体制内女性在工作上的努力已经超过男性，当然优秀的男性站...全文",
+      "source": "微博网页版",
+      "reposts": 0,
+      "comments": 5,
+      "attitudes": 81,
+      "pics": []
+    },
+    {
+      "id": "5371320499964940",
+      "created_at": "2026-12-01T06:21:04.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVn3FOkQ",
+      "text": "回复@静待花开的山泉水:销售技巧，德国人写的，忘记作者了，大学图书馆赔了三倍的钱，花了2.19元黑下来的书，一直看到工作做到高管//@静待花开的山泉水:老舅举个实例呗，哪本书你重复看的最多//@挖地瓜的超级鹿鼎公:回复@Lizsis:读的快的背后，就是读的浅，一本书要反复看几遍才能吃进去//...全文",
+      "source": "微博网页版",
+      "reposts": 17,
+      "comments": 17,
+      "attitudes": 122,
+      "pics": []
+    },
+    {
+      "id": "5371319174563290",
+      "created_at": "2026-12-01T06:15:48.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RtVkVj97s",
+      "text": "A00铝锭 无锡 22940 +50 12-01\n氧化铝 山西 2665 -5\n\n现货又涨了喂（衢州口音），氧化铝居然还跌了",
+      "source": "微博网页版",
+      "reposts": 16,
+      "comments": 47,
+      "attitudes": 330,
+      "pics": []
+    },
+    {
+      "id": "5371318648440551",
+      "created_at": "2026-12-01T06:13:43.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVk4zpLV",
+      "text": "回复@Lizsis:读的快的背后，就是读的浅，一本书要反复看几遍才能吃进去//@Lizsis:老舅看书的速度太快了，跟扫描仪似的，阅读量没几个人比得上的//@挖地瓜的超级鹿鼎公:兄弟读过汉书地理志吗//@义乌忠哥:我是历史系的，我读的比你少，我老婆也是，更少//...全文",
+      "source": "微博网页版",
+      "reposts": 19,
+      "comments": 5,
+      "attitudes": 109,
+      "pics": []
+    },
+    {
+      "id": "5371317794638048",
+      "created_at": "2026-12-01T06:10:19.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtViHjsze",
+      "text": "回复@牙仙子带走我的牙:哈哈哈哈哈，今天女朋友涨了点//@牙仙子带走我的牙:人真多，都是年轻人 评论配图 //@挖地瓜的超级鹿鼎公:回复@Evan2031:我啷个就不能是自个学的吗，//@Evan2031:公公是不是家里有四川人？//@挖地瓜的超级鹿鼎公:回复@欢颜女生:你嚯我索//...全文",
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 6,
+      "attitudes": 93,
+      "pics": []
+    },
+    {
+      "id": "5371316968621084",
+      "created_at": "2026-12-01T06:07:01.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVhmAaJK",
+      "text": "回复@风中花姐:跟女生谈国际形势，大部分女的都会直接皱眉头//@风中花姐:我反而觉得女孩子要跟男青年聊聊经济国际形势历史教育这些，了解他的素养三观，光聊吃的玩的实在太无聊无趣了",
+      "source": "微博网页版",
+      "reposts": 8,
+      "comments": 11,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5371316414975218",
+      "created_at": "2026-12-01T06:04:50.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVgtkShs",
+      "text": "回复@Evan2031:我啷个就不能是自个学的吗，//@Evan2031:公公是不是家里有四川人？//@挖地瓜的超级鹿鼎公:回复@欢颜女生:你嚯我索//@欢颜女生:公公，现在体制内女性在工作上的努力已经超过男性，当然优秀的男性站点更高。//@挖地瓜的超级鹿鼎公:回复@PeterPanFairy888:我没有小瞧，我看的很准确//...全文",
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 7,
+      "attitudes": 76,
+      "pics": []
+    },
+    {
+      "id": "5371315961725833",
+      "created_at": "2026-12-01T06:03:01.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RtVfK7eY1",
+      "text": "回复@挖地瓜变富:还好，你没说为四川人，昨天都被人认成河南人了//@挖地瓜变富:，四川话哟，嚯别个//@挖地瓜的超级鹿鼎公:回复@欢颜女生:你嚯我索//@欢颜女生:公公，现在体制内女性在工作上的努力已经超过男性，当然优秀的男性站点更高。//...全文",
+      "source": "微博网页版",
+      "reposts": 0,
+      "comments": 3,
+      "attitudes": 83,
+      "pics": []
+    },
     {
       "id": "5371315109234859",
       "created_at": "2026-12-01T05:59:39.000Z",
@@ -17,9 +499,9 @@
       "url": "https://weibo.com/3962719063/RtVemCKpl",
       "text": "兄弟读过汉书地理志吗//@义乌忠哥:我是历史系的，我读的比你少，我老婆也是，更少//@挖地瓜的超级鹿鼎公:因为我怕历史系的男生比我读的多//@守纯先生:公公，为什么是女生",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 0,
-      "comments": 0,
-      "attitudes": 7,
+      "reposts": 21,
+      "comments": 6,
+      "attitudes": 100,
       "pics": []
     },
     {
@@ -29,9 +511,9 @@
       "url": "https://weibo.com/3962719063/RtVdorxEY",
       "text": "因为我怕历史系的男生比我读的多//@守纯先生:公公，为什么是女生",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 1,
-      "comments": 2,
-      "attitudes": 20,
+      "reposts": 22,
+      "comments": 4,
+      "attitudes": 100,
       "pics": []
     },
     {
@@ -41,9 +523,9 @@
       "url": "https://weibo.com/3962719063/RtVcrzZ79",
       "text": "有没有历史专业的女生，我24史粗读过大部分（肯定超过12本），在历史专业算什么水平",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 11,
-      "attitudes": 46,
+      "reposts": 25,
+      "comments": 34,
+      "attitudes": 259,
       "pics": []
     },
     {
@@ -53,9 +535,9 @@
       "url": "https://weibo.com/3962719063/RtVa4k9mM",
       "text": "回复@欢颜女生:你嚯我索//@欢颜女生:公公，现在体制内女性在工作上的努力已经超过男性，当然优秀的男性站点更高。//@挖地瓜的超级鹿鼎公:回复@PeterPanFairy888:我没有小瞧，我看的很准确//@PeterPanFairy888:别小瞧女生，现在女生比男生都博学",
       "source": "微博网页版",
-      "reposts": 1,
-      "comments": 13,
-      "attitudes": 42,
+      "reposts": 7,
+      "comments": 25,
+      "attitudes": 132,
       "pics": []
     },
     {
@@ -65,9 +547,9 @@
       "url": "https://weibo.com/3962719063/RtUZ9sp3m",
       "text": "回复@PeterPanFairy888:我没有小瞧，我看的很准确//@PeterPanFairy888:别小瞧女生，现在女生比男生都博学",
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 31,
-      "attitudes": 100,
+      "reposts": 10,
+      "comments": 44,
+      "attitudes": 198,
       "pics": []
     },
     {
@@ -77,9 +559,9 @@
       "url": "https://weibo.com/3962719063/RtTXNnfQ7",
       "text": "回复@faker2030:真诚是必杀技//@faker2030:如果是一些身体的缺陷呢？但是不影响生活。前期需要瞒么？//@挖地瓜的超级鹿鼎公:本身就是要告知的事情，隐瞒毫无意义，//@爱德华·阿尔:公公，如果男生本身是从小单亲去聊父母的话，会不会给女生不好的映像，男生减分",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 6,
-      "comments": 21,
-      "attitudes": 221,
+      "reposts": 8,
+      "comments": 22,
+      "attitudes": 242,
       "pics": []
     },
     {
@@ -91,7 +573,7 @@
       "source": "HUAWEI Mate 70 Pro",
       "reposts": 2,
       "comments": 15,
-      "attitudes": 148,
+      "attitudes": 165,
       "pics": []
     },
     {
@@ -101,9 +583,9 @@
       "url": "https://weibo.com/3962719063/RtTHt236J",
       "text": "本身就是要告知的事情，隐瞒毫无意义，//@爱德华·阿尔:公公，如果男生本身是从小单亲去聊父母的话，会不会给女生不好的映像，男生减分",
       "source": "微博网页版",
-      "reposts": 11,
+      "reposts": 13,
       "comments": 12,
-      "attitudes": 177,
+      "attitudes": 190,
       "pics": []
     },
     {
@@ -113,9 +595,9 @@
       "url": "https://weibo.com/3962719063/RtTGwlucL",
       "text": "回复@用户7388193075:去聊读书，了解教育背景，去看他怎么对待服务员，在购买服装鞋帽，购买什么品种，看出他的经济状况，去聊父母亲戚，看他跟父母的关系，了解家庭状况，聊校园霸凌，不要去改变他的思维，而是顺着他的思维看他怎么对待这种事情//@用户7388193075:老舅：那女孩子该怎么去了解男孩子呢",
       "source": "微博网页版",
-      "reposts": 49,
-      "comments": 15,
-      "attitudes": 220,
+      "reposts": 61,
+      "comments": 18,
+      "attitudes": 249,
       "pics": []
     },
     {
@@ -125,9 +607,9 @@
       "url": "https://weibo.com/3962719063/RtTDLhenx",
       "text": "男青年一般不要跟女朋友谈历史，金融，国际形势（除非她学这个），要多聊哪里有好吃的，哪里有好玩的，哪里的银杏黄了，哪里的枫叶红了，哪里的风景五光十色\n\n然后去聊父母，聊小时候，聊读书，你可以透过这些内容趣了解她的过去的生活，了解她的消费观念，了解她的成长背景经济状况",
       "source": "微博网页版",
-      "reposts": 208,
-      "comments": 117,
-      "attitudes": 995,
+      "reposts": 262,
+      "comments": 139,
+      "attitudes": 1235,
       "pics": []
     },
     {
@@ -137,9 +619,9 @@
       "url": "https://weibo.com/3962719063/RtTt1FiSc",
       "text": "回复@柴特挤鼻涕_文言一心版:因为有色全球定价//@柴特挤鼻涕_文言一心版:为什么必须是有色金属啊公公",
       "source": "微博网页版",
-      "reposts": 15,
-      "comments": 26,
-      "attitudes": 388,
+      "reposts": 17,
+      "comments": 28,
+      "attitudes": 424,
       "pics": []
     },
     {
@@ -151,7 +633,7 @@
       "source": "微博网页版",
       "reposts": 1,
       "comments": 13,
-      "attitudes": 165,
+      "attitudes": 179,
       "pics": []
     },
     {
@@ -163,7 +645,7 @@
       "source": "微博网页版",
       "reposts": 3,
       "comments": 14,
-      "attitudes": 134,
+      "attitudes": 145,
       "pics": []
     },
     {
@@ -175,7 +657,7 @@
       "source": "微博网页版",
       "reposts": 0,
       "comments": 16,
-      "attitudes": 153,
+      "attitudes": 163,
       "pics": []
     },
     {
@@ -185,9 +667,9 @@
       "url": "https://weibo.com/3962719063/RtTlVtWCP",
       "text": "国外黄色视频网站多的是，搞这个干什么，因为同事身材好？？",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 27,
-      "attitudes": 147,
+      "reposts": 3,
+      "comments": 29,
+      "attitudes": 159,
       "pics": []
     },
     {
@@ -197,9 +679,9 @@
       "url": "https://weibo.com/3962719063/RtTessTCg",
       "text": "转发微博",
       "source": "微博网页版",
-      "reposts": 9,
+      "reposts": 12,
       "comments": 17,
-      "attitudes": 222,
+      "attitudes": 262,
       "pics": []
     },
     {
@@ -211,7 +693,7 @@
       "source": "微博网页版",
       "reposts": 4,
       "comments": 24,
-      "attitudes": 172,
+      "attitudes": 184,
       "pics": []
     },
     {
@@ -222,8 +704,8 @@
       "text": "转发微博",
       "source": "微博网页版",
       "reposts": 16,
-      "comments": 30,
-      "attitudes": 146,
+      "comments": 32,
+      "attitudes": 162,
       "pics": []
     },
     {
@@ -234,8 +716,8 @@
       "text": "有人说学霸也补课，弄得好像学霸不补课普通孩子就考得过他一样\n学霸补课不奇怪，人家竞争清北啊",
       "source": "微博网页版",
       "reposts": 5,
-      "comments": 42,
-      "attitudes": 425,
+      "comments": 45,
+      "attitudes": 476,
       "pics": []
     },
     {
@@ -245,9 +727,9 @@
       "url": "https://weibo.com/3962719063/RtSIhE7AO",
       "text": "我倒是真的认为女性用5-10%的资金，买点有色金属的股票，可以强迫自己增加全球宏观视角的能力",
       "source": "微博网页版",
-      "reposts": 51,
-      "comments": 191,
-      "attitudes": 1219,
+      "reposts": 56,
+      "comments": 200,
+      "attitudes": 1321,
       "pics": []
     },
     {
@@ -257,9 +739,9 @@
       "url": "https://weibo.com/3962719063/RtSGj2ElV",
       "text": "宁波多所初中取消早读，8点或者8点20开始上课，晚上作业9点或者10点熔断，做不完第二天到学校补，这是好事情啊 \n\n我们的学生太苦了，美国的学生太松垮了，学习要有度，既不能太松，也不能太紧，我们的学生确实是太紧绷了",
       "source": "微博网页版",
-      "reposts": 68,
-      "comments": 188,
-      "attitudes": 1375,
+      "reposts": 72,
+      "comments": 193,
+      "attitudes": 1517,
       "pics": []
     },
     {
@@ -271,7 +753,7 @@
       "source": "微博网页版",
       "reposts": 11,
       "comments": 8,
-      "attitudes": 257,
+      "attitudes": 270,
       "pics": []
     },
     {
@@ -281,9 +763,9 @@
       "url": "https://weibo.com/3962719063/RtSndyz9z",
       "text": "江浙沪12月最高气温大概率会被打破，福州报30度，武汉南昌预报了29度，杭州预报了26度，上海南京报了24度",
       "source": "微博网页版",
-      "reposts": 13,
-      "comments": 49,
-      "attitudes": 461,
+      "reposts": 14,
+      "comments": 51,
+      "attitudes": 485,
       "pics": []
     },
     {
@@ -293,9 +775,9 @@
       "url": "https://weibo.com/3962719063/RtScOexs7",
       "text": "杭州某大厂996改成965，一大进步",
       "source": "微博网页版",
-      "reposts": 22,
-      "comments": 66,
-      "attitudes": 750,
+      "reposts": 23,
+      "comments": 71,
+      "attitudes": 845,
       "pics": []
     },
     {
@@ -306,8 +788,8 @@
       "text": "林子大了，什么鸟都有，还有人说我反贼，这人居然还是我粉丝，还是在别人帖子下说的，被我看到了，我也是奇怪，他是怎么把我这个民族主义者看出一丝反贼模样的",
       "source": "微博网页版",
       "reposts": 11,
-      "comments": 189,
-      "attitudes": 1205,
+      "comments": 195,
+      "attitudes": 1295,
       "pics": []
     },
     {
@@ -319,7 +801,7 @@
       "source": "微博网页版",
       "reposts": 1,
       "comments": 11,
-      "attitudes": 254,
+      "attitudes": 266,
       "pics": []
     },
     {
@@ -331,7 +813,7 @@
       "source": "微博网页版",
       "reposts": 7,
       "comments": 13,
-      "attitudes": 157,
+      "attitudes": 166,
       "pics": []
     },
     {
@@ -341,9 +823,9 @@
       "url": "https://weibo.com/3962719063/RtS6pdPnj",
       "text": "转发微博",
       "source": "微博网页版",
-      "reposts": 12,
+      "reposts": 14,
       "comments": 5,
-      "attitudes": 121,
+      "attitudes": 130,
       "pics": []
     },
     {
@@ -353,9 +835,9 @@
       "url": "https://weibo.com/3962719063/RtS4cvzpZ",
       "text": "中国大批量取消某些商品的出口退税，欧美也是很懵的，即使中国对出口收税，也就不存在所谓补贴，中国收了税的商品，欧美在全球还是找不到能与之媲美价格和质量的替代品",
       "source": "微博网页版",
-      "reposts": 46,
-      "comments": 51,
-      "attitudes": 1156,
+      "reposts": 51,
+      "comments": 54,
+      "attitudes": 1351,
       "pics": []
     }
   ]

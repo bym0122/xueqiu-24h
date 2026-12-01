@@ -3,13 +3,49 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/1 14:00:45",
+  "crawled_at_beijing": "2026/12/1 22:09:54",
   "crawled_date": "2026-12-01",
   "harvested": 12,
-  "in24h": 2,
+  "in24h": 5,
   "login_wall": false,
-  "post_count": 2,
+  "post_count": 5,
   "posts": [
+    {
+      "id": "5371356290223917",
+      "created_at": "2026-12-01T08:43:17.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtWiN0Wfz",
+      "text": "#猪场3100头猪死亡算间接损失#\n要查这件事就得从源头查起，到底谁举报的谁立案的，问题出在哪里？\n但是最后大概率就是有个追责，不会有什么多的赔偿。\n国内只要是涉及人身损害赔偿的，金额都很少，不管是交通肇事、工商还是这种。\n劳动力不值钱，跟劳动力相关的产出也不值钱。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 17,
+      "pics": []
+    },
+    {
+      "id": "5371354717094503",
+      "created_at": "2026-12-01T08:37:02.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtWgftLBt",
+      "text": "#41岁HIV感染者曾6次征婚被骗#\n我有个初中同学的理想是成为一名医生，治愈艾滋病。\n后来他确实成为了一名医生，但没有从事研究工作，也跟他的理想越来越远了。\n不过艾滋病目前算是可控的疾病了，一方面可以阻断，一方面可以延期。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 13,
+      "pics": []
+    },
+    {
+      "id": "5371354207750693",
+      "created_at": "2026-12-01T08:35:01.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RtWfqwwjb",
+      "text": "#鸿蒙智行累计交付达163万台#\n懂车帝和刹车的事儿就翻篇了？所以最后结论是什么？\n到底懂车帝恶意测试还是什么。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 3,
+      "attitudes": 15,
+      "pics": []
+    },
     {
       "id": "5371249142006335",
       "created_at": "2026-12-01T01:37:31.000Z",
@@ -18,8 +54,8 @@
       "text": "#教官猥亵15岁女生案终审获刑8年#\n我们高中和大学军训，都有教官和女生谈恋爱的。\n大学军训结束时，一帮女生跑到教官的大巴面前哭送，哭得可伤心了。过几年这帮女生变身拳师，在网上对男生拳打脚踢。\n这些东西在心理学上都有一些专有名词的，我不记得叫啥了，反正就是对训练和调教自己的上位者有崇拜心 ...全文",
       "source": "iPhone 16",
       "reposts": 1,
-      "comments": 10,
-      "attitudes": 42,
+      "comments": 11,
+      "attitudes": 45,
       "pics": []
     },
     {
@@ -31,7 +67,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 9,
-      "attitudes": 24,
+      "attitudes": 26,
       "pics": []
     }
   ]
