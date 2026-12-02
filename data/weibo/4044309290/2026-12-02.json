@@ -1,0 +1,38 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/2 13:31:20",
+  "crawled_date": "2026-12-02",
+  "harvested": 12,
+  "in24h": 2,
+  "login_wall": false,
+  "post_count": 2,
+  "posts": [
+    {
+      "id": "5371617985171131",
+      "created_at": "2026-12-02T02:03:10.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Ru36SlHfl",
+      "text": "#巴菲特只买过2家中国公司股票#\n中石油是他买的，比亚迪是芒格主导买的，都爆赚了。\n都是港股买的，巴芒从来没有买过A股的股票，因为A股一看就不是啥正经市场，各种机制特别不完善，人为干预特别多。\n尽管大家对A股各种充满期待，但总是一次又一次的让大家失望。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 2,
+      "attitudes": 37,
+      "pics": []
+    },
+    {
+      "id": "5371604075020469",
+      "created_at": "2026-12-02T01:07:53.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Ru2Krl43j",
+      "text": "#巴菲特去世#\n默哀，致敬。\n人类历史上最伟大的投资者，对全球投资者影响最大的人。",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 2,
+      "attitudes": 41,
+      "pics": []
+    }
+  ]
+}
