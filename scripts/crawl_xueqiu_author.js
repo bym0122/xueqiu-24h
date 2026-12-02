@@ -5,6 +5,9 @@
 // 输出: data/xueqiu/<uid>/<YYYY-MM-DD>.json（按 id 去重合并，只留当天北京日期）
 const fs = require("fs");
 const path = require("path");
+const { mergePost, needsFull } = require('./crawl_integrity');
+const { browserPace } = require('./request_pace');
+const { assertReady, recordBlock } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -13,6 +16,7 @@ const uids = process.argv.slice(2).filter((a) => /^\d+$/.test(a));
 if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <uid> [uid...]"); process.exit(1); }
 
 (async () => {
+  assertReady('xueqiu');
   const list = await (await fetch(`${CDP}/json/list`)).json();
   const page = list.find((t) => t.type === "page");
   if (!page) throw new Error("没有页面，先 xq-browser start");
@@ -32,6 +36,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
     }
     for (const uid of uids) {
       const expression = `(async () => {
+        ${browserPace}
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
         const all = new Map();
@@ -40,14 +45,18 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
           const u = '/v4/statuses/user_timeline.json?user_id=${uid}&page=' + p + '&count=20';
           let j = null;
           for (let t = 0; t < 4; t++) {
+            await requestPace();
             const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
             const txt = await r.text();
+            if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(txt)) throw new Error('WAF: stop requests for 30 minutes');
+            if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
             if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
             await new Promise((s) => setTimeout(s, [5000, 12000, 25000][t] || 25000));
           }
-          if (!j) { stop = 'blocked'; break; }
+          if (!j || j.error_code || j.error_description || !Array.isArray(j.statuses)) { stop = 'blocked'; break; }
           const arr = j.statuses || [];
           if (!arr.length) { stop = 'empty'; break; }
+          const before = all.size;
           let minMs = Infinity;
           for (const s of arr) {
             if (s.created_at < minMs) minMs = s.created_at;
@@ -56,7 +65,8 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
               created_at: new Date(s.created_at).toISOString(),
               kind: s.retweet_status_id ? 'retweet' : (s.longTextForIOS ? 'long' : 'status'),
               url: 'https://xueqiu.com/' + (s.user_id || '${uid}') + '/' + s.id,
-              text: strip(s.description || s.text || '').slice(0, 2000),
+              text: strip(s.text || s.description || ''),
+              text_truncated: !!s.truncated,
               likes: s.like_count || 0,
               comments: s.reply_count || 0,
               retweets: s.retweet_count || 0,
@@ -65,15 +75,15 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
             });
           }
           if (minMs < DAY_START) { stop = 'reached-yesterday'; break; }
-          if (!j.statuses || arr.length < 20) { stop = 'end-of-pages'; break; }
-          await new Promise((s) => setTimeout(s, 1200));
+          // A filtered/short page is NOT an end marker.
+          if (all.size === before) { stop = 'no-progress'; break; }
         }
-        const todays = [...all.values()].filter((x) => new Date(x.created_at).getTime() >= DAY_START);
+        const todays = [...all.values()].filter((x) => { const ms = Date.parse(x.created_at); return ms >= DAY_START && ms < DAY_START + 86400000; });
         return { ok: true, stop, fetched: all.size, today: todays };
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
       const v = res && res.result ? res.result.value : null;
-      if (!v || !v.ok) { console.error(`[${uid}] 失败: ` + JSON.stringify(res).slice(0, 200)); continue; }
+      if (!v || !v.ok) throw new Error(`[${uid}] failed: ` + JSON.stringify(res).slice(0, 600));
 
       const dir = path.join(ROOT, "data", "xueqiu", uid);
       fs.mkdirSync(dir, { recursive: true });
@@ -89,21 +99,22 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
         post_count: v.today.length,
         source: "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
         stop_reason: v.stop,
+        coverage: v.stop === 'reached-yesterday' ? 'reached-day-boundary' : 'unverified',
       };
       if (fs.existsSync(file)) {
         try {
           const prev = JSON.parse(fs.readFileSync(file, "utf8"));
           const byId = new Map((prev.posts || []).map((p) => [p.id, p]));
-          for (const p of v.today) byId.set(p.id, { ...(byId.get(p.id) || {}), ...p });
+          for (const p of v.today) byId.set(p.id, mergePost(byId.get(p.id), p));
           rec.posts = [...byId.values()].sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
           rec.post_count = rec.posts.length;
         } catch (e) { console.error("[warn] 合并失败: " + e.message); }
       }
       fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
-      const trunc = rec.posts.filter((x) => /…$|\.\.\.$/.test(String(x.text).trim())).length;
+      const trunc = rec.posts.filter(needsFull).length;
+      if (v.stop !== 'reached-yesterday') process.exitCode = 1;
       console.log(JSON.stringify({ uid, file, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count, truncated: trunc }));
       if (trunc > 0) console.error(`⚠️ ${uid}: ${trunc} 条正文被截断（~150字摘要），收尾必须跑 fill_full_text.js`);
-      await new Promise((s) => setTimeout(s, 1000));
     }
   } finally { ws.close(); }
-})().catch((e) => { console.error("ERR: " + e.message); process.exit(1); });
+})().catch((e) => { recordBlock('xueqiu', e.message); console.error("ERR: " + e.message); process.exitCode = 1; });

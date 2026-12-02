@@ -6,6 +6,8 @@
 // 接口: /query/v1/symbol/search/status.json?symbol=<TICKER>&source=user&sort=time&page=N&count=20
 const fs = require("fs");
 const path = require("path");
+const { browserPace } = require('./request_pace');
+const { assertReady, recordBlock } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 const MIN_LIKE = Number(process.env.MIN_LIKE || 10);
@@ -29,6 +31,7 @@ if (!targets.length && !ONLY_POST) { console.log("用法: node scripts/crawl_sto
 
 async function fetchReplies(send, postId, maxPages) {
   const expression = `(async () => {
+    ${browserPace}
     const MIN_LIKE = ${MIN_LIKE};
     const out = new Map();
     const clean = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
@@ -54,8 +57,11 @@ async function fetchReplies(send, postId, maxPages) {
       const u = '/statuses/v3/comments.json?id=' + ${JSON.stringify(String(postId))} + '&type=4&size=20&max_id=' + max;
       let j = null;
       for (let t = 0; t < 3; t++) {
+        await requestPace();
         const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
         const txt = await r.text();
+        if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(txt)) throw new Error('WAF: stop requests for 30 minutes');
+        if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
         if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
         await new Promise((s) => setTimeout(s, [4000, 9000, 18000][t] || 18000));
       }
@@ -77,7 +83,6 @@ async function fetchReplies(send, postId, maxPages) {
       if (lowestLike <= MIN_LIKE && maxChildLike <= MIN_LIKE) { stop = 'below-threshold'; break; }
       if (j.next_max_id == null || String(j.next_max_id) === '-1') { stop = 'end'; break; }
       max = String(j.next_max_id);
-      await new Promise((s) => setTimeout(s, 1200));
     }
     return { ok: true, stop, pages, total, comments: out.size, list: [...out.values()] };
   })()`;
@@ -88,6 +93,7 @@ async function fetchReplies(send, postId, maxPages) {
 }
 
 (async () => {
+  assertReady('xueqiu');
   const list = await (await fetch(`${CDP}/json/list`)).json();
   const page = list.find((t) => t.type === "page");
   if (!page) throw new Error("没有页面，先 xq-browser start");
@@ -118,6 +124,7 @@ async function fetchReplies(send, postId, maxPages) {
 
     for (const { ticker, name } of targets) {
       const expression = `(async () => {
+        ${browserPace}
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
         const all = new Map();
@@ -127,8 +134,11 @@ async function fetchReplies(send, postId, maxPages) {
           const u = '/query/v1/symbol/search/status.json?comment=0&symbol=${ticker}&hl=0&source=user&sort=time&q=&type=11&page=' + p + '&count=20';
           let j = null;
           for (let t = 0; t < 4; t++) {
+            await requestPace();
             const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
             const txt = await r.text();
+            if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(txt)) throw new Error('WAF: stop requests for 30 minutes');
+            if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
             if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
             await new Promise((s) => setTimeout(s, [5000, 12000, 25000][t] || 25000));
           }
@@ -148,14 +158,14 @@ async function fetchReplies(send, postId, maxPages) {
               like: s.like_count || 0,
               comment: s.reply_count || 0,
               retweet: s.retweet_count || 0,
-              text: strip(s.description || s.text || '').slice(0, 1500),
+              text: strip(s.text || s.description || ''),
+              text_truncated: !!s.truncated,
               link: 'https://xueqiu.com/' + s.user_id + '/' + s.id,
             });
           }
           if (minMs < DAY_START) { stop = 'reached-yesterday'; break; }
           // 搜索接口可能过滤部分结果，短页不代表末页，必须继续翻。
           if (all.size === before) { stop = 'no-progress'; break; }
-          await new Promise((s) => setTimeout(s, 1200));
         }
         const todays = [...all.values()].filter((x) => new Date(x.created_at).getTime() >= DAY_START)
           .sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
@@ -163,7 +173,7 @@ async function fetchReplies(send, postId, maxPages) {
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
       const v = res && res.result ? res.result.value : null;
-      if (!v || !v.ok) { console.error(`[${ticker}] 失败: ` + JSON.stringify(res).slice(0, 200)); continue; }
+      if (!v || !v.ok) throw new Error(`[${ticker}] failed: ` + JSON.stringify(res).slice(0, 600));
 
       const hot = v.today.filter((p) => p.like > MIN_LIKE).sort((a, b) => b.like - a.like);
 
@@ -178,12 +188,9 @@ async function fetchReplies(send, postId, maxPages) {
             p.replies_stop = r.stop;
             p.replies_hot = r.list.filter((x) => x.like > MIN_LIKE).sort((a, b) => b.like - a.like);
           } catch (e) {
-            p.replies_scanned = 0;
-            p.replies_stop = "error";
-            p.replies_hot = [];
-            console.error(`  [回复] ${pid} 失败: ${e.message}`);
+            // Do not swallow a blocked reply request and continue to the next post.
+            throw e;
           }
-          await new Promise((s) => setTimeout(s, 900));
         }
       }
 
@@ -210,6 +217,7 @@ async function fetchReplies(send, postId, maxPages) {
           created_at: p.created_at,
           date: new Date(p.created_at).toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false }),
           text: p.text,
+          text_truncated: p.text_truncated,
           link: p.link,
           replies_scanned: p.replies_scanned ?? null,
           replies_total: p.replies_total ?? null,
@@ -222,7 +230,6 @@ async function fetchReplies(send, postId, maxPages) {
       const replyCount = hot.reduce((a, p) => a + (p.replies_hot ? p.replies_hot.length : 0), 0);
       console.log(JSON.stringify({ ticker, file, stop: v.stop, fetched: v.fetched, today_total: v.today.length, hot: hot.length, truncated: trunc, hot_replies: replyCount }));
       if (trunc > 0) console.error(`⚠️ ${ticker}: ${trunc} 条高赞正文被列表接口截断（~150字摘要），收尾必须跑 fill_full_text.js`);
-      await new Promise((s) => setTimeout(s, 1000));
     }
   } finally { ws.close(); }
-})().catch((e) => { console.error("ERR: " + e.message); process.exit(1); });
+})().catch((e) => { recordBlock('xueqiu', e.message); console.error("ERR: " + e.message); process.exitCode = 1; });

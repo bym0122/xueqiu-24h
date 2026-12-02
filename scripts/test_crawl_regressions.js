@@ -9,7 +9,8 @@ const start = source.indexOf('const expression = `', source.indexOf('for (const 
 assert(start >= 0);
 const end = source.indexOf('`;', start + 20) + 2;
 const dayStart = Date.parse('2026-12-01T00:00:00+08:00');
-const template = { DAY_START: dayStart, ticker: 'SH601872' };
+const { browserPace } = require('./request_pace');
+const template = { DAY_START: dayStart, ticker: 'SH601872', browserPace };
 vm.runInNewContext(source.slice(start, end).replace('const expression =', 'globalThis.expression ='), template);
 async function run(pages) {
   let calls = 0;
@@ -41,5 +42,76 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   ] };
   vm.runInNewContext(following.slice(from, to).replace('const todays =', 'globalThis.todays ='), sandbox);
   assert.equal(sandbox.todays.length, 1);
-  console.log('PASS: short pages continue, repeated pages stop, empty pages stop, Beijing date boundaries and unpadded dates');
+  const authorSource = fs.readFileSync(path.join(__dirname, 'crawl_xueqiu_author.js'), 'utf8');
+  const astart = authorSource.indexOf('const expression = `');
+  const aend = authorSource.indexOf('`;', astart + 20) + 2;
+  const at = { DAY_START: dayStart, uid: '1910783512', browserPace };
+  vm.runInNewContext(authorSource.slice(astart, aend).replace('const expression =', 'globalThis.expression ='), at);
+  async function authorRun(pages) {
+    let calls = 0;
+    const result = await vm.runInNewContext(at.expression, {
+      document: { createElement: () => ({ textContent: '', set innerHTML(s) { this.textContent = s; } }) },
+      fetch: async () => ({ text: async () => JSON.stringify({ statuses: pages[calls++] || [] }) }),
+      setTimeout: fn => fn(),
+    });
+    return { result, calls };
+  }
+  const author = await authorRun([[post(1)], [post(2)], [post(3, dayStart - 1)]]);
+  assert.equal(author.calls, 3, 'author short page must continue');
+  assert.equal(author.result.today.length, 2);
+  assert.equal(author.result.stop, 'reached-yesterday');
+  assert.equal((await authorRun([[post(1)], [post(1)]])).result.stop, 'no-progress');
+  assert.equal((await authorRun([[post(1)], []])).result.stop, 'empty');
+  let blockedCalls = 0;
+  await assert.rejects(() => vm.runInNewContext(at.expression, {
+    fetch: async () => { blockedCalls++; return { status: 403, text: async () => '<html>Denied</html>' }; },
+    setTimeout: fn => fn(),
+  }), /403/);
+  assert.equal(blockedCalls, 1, '403 must stop immediately without retrying');
+  const waits = [];
+  const paceSandbox = { setTimeout: (fn, ms) => { waits.push(ms); fn(); }, Math };
+  await vm.runInNewContext(`(async()=>{${browserPace};for(let i=0;i<11;i++)await requestPace();})()`, paceSandbox);
+  assert.equal(waits.length, 11);
+  for (let i = 0; i < waits.length; i++) {
+    assert(waits[i] >= 1200);
+    assert(waits[i] <= 2500);
+  }
+  const { needsFull, mergePost, entries, dayFiles } = require('./crawl_integrity');
+  for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
+  assert(needsFull({ text: 'no suffix but flagged', text_truncated: true }));
+  assert(!needsFull({ text: '完整正文。' }));
+  assert(needsFull({ text: '哎…', text_full: true }), 'ellipsis cannot be waived without detail verification');
+  assert(!needsFull({ text: '哎…', text_full: true, text_full_source: 'xueqiu-detail-page', detail_parser_version: 2, literal_ellipsis_verified: true }));
+  assert(!needsFull({ text: '', text_full: true, text_full_source: 'xueqiu-detail-page', detail_parser_version: 2, image_only: true, images: [{ url: 'image' }] }));
+  assert(needsFull({ text: '原帖已被作者删除', text_full: false, text_unavailable_reason: 'author-deleted' }));
+  const saved = { id: '1', text: '此前补全的完整正文。', text_full: true, text_truncated: false };
+  assert.equal(mergePost(saved, { id: '1', text: '摘要...', likes: 99 }).text, saved.text);
+  assert.equal(mergePost(saved, { id: '1', text: '摘要...', likes: 99 }).likes, 99);
+  assert.equal(entries({ posts: [{ text: 'a', replies_hot: [{ text: 'reply...' }] }], hot: [{ text: 'b' }] }).length, 3);
+  const os = require('os');
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'crawl-test-'));
+  try {
+    fs.mkdirSync(path.join(temp, 'data/following'), { recursive: true });
+    fs.mkdirSync(path.join(temp, 'data/weibo/3962719063'), { recursive: true });
+    fs.writeFileSync(path.join(temp, 'data/following/2026-12-01.json'), '{}');
+    fs.writeFileSync(path.join(temp, 'data/weibo/3962719063/2026-12-01.json'), '{}');
+    assert.equal(dayFiles('2026-12-01', temp).length, 2, 'following and weibo included');
+    const { audit } = require('./audit_crawl');
+    const { AUTHORS, WEIBO } = require('./crawl_integrity');
+    const write = (rel, value) => {
+      const target = path.join(temp, rel); fs.mkdirSync(path.dirname(target), { recursive: true });
+      fs.writeFileSync(target, JSON.stringify(value));
+    };
+    const complete = { stop_reason: 'reached-yesterday', posts: [{ id: '1', text: '完整正文。' }] };
+    for (const uid of AUTHORS) write(`data/xueqiu/${uid}/2026-12-01.json`, { ...complete, user_id: uid });
+    for (const uid of WEIBO) write(`data/weibo/${uid}/2026-12-01.json`, { ...complete, user_id: uid });
+    write('data/following/2026-12-01.json', complete);
+    for (const ticker of ['SH601872', 'SZ000933']) write(`data/stock_hot/${ticker}_2026-12-01_13-30.json`, { ...complete, ticker });
+    assert(audit('2026-12-01', temp).ok);
+    write('data/weibo/3962719063/2026-12-01.json', { ...complete, posts: [{ text: '微博未补完...全文' }] });
+    assert(!audit('2026-12-01', temp).ok, 'weibo truncation must fail audit');
+    write('data/following/2026-12-01.json', { ...complete, posts: [{ id: 'missing', author_id: AUTHORS[1], text: '正文。' }] });
+    assert(audit('2026-12-01', temp).issues.some(x => x.startsWith('author-cross-check:')));
+  } finally { fs.rmSync(temp, { recursive: true, force: true }); }
+  console.log('PASS: stock/author pagination, date boundaries, full-text preservation, all-channel selection, 403 single-request stop, random 1.2–2.5s pacing without batch rests');
 })().catch(error => { console.error(error); process.exitCode = 1; });

@@ -17,6 +17,9 @@
 
 const fs = require("fs");
 const path = require("path");
+const { mergePost } = require('./crawl_integrity');
+const { browserPace } = require('./request_pace');
+const { assertReady, recordBlock } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 
@@ -41,6 +44,7 @@ const DRY = argv.includes("--dry");
 const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
 
 (async () => {
+  assertReady('xueqiu');
   const list = await (await fetch(`${CDP}/json/list`)).json();
   const page = list.find((t) => t.type === "page");
   if (!page) throw new Error("没有可用的页面，先 xq-browser start");
@@ -74,6 +78,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     }
     const { expression } = {
       expression: `(async () => {
+        ${browserPace}
         const TODAY = ${JSON.stringify(today)};
         const DAY_START = ${dayStartMs};
         const MAX_PAGES = ${MAX_PAGES};
@@ -90,6 +95,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
           for (let t = 0; t < tries; t++) {
             let r, txt;
             try {
+              await requestPace();
               r = await fetch(url, { headers: hdr, credentials: "include" });
               txt = await r.text();
             } catch (e) {
@@ -98,6 +104,8 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
               continue;
             }
             const body = txt.trim();
+            if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(body)) throw new Error('WAF: stop requests for 30 minutes');
+            if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
             if (body.startsWith("{")) {
               try { return JSON.parse(body); } catch (e) {}
             }
@@ -141,13 +149,13 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
                 retweet_count: s.retweet_count || 0,
                 is_retweet: !!s.retweet_status_id,
                 retweet_from: rt ? (rt.user && rt.user.screen_name) || "" : null,
-                text: strip(s.description || s.text || "").slice(0, 2000),
+                text: strip(s.text || s.description || ""),
+                text_truncated: !!s.truncated,
                 time_before: s.timeBefore || null,
               });
             }
           }
           pages++;
-          await sleep(1500 + Math.floor(Math.random() * 500));
           if (minMs < DAY_START) { stopReason = "reached-yesterday"; break; }
           const next = j.next_max_id;
           if (!next || String(next) === String(maxId)) { stopReason = "no-next"; break; }
@@ -201,7 +209,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
         const prev = JSON.parse(fs.readFileSync(outFile, "utf8"));
         prevRec = prev;
         const byId = new Map((prev.posts || []).map((p) => [p.id, p]));
-        for (const p of hot) byId.set(p.id, { ...(byId.get(p.id) || {}), ...p });
+        for (const p of hot) byId.set(p.id, mergePost(byId.get(p.id), p));
         rec.posts = [...byId.values()].sort((a, b) => b.like_count - a.like_count);
         rec.hot_total = rec.posts.length;
         rec.today_total = Math.max(rec.today_total || 0, prev.today_total || 0);
@@ -210,6 +218,13 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     }
     rec.first_crawled_at = (prevRec && (prevRec.first_crawled_at || prevRec.crawled_at_beijing)) || rec.crawled_at_beijing;
     fs.writeFileSync(outFile, JSON.stringify(rec, null, 2), "utf8");
+    // Preserve all observed records, not only high-like posts, for author reconciliation.
+    const observedFile = path.join(outDir, `${today}.observed.json`);
+    const previous = fs.existsSync(observedFile) ? JSON.parse(fs.readFileSync(observedFile, 'utf8')) : { posts: [] };
+    const observed = new Map((previous.posts || []).map(p => [String(p.id), p]));
+    for (const p of todays) observed.set(String(p.id), mergePost(observed.get(String(p.id)), p));
+    fs.writeFileSync(observedFile, JSON.stringify({ date: today, source: rec.source, stop_reason: v.stopReason, crawled_at_beijing: rec.crawled_at_beijing, posts: [...observed.values()] }, null, 2));
+    if (v.stopReason !== 'reached-yesterday') process.exitCode = 1;
     console.log(
       JSON.stringify(
         { file: outFile, pages: v.pages, stop: v.stopReason, fetched: all.length, today_total: todays.length, hot_total: rec.hot_total },
@@ -221,6 +236,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     ws.close();
   }
 })().catch((e) => {
+  recordBlock('xueqiu', e.message);
   console.error("ERR: " + e.message);
   process.exit(1);
 });

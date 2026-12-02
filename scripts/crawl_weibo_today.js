@@ -8,16 +8,20 @@
 
 const fs = require("fs");
 const path = require("path");
+const { mergePost } = require('./crawl_integrity');
+const { browserPace } = require('./request_pace');
+const { assertReady, recordBlock } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
 const DAY_START = Date.parse(`${today}T00:00:00+08:00`);
 const args = process.argv.slice(2);
-const MAX_PAGES = Number((args.find((a) => a.startsWith("--max-pages=")) || "").split("=")[1] || 10);
+const MAX_PAGES = Number((args.find((a) => a.startsWith("--max-pages=")) || "").split("=")[1] || 100);
 const uids = args.filter((a) => /^\d+$/.test(a));
 if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid> [uid...] [--max-pages=10]"); process.exit(1); }
 
 (async () => {
+  assertReady('weibo');
   const list = await (await fetch(`${CDP}/json/list`)).json();
   const page = list.find((t) => t.type === "page");
   if (!page) throw new Error("没有页面，先 xq-browser start");
@@ -39,6 +43,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
 
     for (const uid of uids) {
       const expression = `(async () => {
+        ${browserPace}
         const DAY_START = ${DAY_START};
         const MAX_PAGES = ${MAX_PAGES};
         const hdr = { 'x-requested-with': 'XMLHttpRequest', 'referer': 'https://m.weibo.cn/' };
@@ -50,10 +55,14 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
           let j = null;
           for (let t = 0; t < 3; t++) {
             try {
+              await requestPace();
               const r = await fetch(url, { headers: hdr, credentials: 'include' });
-              j = await r.json();
+              const raw = await r.text();
+              if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(raw)) throw new Error('ACCESS_BLOCKED WAF');
+              if (r.status === 403 || r.status === 429) throw new Error('ACCESS_BLOCKED HTTP ' + r.status);
+              j = JSON.parse(raw);
               if (j && j.ok) break;
-            } catch (e) { err = String(e); }
+            } catch (e) { if (String(e).includes('ACCESS_BLOCKED')) throw e; err = String(e); }
             await new Promise((s) => setTimeout(s, [4000, 10000][t] || 10000));
           }
           if (!j || !j.ok) { stop = 'api:' + JSON.stringify(j && (j.msg || j.code)).slice(0, 40); break; }
@@ -72,10 +81,12 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
                   created_at: Number.isNaN(ms) ? null : new Date(ms).toISOString(),
                   kind: m.retweeted_status ? 'retweet' : (m.isLongText ? 'long' : 'status'),
                   url: 'https://weibo.com/${uid}/' + (m.bid || m.id),
-                  text: String(m.text || m.raw_text || '')
+                  text: String(m.raw_text || m.text || '')
                     .replace(/<br\\s*\\/?>/gi, '\\n').replace(/<[^>]+>/g, '')
                     .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
-                    .trim().slice(0, 2000),
+                    .trim(),
+                  text_truncated: !!m.isLongText,
+                  retweeted_status_id: m.retweeted_status ? String(m.retweeted_status.id) : null,
                   source: String(m.source || '').replace(/<[^>]+>/g, '').trim(),
                   reposts: m.reposts_count ?? null,
                   comments: m.comments_count ?? null,
@@ -92,7 +103,6 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
           if (!next || cards.length === 0) { stop = 'no-next'; break; }
           if (added === 0 && pages > 1) { stop = 'no-fresh'; break; }
           since = next;
-          await new Promise((s) => setTimeout(s, 1200));
         }
         const items = [...all.values()].filter((p) => p.created_at && new Date(p.created_at).getTime() >= DAY_START)
           .sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
@@ -100,7 +110,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
       const v = res && res.result ? res.result.value : null;
-      if (!v || !v.ok) { console.error(`[${uid}] 失败: ` + JSON.stringify(res).slice(0, 200)); continue; }
+      if (!v || !v.ok) throw new Error(`[${uid}] failed: ` + JSON.stringify(res).slice(0, 600));
 
       const dir = path.join(ROOT, "data", "weibo", uid);
       fs.mkdirSync(dir, { recursive: true });
@@ -118,19 +128,22 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         login_wall: v.fetched === 0,
         post_count: v.today.length,
         posts: v.today,
+        pages: v.pages,
+        stop_reason: v.stop,
+        coverage: v.stop === 'reached-yesterday' ? 'reached-day-boundary' : 'unverified',
       };
       if (fs.existsSync(file)) {
         try {
           const prev = JSON.parse(fs.readFileSync(file, "utf8"));
           const byId = new Map((prev.posts || []).map((p) => [p.id, p]));
-          for (const p of v.today) byId.set(p.id, { ...(byId.get(p.id) || {}), ...p });
+          for (const p of v.today) byId.set(p.id, mergePost(byId.get(p.id), p));
           rec.posts = [...byId.values()].sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
           rec.post_count = rec.posts.length;
         } catch (e) { console.error("[warn] 合并失败: " + e.message); }
       }
       fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
+      if (v.stop !== 'reached-yesterday') process.exitCode = 1;
       console.log(JSON.stringify({ uid, file, pages: v.pages, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count }));
-      await new Promise((s) => setTimeout(s, 1500));
     }
   } finally { ws.close(); }
-})().catch((e) => { console.error("ERR: " + e.message); process.exit(1); });
+})().catch((e) => { recordBlock('weibo', e.message); console.error("ERR: " + e.message); process.exitCode = 1; });
