@@ -74,7 +74,7 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(waits.length, 11);
   for (let i = 0; i < waits.length; i++) {
     assert(waits[i] >= 1200);
-    assert(waits[i] <= 2500);
+    assert(waits[i] <= 1500);
   }
   const { needsFull, mergePost, entries, dayFiles } = require('./crawl_integrity');
   for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
@@ -113,5 +113,5 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
     write('data/following/2026-12-01.json', { ...complete, posts: [{ id: 'missing', author_id: AUTHORS[1], text: '正文。' }] });
     assert(audit('2026-12-01', temp).issues.some(x => x.startsWith('author-cross-check:')));
   } finally { fs.rmSync(temp, { recursive: true, force: true }); }
-  console.log('PASS: stock/author pagination, date boundaries, full-text preservation, all-channel selection, 403 single-request stop, random 1.2–2.5s pacing without batch rests');
+  console.log('PASS: stock/author pagination, date boundaries, full-text preservation, all-channel selection, 403 single-request stop, random 1.2–1.5s pacing without batch rests');
 })().catch(error => { console.error(error); process.exitCode = 1; });

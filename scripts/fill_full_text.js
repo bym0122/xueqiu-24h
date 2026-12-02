@@ -11,7 +11,7 @@ const option = name => args.find(a => a.startsWith(`--${name}=`))?.split('=')[1]
 const date = option('date');
 const platform = option('platform');
 const dry = args.includes('--dry');
-const delay = Math.max(2500, Number(process.env.FILL_SLEEP || 3000));
+const delay = Math.max(2500, Number(process.env.FILL_SLEEP || 2500));
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 const clean = s => String(s || '').replace(/[ \t]+/g, ' ').replace(/\n{3,}/g, '\n\n').trim();
 const CDP = process.env.XQ_CDP || 'http://127.0.0.1:9222';
