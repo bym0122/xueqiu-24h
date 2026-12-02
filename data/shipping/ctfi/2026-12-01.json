@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-01",
+  "crawled_at": "2026-12-01T16:19:18.227Z",
+  "source": "上海航运交易所 CTFI",
+  "comprehensive_index": 12617.69,
+  "comprehensive_index_chg": -172.35,
+  "routes": {
+    "CT1": {
+      "index": 16894.75,
+      "index_chg": -228.14,
+      "ws": 1002.2,
+      "ws_chg": -13.53,
+      "usd_per_ton": 202.54,
+      "usd_per_ton_chg": -2.74,
+      "tce": 1068343,
+      "tce_chg": -14117,
+      "tce_eco": 1034731,
+      "tce_eco_chg": -13689
+    },
+    "CT2": {
+      "index": 6202.09,
+      "index_chg": -88.68,
+      "ws": 293.73,
+      "ws_chg": -4.2,
+      "usd_per_ton": 116.96,
+      "usd_per_ton_chg": -1.68,
+      "tce": 342168,
+      "tce_chg": -4689,
+      "tce_eco": 332186,
+      "tce_eco_chg": -4567
+    },
+    "CT4": {
+      "index": 3560,
+      "index_chg": -36.33,
+      "usd_per_ton": 131.85,
+      "usd_per_ton_chg": -1.35,
+      "tce": 244513,
+      "tce_chg": -1984,
+      "tce_eco": 230153,
+      "tce_eco_chg": -1911
+    }
+  }
+}
