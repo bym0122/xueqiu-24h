@@ -26,8 +26,10 @@ node scripts/crawl_weibo_today.js 3962719063 4044309290 || exit 1
 sleep 2
 
 echo "=== 4/5 关注流高赞 ==="
-node scripts/crawl_xueqiu_following.js || exit 1
-node scripts/reconcile_authors.js "$DATE" || exit 1
+# A non-boundary stop still leaves usable observations. Do not abort before
+# reconciliation/full-text repair: that used to turn one warning into three gaps.
+node scripts/crawl_xueqiu_following.js || fail=1
+node scripts/reconcile_authors.js "$DATE" || fail=1
 sleep 2
 
 echo "=== 5/5 补全正文（列表接口只给 ~150 字摘要）==="

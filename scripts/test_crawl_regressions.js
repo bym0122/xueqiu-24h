@@ -137,6 +137,11 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
     assert(!audit('2026-12-01', temp).ok, 'weibo truncation must fail audit');
     write('data/following/2026-12-01.json', { ...complete, posts: [{ id: 'missing', author_id: AUTHORS[1], text: '正文。' }] });
     assert(audit('2026-12-01', temp).issues.some(x => x.startsWith('author-cross-check:')));
+    write('data/weibo/3962719063/2026-12-01.json', { ...complete, user_id: '3962719063' });
+    write('data/following/2026-12-01.json', { ...complete, stop_reason: 'feed-exhausted', today_total: 1, posts: [] });
+    assert(audit('2026-12-01', temp).ok, 'a non-empty exhausted following feed is a valid terminal state');
+    write('data/following/2026-12-01.json', { ...complete, stop_reason: 'feed-exhausted', today_total: 0, posts: [] });
+    assert(!audit('2026-12-01', temp).ok, 'an exhausted feed with zero today posts is still a gap');
   } finally { fs.rmSync(temp, { recursive: true, force: true }); }
   console.log('PASS: pagination, dates, full text, audits, random 1.2–1.5s pacing; 403 has no timer; 429 honors Retry-After seconds/date; verified WAF stays separate');
 })().catch(error => { console.error(error); process.exitCode = 1; });

@@ -66,6 +66,8 @@ function finish(code, verdict, detail) {
     [
       "--headless=new",
       "--no-sandbox",
+      // 预检也必须直连：不要继承服务里的 HTTPS_PROXY
+      "--no-proxy-server",
       "--disable-gpu",
       "--disable-dev-shm-usage",
       "--disable-blink-features=AutomationControlled",

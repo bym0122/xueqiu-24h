@@ -13,9 +13,13 @@ function audit(date, root = ROOT) {
   for (const { file, rec } of docs) {
     const unresolved = entries(rec).filter(needsFull);
     const unavailable = unresolved.filter(p => p.text_unavailable_reason).map(p => ({ url: p.url || p.link, reason: p.text_unavailable_reason }));
-    files.push({ file: path.relative(root, file), saved_copies: entries(rec).length, unresolved: unresolved.length, unavailable, stop: rec.stop_reason });
-    if (unresolved.length) issues.push(`text:${path.relative(root, file)}:${unresolved.length}`);
-    if (rec.stop_reason !== 'reached-yesterday') issues.push(`coverage:${path.relative(root, file)}:${rec.stop_reason || 'unknown'}`);
+    const rel = path.relative(root, file);
+    const followingExhausted = rel === `data/following/${date}.json`
+      && rec.stop_reason === 'feed-exhausted'
+      && Number(rec.today_total || 0) > 0;
+    files.push({ file: rel, saved_copies: entries(rec).length, unresolved: unresolved.length, unavailable, stop: rec.stop_reason });
+    if (unresolved.length) issues.push(`text:${rel}:${unresolved.length}`);
+    if (rec.stop_reason !== 'reached-yesterday' && !followingExhausted) issues.push(`coverage:${rel}:${rec.stop_reason || 'unknown'}`);
   }
   for (const ticker of (process.env.STOCKS || 'SH601872 SZ000933').split(/\s+/).filter(Boolean).map(s => s.split(':')[0])) {
     if (!docs.some(d => d.rec.ticker === ticker)) issues.push(`missing:stock:${ticker}`);

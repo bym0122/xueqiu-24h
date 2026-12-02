@@ -9,5 +9,10 @@
   "post_count": 0,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary"
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-02T14:13:07.177Z",
+    "observed": 1389,
+    "added": 0
+  }
 }

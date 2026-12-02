@@ -121,6 +121,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
         const seen = new Map();
         let pages = 0;
         let stopReason = "max-pages";
+        let emptyTries = 0;
 
         for (let i = 0; i < MAX_PAGES; i++) {
           const url = "/v4/statuses/home_timeline.json?count=20" + (maxId ? "&max_id=" + maxId : "");
@@ -130,7 +131,18 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
             break;
           }
           const batch = j.home_timeline || [];
-          if (!batch.length) { stopReason = "empty-page"; break; }
+          if (!batch.length) {
+            // An empty page can be a transient filtered response, not necessarily
+            // the end of the feed. Retry the same cursor before declaring exhaustion.
+            emptyTries++;
+            if (emptyTries <= 2) {
+              await sleep(3000 * emptyTries);
+              continue;
+            }
+            stopReason = "feed-exhausted";
+            break;
+          }
+          emptyTries = 0;
           let minMs = Infinity;
           for (const s of batch) {
             if (!s || s.id == null) continue;
@@ -199,6 +211,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
       crawled_at_beijing: new Date().toLocaleString("zh-CN", { timeZone: "Asia/Shanghai", hour12: false }),
       pages: v.pages,
       stop_reason: v.stopReason,
+      coverage: v.stopReason === "reached-yesterday" ? "reached-day-boundary" : v.stopReason === "feed-exhausted" ? "feed-exhausted" : "unverified",
       fetched_total: all.length,
       today_total: todays.length,
       hot_total: hot.length,
@@ -225,7 +238,8 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     const observed = new Map((previous.posts || []).map(p => [String(p.id), p]));
     for (const p of todays) observed.set(String(p.id), mergePost(observed.get(String(p.id)), p));
     fs.writeFileSync(observedFile, JSON.stringify({ date: today, source: rec.source, stop_reason: v.stopReason, crawled_at_beijing: rec.crawled_at_beijing, posts: [...observed.values()] }, null, 2));
-    if (v.stopReason !== 'reached-yesterday') process.exitCode = 1;
+    const exhaustedWithToday = v.stopReason === 'feed-exhausted' && todays.length > 0;
+    if (v.stopReason !== 'reached-yesterday' && !exhaustedWithToday) process.exitCode = 1;
     console.log(
       JSON.stringify(
         { file: outFile, pages: v.pages, stop: v.stopReason, fetched: all.length, today_total: todays.length, hot_total: rec.hot_total },
