@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const { dayFiles, entries, needsFull, postKey } = require('./crawl_integrity');
 const { requestPace } = require('./request_pace');
-const { assertReady, recordBlock } = require('./access_cooldown');
+const { assertReady, recordBlock, browserAccess, throwIfException } = require('./access_cooldown');
 const args = process.argv.slice(2);
 const option = name => args.find(a => a.startsWith(`--${name}=`))?.split('=')[1];
 const date = option('date');
@@ -43,16 +43,23 @@ const CDP = process.env.XQ_CDP || 'http://127.0.0.1:9222';
     pending.set(id, m => { clearTimeout(timer); m.error ? reject(new Error(m.error.message)) : resolve(m.result); });
     ws.send(JSON.stringify({ id, method, params }));
   });
-  let navigationBlocked = 0;
+  let navigationBlocked = null, activePlatform = null;
   ws.onmessage = e => {
     const m = JSON.parse(e.data);
-    if (m.method === 'Network.responseReceived' && m.params?.type === 'Document' && [403, 429].includes(m.params.response?.status)) navigationBlocked = m.params.response.status;
+    if (m.method === 'Network.responseReceived' && m.params?.type === 'Document' && [403, 429].includes(m.params.response?.status)) {
+      const response = m.params.response;
+      navigationBlocked = { status: response.status, observedAt: Date.now(),
+        retryAfter: Object.entries(response.headers || {}).find(([key]) => key.toLowerCase() === 'retry-after')?.[1] ?? null };
+    }
     const done = pending.get(m.id); if (done) { pending.delete(m.id); done(m); }
   };
   await new Promise((resolve, reject) => { ws.onopen = resolve; ws.onerror = reject; });
   const evaluate = async expression => {
     const result = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true });
-    if (result.exceptionDetails) throw new Error('Browser evaluation failed');
+    if (result.exceptionDetails) {
+      try { throwIfException(result); }
+      catch (error) { if (activePlatform) recordBlock(activePlatform, error.message); throw error; }
+    }
     return result.result?.value;
   };
   let fixed = 0, failed = 0;
@@ -84,6 +91,7 @@ const CDP = process.env.XQ_CDP || 'http://127.0.0.1:9222';
     for (const [url, post] of jobs) {
       if (cache.has(url)) continue;
       const sourcePlatform = url.includes('weibo.com') ? 'weibo' : 'xueqiu';
+      activePlatform = sourcePlatform;
       assertReady(sourcePlatform);
       await requestPace();
       let info;
@@ -93,10 +101,10 @@ const CDP = process.env.XQ_CDP || 'http://127.0.0.1:9222';
         }
         const bid = url.split('/').filter(Boolean).pop();
         info = await evaluate(`(async()=>{
+          ${browserAccess}
           const r = await fetch('/statuses/extend?id=' + ${JSON.stringify(bid)}, { credentials: 'include' });
           const raw = await r.text();
-          if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(raw)) return { blocked: true, reason: 'WAF' };
-          if (r.status === 403 || r.status === 429) return { blocked: true, reason: 'HTTP ' + r.status };
+          checkAccess(r, raw);
           if (!raw.trim().startsWith('{')) return { error: 'non-json' };
           const j = JSON.parse(raw);
           const html = j.data && j.data.longTextContent;
@@ -107,11 +115,13 @@ const CDP = process.env.XQ_CDP || 'http://127.0.0.1:9222';
       } else {
         // The legacy statuses/show.json endpoint returns 403. Use the real detail page.
         host = 'xueqiu';
-        navigationBlocked = 0;
+        navigationBlocked = null;
         await send('Page.navigate', { url }); await sleep(delay);
         if (navigationBlocked) {
-          recordBlock('xueqiu', 'HTTP ' + navigationBlocked);
-          throw new Error('BLOCKED: xueqiu document HTTP ' + navigationBlocked + '; stopped current run');
+          const waf = await evaluate(`(()=> /interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(document.documentElement.innerHTML))()`);
+          if (waf) navigationBlocked.kind = 'waf';
+          recordBlock('xueqiu', navigationBlocked);
+          throw new Error('BLOCKED: xueqiu document HTTP ' + navigationBlocked.status + '; stopped current run');
         }
         const id = url.split('/').filter(Boolean).pop();
         info = await evaluate(`(()=>{

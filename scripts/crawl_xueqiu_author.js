@@ -7,7 +7,7 @@ const fs = require("fs");
 const path = require("path");
 const { mergePost, needsFull } = require('./crawl_integrity');
 const { browserPace } = require('./request_pace');
-const { assertReady, recordBlock } = require('./access_cooldown');
+const { assertReady, recordBlock, browserAccess, throwIfException } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -37,6 +37,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
     for (const uid of uids) {
       const expression = `(async () => {
         ${browserPace}
+        ${browserAccess}
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
         const all = new Map();
@@ -48,8 +49,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
             await requestPace();
             const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
             const txt = await r.text();
-            if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(txt)) throw new Error('WAF: stop requests for 30 minutes');
-            if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
+            checkAccess(r, txt);
             if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
             await new Promise((s) => setTimeout(s, [5000, 12000, 25000][t] || 25000));
           }
@@ -82,6 +82,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
         return { ok: true, stop, fetched: all.size, today: todays };
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+      throwIfException(res);
       const v = res && res.result ? res.result.value : null;
       if (!v || !v.ok) throw new Error(`[${uid}] failed: ` + JSON.stringify(res).slice(0, 600));
 

@@ -7,7 +7,7 @@
 const fs = require("fs");
 const path = require("path");
 const { browserPace } = require('./request_pace');
-const { assertReady, recordBlock } = require('./access_cooldown');
+const { assertReady, recordBlock, browserAccess, throwIfException } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 const MIN_LIKE = Number(process.env.MIN_LIKE || 10);
@@ -32,6 +32,7 @@ if (!targets.length && !ONLY_POST) { console.log("用法: node scripts/crawl_sto
 async function fetchReplies(send, postId, maxPages) {
   const expression = `(async () => {
     ${browserPace}
+    ${browserAccess}
     const MIN_LIKE = ${MIN_LIKE};
     const out = new Map();
     const clean = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
@@ -60,8 +61,7 @@ async function fetchReplies(send, postId, maxPages) {
         await requestPace();
         const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
         const txt = await r.text();
-        if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(txt)) throw new Error('WAF: stop requests for 30 minutes');
-        if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
+        checkAccess(r, txt);
         if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
         await new Promise((s) => setTimeout(s, [4000, 9000, 18000][t] || 18000));
       }
@@ -87,6 +87,7 @@ async function fetchReplies(send, postId, maxPages) {
     return { ok: true, stop, pages, total, comments: out.size, list: [...out.values()] };
   })()`;
   const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+  throwIfException(res);
   const v = res && res.result ? res.result.value : null;
   if (!v || !v.ok) throw new Error("取回复失败: " + JSON.stringify(res).slice(0, 160));
   return v;
@@ -125,6 +126,7 @@ async function fetchReplies(send, postId, maxPages) {
     for (const { ticker, name } of targets) {
       const expression = `(async () => {
         ${browserPace}
+        ${browserAccess}
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
         const all = new Map();
@@ -137,8 +139,7 @@ async function fetchReplies(send, postId, maxPages) {
             await requestPace();
             const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
             const txt = await r.text();
-            if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(txt)) throw new Error('WAF: stop requests for 30 minutes');
-            if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
+            checkAccess(r, txt);
             if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
             await new Promise((s) => setTimeout(s, [5000, 12000, 25000][t] || 25000));
           }
@@ -172,6 +173,7 @@ async function fetchReplies(send, postId, maxPages) {
         return { ok: true, stop, fetched: all.size, page_stats: pageStats, today: todays };
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+      throwIfException(res);
       const v = res && res.result ? res.result.value : null;
       if (!v || !v.ok) throw new Error(`[${ticker}] failed: ` + JSON.stringify(res).slice(0, 600));
 

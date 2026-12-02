@@ -10,7 +10,7 @@ const fs = require("fs");
 const path = require("path");
 const { mergePost } = require('./crawl_integrity');
 const { browserPace } = require('./request_pace');
-const { assertReady, recordBlock } = require('./access_cooldown');
+const { assertReady, recordBlock, browserAccess, throwIfException } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 const today = new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Shanghai", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
@@ -44,6 +44,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
     for (const uid of uids) {
       const expression = `(async () => {
         ${browserPace}
+        ${browserAccess}
         const DAY_START = ${DAY_START};
         const MAX_PAGES = ${MAX_PAGES};
         const hdr = { 'x-requested-with': 'XMLHttpRequest', 'referer': 'https://m.weibo.cn/' };
@@ -58,11 +59,10 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
               await requestPace();
               const r = await fetch(url, { headers: hdr, credentials: 'include' });
               const raw = await r.text();
-              if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(raw)) throw new Error('ACCESS_BLOCKED WAF');
-              if (r.status === 403 || r.status === 429) throw new Error('ACCESS_BLOCKED HTTP ' + r.status);
+              checkAccess(r, raw);
               j = JSON.parse(raw);
               if (j && j.ok) break;
-            } catch (e) { if (String(e).includes('ACCESS_BLOCKED')) throw e; err = String(e); }
+            } catch (e) { if (String(e).includes('CRAWL_ACCESS ')) throw e; err = String(e); }
             await new Promise((s) => setTimeout(s, [4000, 10000][t] || 10000));
           }
           if (!j || !j.ok) { stop = 'api:' + JSON.stringify(j && (j.msg || j.code)).slice(0, 40); break; }
@@ -109,6 +109,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         return { ok: true, pages, stop, err, fetched: all.size, today: items };
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+      throwIfException(res);
       const v = res && res.result ? res.result.value : null;
       if (!v || !v.ok) throw new Error(`[${uid}] failed: ` + JSON.stringify(res).slice(0, 600));
 

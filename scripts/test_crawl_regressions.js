@@ -10,7 +10,8 @@ assert(start >= 0);
 const end = source.indexOf('`;', start + 20) + 2;
 const dayStart = Date.parse('2026-12-01T00:00:00+08:00');
 const { browserPace } = require('./request_pace');
-const template = { DAY_START: dayStart, ticker: 'SH601872', browserPace };
+const { browserAccess, decision, retryAfterUntil, throwIfException } = require('./access_cooldown');
+const template = { DAY_START: dayStart, ticker: 'SH601872', browserPace, browserAccess };
 vm.runInNewContext(source.slice(start, end).replace('const expression =', 'globalThis.expression ='), template);
 async function run(pages) {
   let calls = 0;
@@ -45,7 +46,7 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   const authorSource = fs.readFileSync(path.join(__dirname, 'crawl_xueqiu_author.js'), 'utf8');
   const astart = authorSource.indexOf('const expression = `');
   const aend = authorSource.indexOf('`;', astart + 20) + 2;
-  const at = { DAY_START: dayStart, uid: '1910783512', browserPace };
+  const at = { DAY_START: dayStart, uid: '1910783512', browserPace, browserAccess };
   vm.runInNewContext(authorSource.slice(astart, aend).replace('const expression =', 'globalThis.expression ='), at);
   async function authorRun(pages) {
     let calls = 0;
@@ -68,6 +69,30 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
     setTimeout: fn => fn(),
   }), /403/);
   assert.equal(blockedCalls, 1, '403 must stop immediately without retrying');
+  const base = Date.parse('2026-12-02T06:00:00Z');
+  assert.equal(decision('HTTP 403', base), null, 'plain 403 has no platform cooldown');
+  assert.equal(decision({ status: 403 }, base), null);
+  assert.equal(decision({ status: 429, retryAfter: '120', observedAt: base }, base).until, base + 120000);
+  assert.equal(decision({ status: 429, retryAfter: '7', observedAt: base }, base).until, base + 7000);
+  assert.equal(decision({ status: 429, retryAfter: new Date(base + 45000).toUTCString() }, base).until, base + 45000);
+  assert.equal(decision({ status: 429, retryAfter: '0', observedAt: base }, base).until, base);
+  assert.equal(decision({ status: 429, retryAfter: new Date(base - 1000).toUTCString() }, base).until, base);
+  assert.equal(decision({ status: 429 }, base).source, 'local-fallback-120s-no-valid-header');
+  assert.equal(decision({ status: 429, retryAfter: 'invalid' }, base).until, base + 120000);
+  assert.equal(retryAfterUntil('1.5', base), null);
+  assert.equal(decision({ status: 403, kind: 'waf' }, base).until, base + 1800000);
+  let rateCalls = 0, rateError;
+  try {
+    await vm.runInNewContext(at.expression, {
+      fetch: async () => { rateCalls++; return { status: 429, headers: { get: () => '120' }, text: async () => 'Rate limit' }; },
+      setTimeout: fn => fn(),
+    });
+  } catch (error) { rateError = error; }
+  assert.equal(rateCalls, 1, '429 stops immediately; no retry before Retry-After');
+  const ratePolicy = decision(rateError.message, base);
+  assert.equal(ratePolicy.source, 'server-retry-after', 'browser exception must preserve the response header');
+  assert.equal(ratePolicy.retry_after, '120');
+  assert.throws(() => throwIfException({ exceptionDetails: { exception: { description: rateError.message } } }), /CRAWL_ACCESS/);
   const waits = [];
   const paceSandbox = { setTimeout: (fn, ms) => { waits.push(ms); fn(); }, Math };
   await vm.runInNewContext(`(async()=>{${browserPace};for(let i=0;i<11;i++)await requestPace();})()`, paceSandbox);
@@ -113,5 +138,5 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
     write('data/following/2026-12-01.json', { ...complete, posts: [{ id: 'missing', author_id: AUTHORS[1], text: '正文。' }] });
     assert(audit('2026-12-01', temp).issues.some(x => x.startsWith('author-cross-check:')));
   } finally { fs.rmSync(temp, { recursive: true, force: true }); }
-  console.log('PASS: stock/author pagination, date boundaries, full-text preservation, all-channel selection, 403 single-request stop, random 1.2–1.5s pacing without batch rests');
+  console.log('PASS: pagination, dates, full text, audits, random 1.2–1.5s pacing; 403 has no timer; 429 honors Retry-After seconds/date; verified WAF stays separate');
 })().catch(error => { console.error(error); process.exitCode = 1; });

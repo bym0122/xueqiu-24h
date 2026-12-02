@@ -19,7 +19,7 @@ const fs = require("fs");
 const path = require("path");
 const { mergePost } = require('./crawl_integrity');
 const { browserPace } = require('./request_pace');
-const { assertReady, recordBlock } = require('./access_cooldown');
+const { assertReady, recordBlock, browserAccess, throwIfException } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 
@@ -79,6 +79,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     const { expression } = {
       expression: `(async () => {
         ${browserPace}
+        ${browserAccess}
         const TODAY = ${JSON.stringify(today)};
         const DAY_START = ${dayStartMs};
         const MAX_PAGES = ${MAX_PAGES};
@@ -104,8 +105,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
               continue;
             }
             const body = txt.trim();
-            if (/interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(body)) throw new Error('WAF: stop requests for 30 minutes');
-            if (r.status === 403 || r.status === 429) throw new Error('HTTP ' + r.status + ': stop current run');
+            checkAccess(r, body);
             if (body.startsWith("{")) {
               try { return JSON.parse(body); } catch (e) {}
             }
@@ -168,6 +168,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
       awaitPromise: true,
     };
     const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+    throwIfException(res);
     const v = res && res.result ? res.result.value : null;
     if (!v || v.ok !== true) throw new Error("抓取失败: v=" + JSON.stringify(v).slice(0, 200) + " res=" + JSON.stringify(res).slice(0, 600));
 
