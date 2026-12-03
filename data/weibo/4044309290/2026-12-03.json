@@ -1,0 +1,73 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/3 13:55:41",
+  "crawled_date": "2026-12-03",
+  "harvested": 12,
+  "in24h": 4,
+  "login_wall": false,
+  "post_count": 4,
+  "posts": [
+    {
+      "id": "5372029467625842",
+      "created_at": "2026-12-03T05:18:15.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/RudOyvZPs",
+      "text": "回复@湘西的骄傲:几十一百多万的我遇到过，五百万的头奖从来没遇到过，生活中也没听谁说过。就是只有人“听说”，无从考证。 我问过很多很多人都是这么个说法，听说有，但并不确定真假。//@湘西的骄傲:我朋友中过300多万 真人真事",
+      "text_truncated": false,
+      "retweeted_status_id": "5372026841990457",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 3,
+      "pics": []
+    },
+    {
+      "id": "5372026841990457",
+      "created_at": "2026-12-03T05:07:49.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RudKk8lO9",
+      "text": "#丈夫瞒妻12年千万彩票奖被判分500万#\n真有人中1000万啊？",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 2,
+      "attitudes": 5,
+      "pics": []
+    },
+    {
+      "id": "5372008130155005",
+      "created_at": "2026-12-03T03:53:28.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rudg90Ek5",
+      "text": "#一句前夫哥玩笑被罚500#\n支持报警，就要严肃惩治这种脑残的网民，才能让网络世界变得更干净。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 14,
+      "pics": []
+    },
+    {
+      "id": "5371988403032553",
+      "created_at": "2026-12-03T02:35:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RucKkcIU9",
+      "text": "#黄仁勋的私生活都问得这么细#\n老黄这个劫不好度啊，感觉要拉扯好几年。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 12,
+      "pics": []
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}
