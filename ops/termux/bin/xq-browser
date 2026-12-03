@@ -1,0 +1,70 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# xq-browser — 常驻 Chromium，供 cdp-view 投屏 + 手动过验证 + 持久保存登录态
+# 用法: xq-browser [start|stop|status]
+set -uo pipefail
+
+PROFILE="${XQ_PROFILE:-$HOME/.cache/xq-browser}"
+PORT="${XQ_CDP_PORT:-9222}"
+CHROME="$PREFIX/lib/chromium/chrome"
+UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+LOG="$PREFIX/tmp/opencode/xq-browser.log"
+
+find_pid() {
+  for p in /proc/[0-9]*; do
+    pid=${p#/proc/}
+    c=$(tr '\0' ' ' 2>/dev/null < "$p/cmdline" || true)
+    # Only the browser main process owns the CDP port. A zygote also has the
+    # profile argument; killing the first such child left the browser running.
+    case "$c" in *"--type="*) continue;; esac
+    case "$c" in *"--remote-debugging-port=$PORT"*"--user-data-dir=$PROFILE"*) echo "$pid"; return 0;; esac
+  done
+  return 1
+}
+
+case "${1:-start}" in
+  start)
+    if pid=$(find_pid); then
+      echo "已在运行 pid=$pid  port=$PORT"
+      exit 0
+    fi
+    mkdir -p "$PROFILE" "$PREFIX/tmp/opencode"
+    # 抓取必须直连：OpenCode 后台服务可能带 HTTPS_PROXY，Chromium 会继承。
+    # 显式清掉代理变量，并强制 --no-proxy-server，避免雪球/微博流量走代理被风控。
+    nohup env -u HTTPS_PROXY -u HTTP_PROXY -u ALL_PROXY -u NODE_USE_ENV_PROXY \
+      -u https_proxy -u http_proxy -u all_proxy "$CHROME" \
+      --no-proxy-server \
+      --remote-debugging-port="$PORT" \
+      --remote-debugging-address=127.0.0.1 \
+      --user-data-dir="$PROFILE" \
+      --headless=new \
+      --no-sandbox \
+      --disable-dev-shm-usage \
+      --disable-blink-features=AutomationControlled \
+      --window-size=1280,860 \
+      --user-agent="$UA" \
+      --lang=zh-CN \
+      --disable-gpu \
+      https://xueqiu.com > "$LOG" 2>&1 &
+    sleep 5
+    if curl -sf "http://127.0.0.1:$PORT/json/version" >/dev/null 2>&1; then
+      echo "✓ 已启动  CDP=http://127.0.0.1:$PORT  profile=$PROFILE"
+      curl -s "http://127.0.0.1:$PORT/json/list" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{try{JSON.parse(d).filter(t=>t.type==='page').forEach(t=>console.log('  page:',t.title,'|',t.url))}catch(e){}})"
+    else
+      echo "✗ 启动失败，看日志: $LOG"
+      tail -5 "$LOG"
+      exit 1
+    fi
+    ;;
+  stop)
+    if pid=$(find_pid); then kill "$pid" 2>/dev/null; echo "已停止 pid=$pid"; else echo "没在跑"; fi
+    ;;
+  status)
+    if pid=$(find_pid); then
+      echo "运行中 pid=$pid port=$PORT"
+      curl -s "http://127.0.0.1:$PORT/json/list" | node -e "let d='';process.stdin.on('data',c=>d+=c).on('end',()=>{try{JSON.parse(d).filter(t=>t.type==='page').forEach(t=>console.log('  page:',t.title,'|',t.url))}catch(e){}})"
+    else
+      echo "未运行"
+    fi
+    ;;
+  *) echo "用法: xq-browser [start|stop|status]";;
+esac

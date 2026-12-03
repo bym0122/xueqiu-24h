@@ -1,0 +1,16 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# 无抓取：供Android周期任务、登录shell和开机入口恢复runit。
+set -eu
+export HOME="${HOME:-/data/data/com.termux/files/home}"
+export PREFIX="${PREFIX:-/data/data/com.termux/files/usr}"
+export PATH="$HOME/bin:$PREFIX/bin:/system/bin"
+export SVDIR="$PREFIX/var/service" LOGDIR="$PREFIX/var/log"
+"$PREFIX/bin/service-daemon" start >/dev/null 2>&1 || true
+for attempt in {1..12}; do
+  if "$PREFIX/bin/sv" status "$SVDIR/daily-crawl" >/dev/null 2>&1; then
+    exec "$PREFIX/bin/sv" -w 5 up "$SVDIR/daily-crawl"
+  fi
+  sleep 1
+done
+echo "daily-crawl supervisor不可用" >&2
+exit 1

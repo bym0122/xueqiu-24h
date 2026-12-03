@@ -1,0 +1,9 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# 无抓取、无浏览器：只用于验证Android JobScheduler真实执行脚本。
+set -eu
+export HOME=/data/data/com.termux/files/home
+export PREFIX=/data/data/com.termux/files/usr
+export PATH="$HOME/bin:$PREFIX/bin:/system/bin"
+export TZ=Asia/Shanghai
+mkdir -p "$HOME/.local/share"
+printf '%s pid=%s\n' "$(date '+%F %T %Z')" "$$" >> "$HOME/.local/share/daily-scheduler-probe.log"

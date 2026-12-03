@@ -1,0 +1,315 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# daily-1350 — 定时全量抓取 → 推 git → 发指令给 muse
+#
+# 两个时段，共用一个脚本，靠 DAILY_SLOT 区分：
+#   1350（兼容旧标识，默认）：周一到周五，13:30–13:45 —— job 1002，入口 ~/bin/daily-1350
+#   2200（兼容旧标识）：每天（含周末），21:30–21:45 —— job 1003，入口 ~/bin/daily-2200
+#
+# 由 termux-job-scheduler 每 15 分钟唤醒一次，脚本自己判断「时段对、当天没跑过」才真跑；
+# 否则秒退（不起浏览器、不发请求）。
+#
+# 为什么给容错窗口：Android 的周期任务不精确（Doze 里会被推迟），
+# 只卡 13:30–13:39 很容易整点错过；用「当天跑过一次就锁」来保证一天只跑一次。
+#
+# 用法:
+#   daily-1350            # 正常模式（带时间/星期/每日一次 判断）
+#   daily-1350 --force    # 忽略时间判断，立刻跑一次（手动补跑用）
+#   daily-1350 --dry      # 只打印将要发出去的消息，不抓不发
+set -uo pipefail
+
+# job-scheduler 拉起时的环境很干净：显式补齐 PATH / HOME / PREFIX，
+# 否则 daily.sh 里的 `node` 会找不到。
+export PATH="/data/data/com.termux/files/home/bin:/data/data/com.termux/files/usr/bin:/system/bin:${PATH:-}"
+HOME="${HOME:-/data/data/com.termux/files/home}"; export HOME
+PREFIX="${PREFIX:-/data/data/com.termux/files/usr}"; export PREFIX
+export TZ=Asia/Shanghai
+
+REPO="$HOME/xueqiu-24h"
+SLOT="${DAILY_SLOT:-1350}"
+case "$SLOT" in
+  1350) START=1330; END=1345; CATCHUP_AFTER=1346; WEEKDAY_ONLY=1; SLOT_LABEL="13:30" ;;
+  2200) START=2130; END=2145; CATCHUP_AFTER=2146; WEEKDAY_ONLY=0; SLOT_LABEL="21:30" ;;
+  *) echo "DAILY_SLOT 只能是 1350 或 2200（当前 $SLOT）" >&2; exit 1 ;;
+esac
+LOG="$HOME/.local/share/daily-$SLOT.log"
+STAMP="$HOME/.local/share/daily-$SLOT-lastrun"
+BIN=/data/data/com.termux/files/usr/bin
+TZ_CN="Asia/Shanghai"
+DATE="${DAILY_DATE:-$(TZ="$TZ_CN" "$BIN/date" +%F)}"   # DAILY_DATE 仅给手动测试用
+DOW="${DAILY_DOW:-$("$BIN/date" +%u)}"     # DAILY_DOW/DAILY_HHMM 仅给 --check 测试用
+HHMM="${DAILY_HHMM:-$("$BIN/date" +%H%M)}"
+FORCE=0
+DRY=0
+CATCHUP=0
+NO_SEND=0
+CHECK=0
+
+for a in "$@"; do
+  case "$a" in
+    --force) FORCE=1 ;;
+    --catchup) CATCHUP=1 ;;
+    --no-send) NO_SEND=1 ;;
+    --dry) DRY=1 ;;
+    --check) CHECK=1 ;;
+    *) echo "未知参数: $a" >&2; exit 1 ;;
+  esac
+done
+
+mkdir -p "$(dirname "$LOG")"
+log() { echo "[$(TZ="$TZ_CN" "$BIN/date" '+%F %T')] $*" | tee -a "$LOG"; }
+
+# 返回 0=该跑，1=不该跑；原因打在 stdout（只给 --check 看）
+gate() {
+  # 13:30 那档只做工作日；21:30 那档每天都做（含周末）
+  if [ "$WEEKDAY_ONLY" = "1" ]; then
+    case "$DOW" in 1|2|3|4|5) ;; *) echo "skip: 周末（这档只做工作日）"; return 1 ;; esac
+  fi
+  if [ -f "$STAMP" ] && [ "$(cat "$STAMP" 2>/dev/null)" = "$DATE" ]; then echo "skip: 今天这档已跑过"; return 1; fi
+  if [ "$SLOT" = "1350" ] && [ "$HHMM" -gt "$END" ]; then echo "skip: 已过午间最晚启动时间 13:45，不再补跑"; return 1; fi
+  if [ "$SLOT" = "2200" ] && [ "$HHMM" -gt "$END" ]; then echo "skip: 已过晚间最晚启动时间 21:45，不再补跑"; return 1; fi
+  if [ "$CATCHUP" = "1" ]; then
+    [ "$HHMM" -lt "$CATCHUP_AFTER" ] && { echo "skip: 还没到 $CATCHUP_AFTER（补跑只在窗口过后）"; return 1; }
+    return 0
+  fi
+  [ "$HHMM" -lt "$START" ] || [ "$HHMM" -gt "$END" ] && { echo "skip: 现在 $HHMM 不在 $START–$END 窗口"; return 1; }
+  return 0
+}
+
+if [ "$CHECK" = "1" ]; then
+  if gate; then echo "would-run: $SLOT_LABEL（$DATE 周$DOW $HHMM）"; exit 0; else exit 3; fi
+fi
+
+# 分钟守护与 Android 定时任务可能同时唤起，先互斥再判断每日印章。
+if [ "$DRY" = "0" ]; then
+  # Android备份任务即使在窗口外唤起，也能修复被杀的分钟守护。
+  # --check/--dry不启动服务、不抓取，便于离线验证闸门。
+  if ! "$BIN/sv" status "$PREFIX/var/service/daily-crawl" 2>/dev/null | grep -q '^run:'; then
+    "$BIN/timeout" 20 "$HOME/bin/daily-service-start" >> "$HOME/.local/share/daily-scheduler-startup.log" 2>&1 || true
+  fi
+  exec 9>"$HOME/.local/share/daily-$SLOT-run.lock"
+  "$BIN/flock" -n 9 || exit 0
+fi
+
+if [ "$DRY" = "0" ] && [ "$FORCE" = "0" ]; then
+  gate || exit 0
+  [ "$CATCHUP" = "1" ] && log "=== 补跑（定时任务可能没触发）==="
+fi
+
+[ "$DRY" = "0" ] && echo "$DATE" > "$STAMP"
+crawl_fail=0
+
+# ---- 1. 起浏览器（抓取全靠登录态 CDP）→ 全量抓取 → 关浏览器 ----
+BROWSER_OURS=0
+stop_browser() {
+  if [ "$BROWSER_OURS" = "1" ]; then
+    "$BIN/xq-browser" stop >> "$LOG" 2>&1 && log "浏览器已关"
+  fi
+}
+trap stop_browser EXIT
+
+if [ "$DRY" = "0" ]; then
+  log "=== 起浏览器 ==="
+  if "$BIN/xq-browser" status 2>/dev/null | grep -q "运行中"; then
+    log "浏览器已在运行，直接复用（跑完不关）"
+  elif "$BIN/xq-browser" start >> "$LOG" 2>&1; then
+    BROWSER_OURS=1
+  else
+    log "⚠️ 浏览器起不来，抓取大概率失败（看 $PREFIX/tmp/opencode/xq-browser.log）"
+  fi
+  log "=== 开始全量抓取 $DATE（$SLOT_LABEL）==="
+  ( cd "$REPO" && bash scripts/daily.sh "$DATE" ) >> "$LOG" 2>&1 || crawl_fail=1
+  if [ "$crawl_fail" = "0" ]; then log "抓取完成"; else log "⚠️ 抓取有步骤失败（详见日志），继续推已抓到的部分"; fi
+  stop_browser
+  BROWSER_OURS=0
+
+  # 抓取失败就别把当天锁死：清掉印章，让 15 分钟后的那一轮再试一次
+  # （窗口到 13:45 为止，过时不再自动启动或补跑）
+  if [ "$crawl_fail" != "0" ]; then
+    rm -f "$STAMP"
+    log "已清掉当天印章，下一轮（窗口内）会重试"
+  fi
+fi
+
+# ---- 2. 提交 + 推送 ----
+gh_token() {
+  "$BIN/node" -e 'const fs=require("fs");try{const c=JSON.parse(fs.readFileSync(process.env.HOME+"/.config/opencode/opencode.json","utf8"));process.stdout.write(c?.mcp?.servers?.github?.headers?.Authorization?.replace(/^Bearer /,"")||"")}catch(e){}'
+}
+
+COMMIT=""
+push_all() {
+  local token
+  cd "$REPO" || return 0
+  token=$(gh_token)
+  if [ -z "$token" ]; then log "  → 找不到 token，未推送"; return 0; fi
+  git fetch -q origin main 2>>"$LOG" || { log "  → fetch 失败，本轮不推"; return 0; }
+  if ! git merge -q --no-edit origin/main >>"$LOG" 2>&1; then
+    log "  → merge 有冲突，已 abort，本轮不推"
+    git merge --abort 2>/dev/null
+    return 0
+  fi
+  if git -c http.version=HTTP/1.1 push -q "https://x-access-token:$token@github.com/bym0122/xueqiu-24h.git" HEAD:main 2>>"$LOG"; then
+    log "  → 已推送 GitHub"
+  else
+    log "  → 推送失败"
+  fi
+}
+
+if [ "$DRY" = "0" ]; then
+  cd "$REPO"
+  git add data >> "$LOG" 2>&1
+  if ! git diff --cached --quiet 2>/dev/null; then
+    git -c user.name="termux-bot" -c user.email="termux@local" commit -q \
+      -m "data: $DATE $HHMM 抓取结果（crawl_fail=$crawl_fail，完整性见 data/quality/$DATE.json）" >> "$LOG" 2>&1
+    COMMIT=$(git rev-parse --short HEAD)
+    push_all
+  else
+    log "  （数据无变化，不提交）"
+    COMMIT=$(git rev-parse --short HEAD)
+  fi
+fi
+
+# ---- 3. 统计今天抓了什么，拼成给 muse 的消息 ----
+MSG=$("$BIN/node" - "$DATE" "$COMMIT" "$crawl_fail" "$SLOT_LABEL" <<'NODE'
+const fs = require("fs");
+const path = require("path");
+const [date, commit, crawlFail, slotLabel] = process.argv.slice(2);
+const ROOT = process.env.HOME + "/xueqiu-24h";
+const raw = "https://raw.githubusercontent.com/bym0122/xueqiu-24h/main/";
+const j = (p) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return null; } };
+const quality = j(`${ROOT}/data/quality/${date}.json`);
+const verified = crawlFail !== "1" && quality && quality.ok === true;
+
+const zh = { "9493911686": "斯托伯(雪球)", "1910783512": "新人(雪球)", "8790885129": "鹿鼎公(雪球)", "3962719063": "鹿鼎公(微博)", "4044309290": "斯托伯(微博)" };
+const lines = [];
+let totalPosts = 0;
+for (const uid of ["9493911686", "1910783512", "8790885129"]) {
+  const d = j(`${ROOT}/data/xueqiu/${uid}/${date}.json`);
+  const n = d ? (d.post_count || (d.posts || []).length) : 0;
+  totalPosts += n;
+  lines.push(`- ${zh[uid]}: ${n} 条`);
+}
+for (const uid of ["3962719063", "4044309290"]) {
+  const d = j(`${ROOT}/data/weibo/${uid}/${date}.json`);
+  const n = d ? (d.post_count || (d.posts || []).length) : 0;
+  totalPosts += n;
+  lines.push(`- ${zh[uid]}: ${n} 条`);
+}
+let stockFiles = [];
+for (const tk of ["SH601872", "SZ000933"]) {
+  let f = null;
+  try { f = fs.readdirSync(`${ROOT}/data/stock_hot`).filter((x) => x.startsWith(tk) && x.includes(date)).sort().pop(); } catch (e) {}
+  if (!f) { lines.push(`- ${tk}: 无数据`); continue; }
+  const d = j(`${ROOT}/data/stock_hot/${f}`);
+  const replyTotal = (d.hot || []).reduce((a, h) => a + ((h.replies_hot || []).length), 0);
+  lines.push(`- ${d.name}(${tk}): 讨论 ${d.today_total} 条，点赞>10 的 ${d.hot_count} 条；这些高赞帖下面点赞>10 的回复 ${replyTotal} 条`);
+  if (d.recovered_hot_count) lines.push(`  ⚠️ 高赞中 ${d.recovered_hot_count} 条由旧快照补回（recovered_from_snapshot）；点赞与回复以旧快照为准，不能当成本轮最新数据。讨论数仅是本轮接口观察数，不保证全天完整。`);
+  if (d.stop_reason !== "reached-yesterday") lines.push(`  ⚠️ 本轮未翻到昨日（${d.stop_reason}），不要把讨论数当成全天完整总数。`);
+  stockFiles.push(`P/data/stock_hot/${f}`);
+}
+const ff = j(`${ROOT}/data/following/${date}.json`);
+if (ff) lines.push(`- 我的关注流: 今日 ${ff.today_total} 条，点赞>10 的 ${ff.hot_total} 条`);
+
+// 近 7 天的长文，按字数取最长的 4 篇（给 muse 直接读全文）
+const pick = () => {
+  const out = [];
+  const cutoff = new Date(Date.now() - 7 * 864e5).toISOString().slice(0, 10);
+  try {
+    const ds = fs.readdirSync(`${ROOT}/data/articles`).filter((x) => /^\d{4}-/.test(x) && x >= cutoff).sort().reverse();
+    for (const d of ds) {
+      for (const f of fs.readdirSync(`${ROOT}/data/articles/${d}`).filter((x) => x.endsWith(".json"))) {
+        const x = j(`${ROOT}/data/articles/${d}/${f}`);
+        if (!x || (x.main_post || "").length < 800) continue;
+        out.push({ d, f, x });
+      }
+    }
+  } catch (e) {}
+  return out.sort((a, b) => (b.x.main_post || "").length - (a.x.main_post || "").length).slice(0, 4)
+    .map(({ d, f, x }) => `P/data/articles/${d}/${f} — ${x.user_name}《${(x.main_post || "").slice(0, 26).replace(/\s+/g, " ")}…》${(x.main_post || "").length}字`);
+};
+const art = pick();
+
+const P = raw;
+const out = [];
+out.push(`【${date} ${slotLabel} 抓取结果：${verified ? "验收通过" : "存在缺口"}】`);
+if (!verified) out.push("⚠️ 本轮未通过完整性验收，不得称全部抓全。缺口：" + ((quality && quality.issues) || ["缺少验收报告或有步骤失败"]).join("；"));
+if (totalPosts === 0) out.push("⚠️ 注意：三位作者今天抓到的帖子总数为 0，可能是登录态过期或被风控拦了（不是「他们没发帖」）。这份数据先别当真，以我这边核实的结果为准。");
+out.push("");
+out.push("一、今天抓了什么（远端是否已更新以推送日志为准；以下为数据路径）");
+out.push(lines.join("\n"));
+out.push(verified
+  ? "- 所保留正文及接口日期边界检查通过；不保证平台零遗漏，不含图片OCR或所有评论。"
+  : "- 仍有未补全/不可访问项或覆盖不明，不得把摘要、删帖提示、图片帖当成已补全文。");
+out.push(`- 完整性报告：P/data/quality/${date}.json`);
+if (commit) out.push(`- commit: ${commit}`);
+out.push("");
+out.push("文件路径（P = " + P + "）");
+out.push(`P/data/xueqiu/9493911686/${date}.json     斯托伯`);
+out.push(`P/data/xueqiu/1910783512/${date}.json     新人`);
+out.push(`P/data/xueqiu/8790885129/${date}.json     鹿鼎公`);
+out.push(`P/data/weibo/3962719063/${date}.json      鹿鼎公（微博）`);
+out.push(`P/data/weibo/4044309290/${date}.json      斯托伯（微博）`);
+for (const s of stockFiles) out.push(s);
+out.push(`P/data/following/${date}.json             关注流（posts 为已保存高赞子集，并非全部观察帖）`);
+out.push(`（个别股文件：hot[] 里每条带 replies_hot —— 该帖回复串里点赞>10 的回复，含楼中楼；replies_scanned 是总共扫了多少条）`);
+for (const a of art) out.push(a);
+out.push("");
+out.push("二、请你做的事");
+out.push("1. 先把上面这些 JSON 读一遍，看全文，不要只看开头两句。");
+out.push("2. 用网页版 ChatGPT 做交叉分析：问题要具体到「这几条论据成立吗、缺什么数据」，不要泛泛问。");
+out.push("3. 结合大盘与宏观：指数与成交量、利率与汇率、原油与运价（CTFI 的 CT1/CT2/CT4）、电解铝价格与库存、煤炭价格。");
+out.push("4. 结合 Notion 长期记忆：📌 三作者观点台账（跟踪复盘）4b660821-f6c5-4ccc-b62c-c48fe00a234c，看哪些判断今天被验证、哪些被推翻，需要回填就回填。");
+out.push("5. 用同花顺 MCP 拉 Chris 的真实持仓（成本价、仓位、盈亏），不要假设仓位。");
+out.push("6. 输出一份给 Chris 的分析报告 + 操作建议。");
+if (slotLabel === "13:30") {
+  out.push("盘中时效要求：请尽可能立即基于抓取内容和当前可获得的盘中数据出报告，供主人判断今天是否操作；不要等待收盘价、收盘成交量或其他收盘后信息。盘中暂时拿不到的数据要明确标为未知，不要因此延迟报告，也不要编造数据。");
+} else {
+  out.push("晚间收盘复盘要求：请结合今天的收盘价、收盘成交量及收盘后可获得的信息出报告；如果某项收盘数据暂时拿不到，明确标为未知，不要编造或用盘中数据冒充收盘数据。");
+}
+out.push("");
+out.push("三、重点帖子先用大白话讲一遍（重点要求）");
+out.push("- 把今天重要的帖子都讲一遍：谁说的、说了什么、为什么值得注意。别急着给建议，先把人话讲清楚。");
+out.push("- 用大白话，像跟朋友聊天：少用行业黑话和缩写，非用不可就顺带解释一句；不要照抄原文，不要写成研报腔。");
+out.push("- 重要的都别漏：三位作者的主帖、个股高赞帖和高赞回复、关注流里的硬货；不重要的几句带过就行。");
+out.push("- 帖子下面的讨论串一起看：如果帖子的回复里有高赞回复（尤其是补充数据、反驳、纠错或新观点的），要跟着这篇帖子一起用大白话讲清楚；没有值得讲的回复就跳过。");
+out.push("- 每条注明是谁说的 + 原帖链接，方便我回去看原文。");
+out.push("");
+out.push("四、报告要求");
+out.push("- 开头先给结论（3 条以内），再展开理由。");
+out.push("- 每条建议写清三件事：做什么、为什么、什么条件下这条建议作废（可证伪）。");
+out.push("- 点明分歧：三位作者今天谁和谁相反，你站哪边、为什么。");
+out.push("- 引用带原帖链接（雪球/微博），不编数据；拿不到的数据直接说拿不到。");
+out.push("- 落到持仓：具体标的给加/减/持有/观望 + 大致比例，不要空话。");
+out.push("");
+out.push(slotLabel === "13:30"
+  ? `（这是 13:30 盘中任务，数据截止今天 ${slotLabel} 抓取。请尽快盘中完成并把报告发给 Chris，不要等收盘。）`
+  : `（这是 21:30 晚间任务，数据截止今天 ${slotLabel} 抓取。请结合收盘情况完成报告后发给 Chris。）`);
+console.log(out.join("\n"));
+NODE
+)
+
+if [ "$DRY" = "1" ]; then
+  printf '%s\n' "$MSG" | head -60
+  echo "..."
+  echo "[dry] 共 $(printf '%s' "$MSG" | wc -c) 字节"
+  exit 0
+fi
+
+# ---- 4. 发给 muse ----
+if [ "$NO_SEND" = "1" ]; then
+  log "[no-send] 跳过发送，消息见上面日志"
+  exit 0
+fi
+if printf '%s' "$MSG" | head -c 160 | grep -q "抓取结果"; then
+  if out=$("$BIN/arelay-mcp" send muse "$MSG" 2>&1); then
+    log "已发指令给 muse: $(printf '%s' "$out" | head -c 120)"
+    "$BIN/notify" "$SLOT_LABEL 抓取结果已通知 muse；完整性见验收报告（$DATE）" >/dev/null 2>&1 || true
+  else
+    log "⚠️ 发 muse 失败: $(printf '%s' "$out" | head -2)"
+    "$BIN/notify" "⚠️ $SLOT_LABEL 抓取完成但发 muse 失败（$DATE）" >/dev/null 2>&1 || true
+  fi
+else
+  log "⚠️ 消息拼装异常，未发送"
+  "$BIN/notify" "⚠️ $SLOT_LABEL 消息拼装异常（$DATE）" >/dev/null 2>&1 || true
+fi
+
+log "=== 结束 ==="

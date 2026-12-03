@@ -1,0 +1,62 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# ensure-daily-job — 确认两个定时抓取任务还活着，掉了就重挂
+#
+#   job 1002 → ~/bin/daily-1350  工作日 13:30
+#   job 1003 → ~/bin/daily-2200  每天（含周末）21:30
+#
+# Android JobScheduler作为备份，runit分钟守护负责窗口检查。
+# --if-missing仅补缺失任务，避免反复注册重置周期。
+# Termux:API在--network none时可能返回空白，不能将退出码0视为注册成功。
+#
+# 用法: ensure-daily-job；--jobs-only --if-missing 用于守护自检，不重置正常任务
+set -uo pipefail
+export PATH="/data/data/com.termux/files/home/bin:/data/data/com.termux/files/usr/bin:/system/bin:${PATH:-}"
+HOME="${HOME:-/data/data/com.termux/files/home}"; export HOME
+PREFIX="${PREFIX:-/data/data/com.termux/files/usr}"; export PREFIX
+BIN=/data/data/com.termux/files/usr/bin
+LOG="$HOME/.local/share/daily-1350.log"
+mkdir -p "$(dirname "$LOG")"
+JOBS_ONLY=0
+IF_MISSING=0
+for arg in "$@"; do
+  case "$arg" in
+    --jobs-only) JOBS_ONLY=1 ;;
+    --if-missing) IF_MISSING=1 ;;
+    *) echo "未知参数: $arg" >&2; exit 1 ;;
+  esac
+done
+exec 7>"$HOME/.local/share/daily-scheduler-repair.lock"
+"$BIN/flock" -n 7 || exit 0
+pending=$("$BIN/timeout" 20 "$BIN/termux-job-scheduler" --pending 2>&1) || pending=""
+
+reg() {
+  local id=$1 script=$2 label=$3
+  if [ "$IF_MISSING" = 1 ] && printf '%s\n' "$pending" | grep -q "Pending Job $id:"; then
+    return 0
+  fi
+  if [ ! -x "$script" ]; then echo "⚠️ 缺少可执行脚本: $script"; return 1; fi
+  local out
+  # 保留any：none会触发当前Termux:API的输出异常。
+  # VPN可能阻止Android网络约束满足，因此另有不依赖它的分钟守护。
+  if ! out=$("$BIN/timeout" 30 "$BIN/termux-job-scheduler" --job-id "$id" --script "$script" \
+        --period-ms 900000 --network any --battery-not-low false --persisted true 2>&1); then
+    printf '%s\n' "job $id 注册失败: $out" >&2
+    return 1
+  fi
+  echo "[$(date '+%F %T')] 注册 job $id ($label): $(printf '%s' "$out" | head -c 110)" >> "$LOG"
+  if ! "$BIN/timeout" 20 "$BIN/termux-job-scheduler" --pending | grep -q "Pending Job $id:"; then
+    echo "job $id 注册后未确认，不能报告成功" >&2
+    return 1
+  fi
+  echo "job $id 已注册并确认：$label"
+}
+
+result=0
+reg 1002 "$HOME/bin/daily-1350" "工作日 13:30" || result=1
+reg 1003 "$HOME/bin/daily-2200" "每天 21:30（含周末）" || result=1
+
+if [ "$JOBS_ONLY" = 0 ]; then
+  "$BIN/timeout" 20 "$HOME/bin/daily-service-start" 7>&- || result=1
+  "$BIN/sv" status "$PREFIX/var/service/daily-crawl" || result=1
+fi
+exit "$result"

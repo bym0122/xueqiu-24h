@@ -1,0 +1,42 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# 每分钟检查午间及晚间启动窗口；JobScheduler 仍保留作独立备份。
+# 独立进程不是 Android 精确闹钟：强停/休眠仍可能阻止执行。
+set -uo pipefail
+export PATH="/data/data/com.termux/files/home/bin:/data/data/com.termux/files/usr/bin:/system/bin:${PATH:-}"
+HOME="${HOME:-/data/data/com.termux/files/home}"; export HOME
+PREFIX="${PREFIX:-/data/data/com.termux/files/usr}"; export PREFIX
+export TZ=Asia/Shanghai
+unset DAILY_DATE DAILY_DOW DAILY_HHMM DAILY_SLOT
+STATE="$HOME/.local/share"
+mkdir -p "$STATE"
+exec 8>"$STATE/daily-midday-watch.lock"
+flock -n 8 || exit 0
+printf '%s\n' "$$" > "$STATE/daily-midday-watch.pid"
+echo "[$(date '+%F %T')] minute watchdog started pid=$$"
+last_jobs_check=0
+while :; do
+  now=$(date +%s)
+  printf '%s %s\n' "$now" "$$" > "$STATE/daily-midday-watch.heartbeat"
+  # 每5分钟自检丢失的Android任务，只补缺，不重置尚正常的周期。
+  if [ $((now - last_jobs_check)) -ge 300 ]; then
+    # API异常/超时时不能阻塞窗口检查；修复进程不继承守护锁。
+    ( "$HOME/bin/ensure-daily-job" --jobs-only --if-missing || echo "[$(date '+%F %T')] scheduler repair failed" ) 8>&- &
+    last_jobs_check=$now
+  fi
+  today=$(date +%F)
+  attempted=$(cat "$STATE/daily-midday-watch-attempt" 2>/dev/null || true)
+  if [ "$attempted" != "$today" ] && "$HOME/bin/daily-1350" --check >/dev/null 2>&1; then
+    # 本守护每天只触发一次；失败重试仍交给原来的 15 分钟任务，避免密集请求。
+    printf '%s\n' "$today" > "$STATE/daily-midday-watch-attempt"
+    echo "[$(date '+%F %T')] dispatch midday crawl"
+    "$HOME/bin/daily-1350" 8>&- >> "$STATE/daily-1350.log" 2>&1 &
+  fi
+  evening_attempted=$(cat "$STATE/daily-evening-watch-attempt" 2>/dev/null || true)
+  if [ "$evening_attempted" != "$today" ] && "$HOME/bin/daily-2200" --check >/dev/null 2>&1; then
+    printf '%s\n' "$today" > "$STATE/daily-evening-watch-attempt"
+    echo "[$(date '+%F %T')] dispatch evening crawl"
+    "$HOME/bin/daily-2200" 8>&- >> "$STATE/daily-2200.log" 2>&1 &
+  fi
+  # 不让sleep继承守护锁；主进程被杀后runit才能立即拉起新进程。
+  sleep 60 8>&-
+done

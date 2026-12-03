@@ -1,0 +1,6 @@
+#!/data/data/com.termux/files/usr/bin/bash
+# daily-2200 — 保留旧入口名，每天 21:30（含周末）全量抓取
+# job 1003 每15分钟唤醒，分钟守护辅助；仅21:30–21:45且当天没跑过才启动
+export PATH="/data/data/com.termux/files/home/bin:/data/data/com.termux/files/usr/bin:/system/bin:${PATH:-}"
+HOME="${HOME:-/data/data/com.termux/files/home}"
+DAILY_SLOT=2200 exec "$HOME/bin/daily-1350" "$@"

@@ -1,0 +1,6 @@
+#!/data/data/com.termux/files/usr/bin/sh
+export HOME=/data/data/com.termux/files/home
+export PREFIX=/data/data/com.termux/files/usr
+export PATH="$HOME/bin:$PREFIX/bin:/system/bin"
+mkdir -p "$HOME/.local/share"
+exec "$HOME/bin/daily-midday-watch" >> "$HOME/.local/share/daily-midday-watch.log" 2>&1

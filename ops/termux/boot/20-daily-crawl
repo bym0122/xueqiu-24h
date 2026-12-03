@@ -1,0 +1,5 @@
+#!/data/data/com.termux/files/usr/bin/bash
+export HOME=/data/data/com.termux/files/home
+export PREFIX=/data/data/com.termux/files/usr
+export PATH="$HOME/bin:$PREFIX/bin:/system/bin"
+"$HOME/bin/ensure-daily-job" --if-missing >> "$HOME/.local/share/daily-scheduler-startup.log" 2>&1
