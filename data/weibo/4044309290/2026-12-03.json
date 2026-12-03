@@ -3,13 +3,80 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/3 13:55:41",
+  "crawled_at_beijing": "2026/12/3 21:31:47",
   "crawled_date": "2026-12-03",
   "harvested": 12,
-  "in24h": 4,
+  "in24h": 8,
   "login_wall": false,
-  "post_count": 4,
+  "post_count": 8,
   "posts": [
+    {
+      "id": "5372144378711245",
+      "created_at": "2026-12-03T12:54:52.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/4044309290/RugNTAybX",
+      "text": "#加密货币全网爆仓#\n就在前年，我和一个大学老师还有几个做IT讨论加密货币。他们非常笃信比特币能成为世界货币，而且认为比特币几乎不可能被解锁，无可取代。\n我当然不这么认为，因为加密货币从来不只有比特币，而且加密货币本身是一种技术，他需要得到信用背书才有价值。全球给加密货币背书的主要就是美元玩家，科技圈那帮人，然后是暗网。\n而且加密货币这种技术不存在说绝对的安全，因为它就是一种虚拟的技术，他没有物理实体，它需要依托于其他物理才能存在。他永远都存在这个技术迭代的风险，也就是它绝对不是有限的，他理论上是无限的，可以有比特币，也可以猪狗币，傻子币……\n当时我还举了一个星球大战里面信用币的一个例子，之所以能流通，那是银河系几大势力都认。\n当然大家认知不同，属于鸡同鸭讲。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 8,
+      "pics": [],
+      "text_before_full": "#加密货币全网爆仓#\n就在前年，我和一个大学老师还有几个做IT讨论加密货币。他们非常笃信比特币能成为世界货币，而且认为比特币几乎不可能被解锁，无可取代。\n我当然不这么认为，因为加密货币从来不只有比特币，而且加密货币本身是一种技术，他需要得到信用背书才有价值。全球给加密货币背书的主要就是 ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-03T13:33:43.560Z"
+    },
+    {
+      "id": "5372138248738835",
+      "created_at": "2026-12-03T12:30:31.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/RugE0AFmX",
+      "text": "回复@卡尔荣格2:过去抽查是一年抽查5%，而且是人工的，查了有问题还要和学校沟通，最终认定违规的极少。 现在如果AI查，那有问题的就很多了。 不过这样可能也会矫枉过正，因为明显我们对论文的标准和审核过程有问题。//@卡尔荣格2:没错，以前查假颇有门槛，但ai让知识平权，只要有兴趣查，很少能接受考验。他的老师施一公也查查吧",
+      "text_truncated": false,
+      "retweeted_status_id": "5372120374446661",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 3,
+      "pics": [],
+      "text_before_full": "回复@卡尔荣格2:过去抽查是一年抽查5%，而且是人工的，查了有问题还要和学校沟通，最终认定违规的极少。 现在如果AI查，那有问题的就很多了。 不过这样可能也会矫枉过正，因为明显我们对论文的标准和审核过程有问题。//@卡尔荣格2:没错，以前查假颇有门槛，但ai让知识平权，只要有兴趣查，很少能接受考",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-03T13:33:45.103Z"
+    },
+    {
+      "id": "5372120374446661",
+      "created_at": "2026-12-03T11:19:29.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RugbbiEMl",
+      "text": "#颜宁团队论文该不该放大镜查#\n让子弹再飞一会儿。\n教育部可以启用AI进行全面扫描查询，倒查20年，大概也就一半以上的论文有问题吧。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 3,
+      "attitudes": 13,
+      "pics": []
+    },
+    {
+      "id": "5372118087764751",
+      "created_at": "2026-12-03T11:10:24.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rug7uwzXV",
+      "text": "#反腐倡廉##反贪反腐反贪官!扫黑除恶打诈骗##十八大微学习# \n十八大以后抓了12个曾任省一把手的官员，山东籍6人，湖南籍5人，这两个省加起来超过一半了。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 5,
+      "pics": [
+        "https://wx1.sinaimg.cn/mw2000/f10f432agy1ijnw95mh0nj20nc34mttg.jpg",
+        "https://wx4.sinaimg.cn/mw2000/f10f432agy1ijnw94qyz7j20wr1djtdj.jpg"
+      ]
+    },
     {
       "id": "5372029467625842",
       "created_at": "2026-12-03T05:18:15.000Z",
@@ -21,7 +88,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 0,
-      "attitudes": 3,
+      "attitudes": 5,
       "pics": []
     },
     {
@@ -35,7 +102,7 @@
       "source": "iPhone 16",
       "reposts": 1,
       "comments": 2,
-      "attitudes": 5,
+      "attitudes": 10,
       "pics": []
     },
     {
@@ -49,7 +116,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 1,
-      "attitudes": 14,
+      "attitudes": 19,
       "pics": []
     },
     {
@@ -63,7 +130,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 1,
-      "attitudes": 12,
+      "attitudes": 16,
       "pics": []
     }
   ],
