@@ -1,0 +1,77 @@
+{
+  "user_id": "3962719063",
+  "profile_url": "https://weibo.com/u/3962719063",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/5 21:33:58",
+  "crawled_date": "2026-12-05",
+  "harvested": 10,
+  "in24h": 4,
+  "login_wall": false,
+  "post_count": 4,
+  "posts": [
+    {
+      "id": "5372863034165723",
+      "created_at": "2026-12-05T12:30:33.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ruzv1htH5",
+      "text": "获奖了，但是年度收益为负，羞煞某也",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 13,
+      "comments": 200,
+      "attitudes": 951,
+      "pics": [
+        "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ijq9wpulqgj21400u00y0.jpg"
+      ]
+    },
+    {
+      "id": "5372712149321610",
+      "created_at": "2026-12-05T02:30:59.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RuvzED6Yy",
+      "text": "虽然听不懂，但是不妨碍我爱看",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 4,
+      "comments": 48,
+      "attitudes": 331,
+      "pics": [
+        "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ijpskvilgoj20u01sk0x8.jpg"
+      ]
+    },
+    {
+      "id": "5372660419657748",
+      "created_at": "2026-12-04T23:05:25.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RuuedEwq8",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5372539691076918",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 49,
+      "comments": 60,
+      "attitudes": 377,
+      "pics": []
+    },
+    {
+      "id": "5372659131221240",
+      "created_at": "2026-12-04T23:00:19.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ruuc957Hq",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5372569965822411",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 50,
+      "comments": 39,
+      "attitudes": 581,
+      "pics": []
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}

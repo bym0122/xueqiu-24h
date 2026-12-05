@@ -1,0 +1,41 @@
+{
+  "user_id": "8790885129",
+  "profile_url": "https://xueqiu.com/u/8790885129",
+  "window": "today",
+  "posts": [
+    {
+      "id": "419980460",
+      "created_at": "2026-12-05T12:31:13.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/8790885129/419980460",
+      "text": "获奖了，但是年度收益却是负数，羞煞某也",
+      "text_truncated": false,
+      "likes": 867,
+      "comments": 128,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "author": "超级鹿鼎公",
+      "author_id": 8790885129,
+      "created_at_bj": "2026/12/5 20:31:13",
+      "like_count": 867,
+      "reply_count": 128,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "今天 20:31",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-05T13:33:27.787Z",
+  "crawled_date": "2026-12-05",
+  "deep": false,
+  "post_count": 1,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-05T13:35:23.165Z",
+    "observed": 617,
+    "added": 0
+  }
+}

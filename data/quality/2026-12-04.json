@@ -1,12 +1,12 @@
 {
   "date": "2026-12-04",
-  "checked_at": "2026-12-04T13:37:04.511Z",
+  "checked_at": "2026-12-04T14:23:10.426Z",
   "ok": false,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-04.json",
-      "saved_copies": 22,
+      "saved_copies": 26,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -61,6 +61,13 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-04_22-18.json",
+      "saved_copies": 369,
+      "unresolved": 4,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-04_13-31.json",
       "saved_copies": 42,
       "unresolved": 0,
@@ -73,9 +80,18 @@
       "unresolved": 4,
       "unavailable": [],
       "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-04_22-18.json",
+      "saved_copies": 125,
+      "unresolved": 5,
+      "unavailable": [],
+      "stop": "reached-yesterday"
     }
   ],
   "issues": [
-    "text:data/stock_hot/SZ000933_2026-12-04_21-30.json:4"
+    "text:data/stock_hot/SH601872_2026-12-04_22-18.json:4",
+    "text:data/stock_hot/SZ000933_2026-12-04_21-30.json:4",
+    "text:data/stock_hot/SZ000933_2026-12-04_22-18.json:5"
   ]
 }
