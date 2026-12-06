@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-06",
+  "checked_at": "2026-12-06T13:33:16.312Z",
+  "ok": true,
+  "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
+  "files": [
+    {
+      "file": "data/xueqiu/9493911686/2026-12-06.json",
+      "saved_copies": 13,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/1910783512/2026-12-06.json",
+      "saved_copies": 37,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/8790885129/2026-12-06.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/3962719063/2026-12-06.json",
+      "saved_copies": 4,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/4044309290/2026-12-06.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/following/2026-12-06.json",
+      "saved_copies": 165,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2026-12-06_21-30.json",
+      "saved_copies": 41,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-06_21-30.json",
+      "saved_copies": 26,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    }
+  ],
+  "issues": []
+}
