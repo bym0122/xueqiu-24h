@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-07",
+  "checked_at": "2026-12-07T05:35:24.220Z",
+  "ok": false,
+  "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
+  "files": [
+    {
+      "file": "data/xueqiu/9493911686/2026-12-07.json",
+      "saved_copies": 26,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/1910783512/2026-12-07.json",
+      "saved_copies": 10,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/8790885129/2026-12-07.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/3962719063/2026-12-07.json",
+      "saved_copies": 12,
+      "unresolved": 1,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/4044309290/2026-12-07.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/following/2026-12-07.json",
+      "saved_copies": 160,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2026-12-07_13-30.json",
+      "saved_copies": 74,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2026-12-07_13-33.json",
+      "saved_copies": 75,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-07_13-30.json",
+      "saved_copies": 28,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-07_13-33.json",
+      "saved_copies": 28,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    }
+  ],
+  "issues": [
+    "text:data/weibo/3962719063/2026-12-07.json:1"
+  ]
+}
