@@ -1,0 +1,45 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/8 13:31:22",
+  "crawled_date": "2026-12-08",
+  "harvested": 12,
+  "in24h": 2,
+  "login_wall": false,
+  "post_count": 2,
+  "posts": [
+    {
+      "id": "5373784410554751",
+      "created_at": "2026-12-08T01:31:45.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RuXt72kjB",
+      "text": "#汤家凤质问安徽李鸿章研究中心#\n李鸿章算卖国贼吗？历史书上现在这么定义的？很久没看历史教材了，有人能告诉我不？",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 9,
+      "attitudes": 18,
+      "pics": []
+    },
+    {
+      "id": "5373764436495141",
+      "created_at": "2026-12-08T00:12:24.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RuWWTrfGl",
+      "text": "#张震岳#\n张震岳发这些不奇怪啊，你听他的歌就是非常骚气和奔放的\n出不出轨的让别人老婆去抓就行了。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 4,
+      "attitudes": 23,
+      "pics": []
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}
