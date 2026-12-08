@@ -1,19 +1,19 @@
 {
   "date": "2026-12-08",
-  "checked_at": "2026-12-08T05:33:10.967Z",
+  "checked_at": "2026-12-08T13:35:02.330Z",
   "ok": true,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-08.json",
-      "saved_copies": 6,
+      "saved_copies": 16,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/1910783512/2026-12-08.json",
-      "saved_copies": 19,
+      "saved_copies": 55,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -27,24 +27,24 @@
     },
     {
       "file": "data/weibo/3962719063/2026-12-08.json",
-      "saved_copies": 12,
+      "saved_copies": 28,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/weibo/4044309290/2026-12-08.json",
-      "saved_copies": 2,
+      "saved_copies": 3,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/following/2026-12-08.json",
-      "saved_copies": 147,
+      "saved_copies": 308,
       "unresolved": 0,
       "unavailable": [],
-      "stop": "reached-yesterday"
+      "stop": "feed-exhausted"
     },
     {
       "file": "data/stock_hot/SH601872_2026-12-08_13-30.json",
@@ -54,8 +54,22 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-08_21-31.json",
+      "saved_copies": 143,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-08_13-30.json",
       "saved_copies": 32,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-08_21-31.json",
+      "saved_copies": 66,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"

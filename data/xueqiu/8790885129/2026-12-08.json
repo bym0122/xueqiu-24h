@@ -3,7 +3,7 @@
   "profile_url": "https://xueqiu.com/u/8790885129",
   "window": "today",
   "posts": [],
-  "crawled_at_beijing": "2026-12-08T05:30:36.259Z",
+  "crawled_at_beijing": "2026-12-08T13:31:06.617Z",
   "crawled_date": "2026-12-08",
   "deep": false,
   "post_count": 0,
@@ -11,8 +11,8 @@
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary",
   "cross_check": {
-    "at": "2026-12-08T05:32:41.846Z",
-    "observed": 534,
+    "at": "2026-12-08T13:34:37.490Z",
+    "observed": 1166,
     "added": 0
   }
 }

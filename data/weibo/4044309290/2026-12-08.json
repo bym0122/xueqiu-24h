@@ -3,13 +3,31 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/8 13:31:22",
+  "crawled_at_beijing": "2026/12/8 21:32:47",
   "crawled_date": "2026-12-08",
   "harvested": 12,
-  "in24h": 2,
+  "in24h": 3,
   "login_wall": false,
-  "post_count": 2,
+  "post_count": 3,
   "posts": [
+    {
+      "id": "5373906487611900",
+      "created_at": "2026-12-08T09:36:52.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/Rv0E0vWcA",
+      "text": "清政府割地赔款，满清皇室大食大腐剥削全国百姓，算不算卖国？李鸿章忠的肯定是清政府吧，那他卖不卖国取决于对国的定义。如果认为当时的中国就属于爱新觉罗，那他算不上。如果认为中国属于全国人民，那他也好、各种军阀也好、各种红顶商人、包括满清皇室，都算卖国。//@lyc卢:不算卖国贼，但和军阀无异，当清政府利益和自己利益一致，选择爱国，当清政府利益和自己利益不一致，选择卖清政府，本质上也属于变相卖国",
+      "text_truncated": false,
+      "retweeted_status_id": "5373784410554751",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 14,
+      "pics": [],
+      "text_before_full": "清政府割地赔款，满清皇室大食大腐剥削全国百姓，算不算卖国？李鸿章忠的肯定是清政府吧，那他卖不卖国取决于对国的定义。如果认为当时的中国就属于爱新觉罗，那他算不上。如果认为中国属于全国人民，那他也好、各种军阀也好、各种红顶商人、包括满清皇室，都算卖国。//",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-08T13:34:49.356Z"
+    },
     {
       "id": "5373784410554751",
       "created_at": "2026-12-08T01:31:45.000Z",
@@ -19,9 +37,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "iPhone 16",
-      "reposts": 0,
-      "comments": 9,
-      "attitudes": 18,
+      "reposts": 1,
+      "comments": 23,
+      "attitudes": 51,
       "pics": []
     },
     {
@@ -35,7 +53,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 4,
-      "attitudes": 23,
+      "attitudes": 25,
       "pics": []
     }
   ],
