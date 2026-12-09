@@ -1,0 +1,59 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/9 13:31:09",
+  "crawled_date": "2026-12-09",
+  "harvested": 12,
+  "in24h": 3,
+  "login_wall": false,
+  "post_count": 3,
+  "posts": [
+    {
+      "id": "5374176860836272",
+      "created_at": "2026-12-09T03:31:14.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rv7G63vyg",
+      "text": "#中国成第三大黄金储备国#\n那总量其实也很少，和国际经济地位不匹配。\n接着买。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 0,
+      "attitudes": 19,
+      "pics": []
+    },
+    {
+      "id": "5374176781404774",
+      "created_at": "2026-12-09T03:30:55.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rv7FY5TrE",
+      "text": "#房贷断供房子没了还欠银行钱#\n国内是这样的，银行有追索权，你房子没了照样一直还贷。\n国内有些地方没有追索权，有些地方有。\n现在还有爷孙贷好像？",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 1,
+      "attitudes": 16,
+      "pics": []
+    },
+    {
+      "id": "5374138090783708",
+      "created_at": "2026-12-09T00:57:10.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rv6Fz3hSs",
+      "text": "#惠州海景房50多万跌到10万出头#\n成都视高150万的房子，现在也只能卖50多万了。\n关键是，惠州的房子好歹还能自己住着度假，偶尔玩一玩。视高就是个乡镇底子，远离城区和景区，入住率极低，旅游和养老都不沾边，买了根本就是纯浪费。\n同样的坑还是燕郊，这是全国最的两个房坑了吧。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 3,
+      "comments": 24,
+      "attitudes": 38,
+      "pics": []
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}
