@@ -3,13 +3,69 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/9 13:31:08",
+  "crawled_at_beijing": "2026/12/9 21:41:33",
   "crawled_date": "2026-12-09",
-  "harvested": 30,
-  "in24h": 26,
+  "harvested": 40,
+  "in24h": 30,
   "login_wall": false,
-  "post_count": 26,
+  "post_count": 30,
   "posts": [
+    {
+      "id": "5374273807975413",
+      "created_at": "2026-12-09T09:56:27.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RvacsxsLH",
+      "text": "回复@不要噶我:鼓什么掌啊，净事房割了是非根就安全了[笑cry]//@不要噶我:鼓掌也不能带套[doge]",
+      "text_truncated": false,
+      "retweeted_status_id": "5374233075254987",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 29,
+      "attitudes": 173,
+      "pics": []
+    },
+    {
+      "id": "5374233075254987",
+      "created_at": "2026-12-09T07:14:36.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rv98Lm33R",
+      "text": "刚看到一句话：炒股的，就不要开摩托了，毕竟开摩托需要带头亏",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 46,
+      "comments": 183,
+      "attitudes": 1057,
+      "pics": []
+    },
+    {
+      "id": "5374229706965645",
+      "created_at": "2026-12-09T07:01:12.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rv93kte57",
+      "text": "回复@老战警:危房死人了你负责？农村你自己可以决定是不是重新盖，城市怎么更新旧房？//@老战警:为啥都要政府解决，农村的老房子政府不能解决吗",
+      "text_truncated": false,
+      "retweeted_status_id": "5374154574398406",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 4,
+      "comments": 19,
+      "attitudes": 140,
+      "pics": []
+    },
+    {
+      "id": "5374229088305702",
+      "created_at": "2026-12-09T06:58:45.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rv92kyQGW",
+      "text": "回复@南京陪诊的每一天:你不识字？[嘻嘻]//@南京陪诊的每一天:按这比例 80后没有未婚的了？绝对不可能 我身边就有两未婚[doge]",
+      "text_truncated": false,
+      "retweeted_status_id": "5374125894010499",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 1,
+      "comments": 43,
+      "attitudes": 196,
+      "pics": []
+    },
     {
       "id": "5374168905287023",
       "created_at": "2026-12-09T02:59:37.000Z",
@@ -19,9 +75,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 14,
-      "comments": 65,
-      "attitudes": 472,
+      "reposts": 21,
+      "comments": 81,
+      "attitudes": 773,
       "pics": []
     },
     {
@@ -29,14 +85,18 @@
       "created_at": "2026-12-09T02:30:30.000Z",
       "kind": "retweet",
       "url": "https://weibo.com/3962719063/Rv7hsbPeq",
-      "text": "回复@用户5790678052:你不要装逼，普通老破小家庭装修就是8万10万的//@用户5790678052:二十万不够装修的//@挖地瓜的超级鹿鼎公:回复@小仓鼠团团是文文:让他产权置换，搬到附近类似小区，更好楼层，差不多面积，再给他20万现金，你看他搬不搬//@小仓鼠团团是文文:谁出钱啊，老爷爷老婆婆没几天活头也不",
-      "text_truncated": true,
+      "text": "回复@用户5790678052:你不要装逼，普通老破小家庭装修就是8万10万的//@用户5790678052:二十万不够装修的//@挖地瓜的超级鹿鼎公:回复@小仓鼠团团是文文:让他产权置换，搬到附近类似小区，更好楼层，差不多面积，再给他20万现金，你看他搬不搬//@小仓鼠团团是文文:谁出钱啊，老爷爷老婆婆没几天活头也不想出钱",
+      "text_truncated": false,
       "retweeted_status_id": "5374154574398406",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 48,
-      "attitudes": 246,
-      "pics": []
+      "reposts": 3,
+      "comments": 64,
+      "attitudes": 359,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "回复@用户5790678052:你不要装逼，普通老破小家庭装修就是8万10万的//@用户5790678052:二十万不够装修的//@挖地瓜的超级鹿鼎公:回复@小仓鼠团团是文文:让他产权置换，搬到附近类似小区，更好楼层，差不多面积，再给他20万现金，你看他搬不搬//@小仓鼠团团是文文:谁出钱啊，老爷爷老婆婆没几天活头也不",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-09T13:46:23.715Z"
     },
     {
       "id": "5374161016591558",
@@ -48,8 +108,8 @@
       "retweeted_status_id": null,
       "source": "微博网页版",
       "reposts": 5,
-      "comments": 97,
-      "attitudes": 504,
+      "comments": 120,
+      "attitudes": 706,
       "pics": []
     },
     {
@@ -62,8 +122,8 @@
       "retweeted_status_id": "5374154574398406",
       "source": "微博网页版",
       "reposts": 2,
-      "comments": 12,
-      "attitudes": 133,
+      "comments": 15,
+      "attitudes": 165,
       "pics": []
     },
     {
@@ -75,9 +135,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374154574398406",
       "source": "微博网页版",
-      "reposts": 6,
-      "comments": 19,
-      "attitudes": 116,
+      "reposts": 9,
+      "comments": 20,
+      "attitudes": 156,
       "pics": []
     },
     {
@@ -89,9 +149,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374154574398406",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 2,
-      "attitudes": 103,
+      "reposts": 4,
+      "comments": 4,
+      "attitudes": 147,
       "pics": []
     },
     {
@@ -103,9 +163,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 18,
-      "comments": 49,
-      "attitudes": 294,
+      "reposts": 31,
+      "comments": 67,
+      "attitudes": 402,
       "pics": []
     },
     {
@@ -117,9 +177,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 0,
-      "comments": 7,
-      "attitudes": 100,
+      "reposts": 1,
+      "comments": 8,
+      "attitudes": 131,
       "pics": []
     },
     {
@@ -131,9 +191,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 1,
-      "comments": 7,
-      "attitudes": 101,
+      "reposts": 2,
+      "comments": 9,
+      "attitudes": 136,
       "pics": []
     },
     {
@@ -141,14 +201,18 @@
       "created_at": "2026-12-09T01:58:45.000Z",
       "kind": "retweet",
       "url": "https://weibo.com/3962719063/Rv74ywguN",
-      "text": "回复@番茄炒蛋:给房票至少高过市价50%，给现金可以搞30%，否则没动力的，就算高50%，政府也是赚饱//@番茄炒蛋:现在都给房票了，比现金补偿多10%，然后政府帮你新盘打好招呼，我们自己去新盘买最多95折，拿房票去9折，上海青浦拆迁部分就这样，不过房票只能买本区新房，还是挺划算的//",
-      "text_truncated": true,
+      "text": "回复@番茄炒蛋:给房票至少高过市价50%，给现金可以搞30%，否则没动力的，就算高50%，政府也是赚饱//@番茄炒蛋:现在都给房票了，比现金补偿多10%，然后政府帮你新盘打好招呼，我们自己去新盘买最多95折，拿房票去9折，上海青浦拆迁部分就这样，不过房票只能买本区新房，还是挺划算的//@挖地瓜的超级鹿鼎公:回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者同面积+30万现金//@月照万里君可知:分步走，地方政府先买下来当公租房，条件成熟了再整体改造，比拆迁成本低。//@挖地瓜的超级鹿鼎公:回复@铁三爸比:卖地啊，2万的二手房价按照3.",
+      "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 4,
-      "attitudes": 100,
-      "pics": []
+      "reposts": 7,
+      "comments": 5,
+      "attitudes": 114,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "回复@番茄炒蛋:给房票至少高过市价50%，给现金可以搞30%，否则没动力的，就算高50%，政府也是赚饱//@番茄炒蛋:现在都给房票了，比现金补偿多10%，然后政府帮你新盘打好招呼，我们自己去新盘买最多95折，拿房票去9折，上海青浦拆迁部分就这样，不过房票只能买本区新房，还是挺划算的//",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-09T13:46:26.531Z"
     },
     {
       "id": "5374153147811410",
@@ -160,8 +224,8 @@
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
       "reposts": 3,
-      "comments": 4,
-      "attitudes": 100,
+      "comments": 5,
+      "attitudes": 116,
       "pics": []
     },
     {
@@ -169,28 +233,36 @@
       "created_at": "2026-12-09T01:55:29.000Z",
       "kind": "retweet",
       "url": "https://weibo.com/3962719063/Rv73f3yKp",
-      "text": "回复@土豆_xiansheng:你为什么喜欢用个案代替整体，我们说的是1990年之前的五孔板多层，有电梯的混凝土建筑不算//@土豆_xiansheng:拆迁成本太高了  中心区老房都是楼房  6-10层  欢承别墅 一套光拆迁成本最少大几千万，所以原来都是拆平方  棚户  北京的老房  有的房子裂了变危房了  政府也是加固处理",
-      "text_truncated": true,
+      "text": "回复@土豆_xiansheng:你为什么喜欢用个案代替整体，我们说的是1990年之前的五孔板多层，有电梯的混凝土建筑不算//@土豆_xiansheng:拆迁成本太高了 中心区老房都是楼房 6-10层 欢承别墅 一套光拆迁成本最少大几千万，所以原来都是拆平方 棚户 北京的老房 有的房子裂了变危房了 政府也是加固处理 拆迁谈不拢",
+      "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 1,
+      "reposts": 3,
       "comments": 4,
-      "attitudes": 100,
-      "pics": []
+      "attitudes": 115,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "回复@土豆_xiansheng:你为什么喜欢用个案代替整体，我们说的是1990年之前的五孔板多层，有电梯的混凝土建筑不算//@土豆_xiansheng:拆迁成本太高了  中心区老房都是楼房  6-10层  欢承别墅 一套光拆迁成本最少大几千万，所以原来都是拆平方  棚户  北京的老房  有的房子裂了变危房了  政府也是加固处理",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-09T13:46:28.942Z"
     },
     {
       "id": "5374152267533088",
       "created_at": "2026-12-09T01:53:30.000Z",
       "kind": "retweet",
       "url": "https://weibo.com/3962719063/Rv72qvBHq",
-      "text": "回复@就爱胡说22:28层，谁来拆你啊，我说的是1990年之前的，5-7层//@就爱胡说22:什么是“老破小”呀？1995年，2梯10户，28层总高，45平面积，算老破小吗？//@挖地瓜的超级鹿鼎公:回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者",
-      "text_truncated": true,
+      "text": "回复@就爱胡说22:28层，谁来拆你啊，我说的是1990年之前的，5-7层//@就爱胡说22:什么是“老破小”呀？1995年，2梯10户，28层总高，45平面积，算老破小吗？//@挖地瓜的超级鹿鼎公:回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者同面积+30万现金//@月照万里君可知:分步走，地方政府先买下来当公租房，条件成熟了再整体改造，比拆迁成本低。//@挖地瓜的超级鹿鼎公:回复@铁三爸比:卖地啊，2万的二手房价按照3.",
+      "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 8,
-      "attitudes": 88,
-      "pics": []
+      "reposts": 5,
+      "comments": 9,
+      "attitudes": 100,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "回复@就爱胡说22:28层，谁来拆你啊，我说的是1990年之前的，5-7层//@就爱胡说22:什么是“老破小”呀？1995年，2梯10户，28层总高，45平面积，算老破小吗？//@挖地瓜的超级鹿鼎公:回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-09T13:46:31.410Z"
     },
     {
       "id": "5374152114701549",
@@ -201,9 +273,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 1,
+      "reposts": 2,
       "comments": 2,
-      "attitudes": 92,
+      "attitudes": 100,
       "pics": []
     },
     {
@@ -211,14 +283,18 @@
       "created_at": "2026-12-09T01:50:13.000Z",
       "kind": "retweet",
       "url": "https://weibo.com/3962719063/Rv71633Bi",
-      "text": "回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者同面积+30万现金//@月照万里君可知:分步走，地方政府先买下来当公租房，条件成熟了再整体改造，比拆迁成本低。//@挖地瓜的超级鹿鼎公:回复@铁三爸比:卖地啊，2万的二手房价按照3.",
-      "text_truncated": true,
+      "text": "回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者同面积+30万现金//@月照万里君可知:分步走，地方政府先买下来当公租房，条件成熟了再整体改造，比拆迁成本低。//@挖地瓜的超级鹿鼎公:回复@铁三爸比:卖地啊，2万的二手房价按照3.2万拆迁，然后卖5.7万啊（比如杭州翠苑地块刚卖掉的这块地）//@铁三爸比:钱哪来",
+      "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 9,
-      "attitudes": 100,
-      "pics": []
+      "reposts": 18,
+      "comments": 12,
+      "attitudes": 101,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "回复@月照万里君可知:对的，政府先低价收购，然后拆迁，部分一定不肯拿现金的人，给同地段+10%面积的其他小区老破小，或者同面积+30万现金//@月照万里君可知:分步走，地方政府先买下来当公租房，条件成熟了再整体改造，比拆迁成本低。//@挖地瓜的超级鹿鼎公:回复@铁三爸比:卖地啊，2万的二手房价按照3.",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-09T13:46:39.842Z"
     },
     {
       "id": "5374150191090776",
@@ -229,9 +305,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 1,
+      "reposts": 2,
       "comments": 3,
-      "attitudes": 91,
+      "attitudes": 100,
       "pics": []
     },
     {
@@ -243,9 +319,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 7,
-      "attitudes": 105,
+      "reposts": 3,
+      "comments": 8,
+      "attitudes": 132,
       "pics": []
     },
     {
@@ -257,9 +333,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374147702034176",
       "source": "微博网页版",
-      "reposts": 19,
+      "reposts": 28,
       "comments": 15,
-      "attitudes": 112,
+      "attitudes": 135,
       "pics": []
     },
     {
@@ -271,9 +347,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 64,
-      "comments": 97,
-      "attitudes": 607,
+      "reposts": 92,
+      "comments": 122,
+      "attitudes": 769,
       "pics": []
     },
     {
@@ -285,9 +361,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 36,
-      "comments": 130,
-      "attitudes": 823,
+      "reposts": 43,
+      "comments": 143,
+      "attitudes": 961,
       "pics": []
     },
     {
@@ -301,7 +377,7 @@
       "source": "微博网页版",
       "reposts": 6,
       "comments": 13,
-      "attitudes": 149,
+      "attitudes": 165,
       "pics": []
     },
     {
@@ -313,9 +389,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374093312655558",
       "source": "微博网页版",
-      "reposts": 16,
+      "reposts": 17,
       "comments": 8,
-      "attitudes": 187,
+      "attitudes": 207,
       "pics": []
     },
     {
@@ -323,14 +399,18 @@
       "created_at": "2026-12-08T23:31:28.000Z",
       "kind": "long",
       "url": "https://weibo.com/3962719063/Rv66M7IQ6",
-      "text": "社会多无耻\n\n南宋浙西参议官王明清（这名字也是牛B，剧透历史）的笔记“玉照新志”记载，岳飞入狱后，麾下王贵，王俊，李兴等很多将领都签字画押指认岳飞父子女婿谋反，岳飞死后家属流放福建路惠州，根据南宋法律，当地官府“日赈钱米以活其命”，\n\n漳州知府为拍秦桧马屁，上书秦桧“叛逆之后不应留， ...全文",
-      "text_truncated": true,
+      "text": "社会多无耻\n\n南宋浙西参议官王明清（这名字也是牛B，剧透历史）的笔记“玉照新志”记载，岳飞入狱后，麾下王贵，王俊，李兴等很多将领都签字画押指认岳飞父子女婿谋反，岳飞死后家属流放福建路惠州，根据南宋法律，当地官府“日赈钱米以活其命”，\n\n漳州知府为拍秦桧马屁，上书秦桧“叛逆之后不应留，乞绝其粮食，使尽残年饿死”，秦桧顾及觉得妇孺掀不起风浪，或者怕激起更大民愤，驳回该议案，还手抄了一份送岳飞家属，以示自己的宽宏大量。\n\n该事传开后，王明清书中痛骂漳州知府：士大夫为官爵所钓，用心至是，可谓狗彘不食其余耶，甚至不愿写下漳州知府名字，“以免沾污纸笔”",
+      "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 32,
-      "comments": 35,
-      "attitudes": 392,
-      "pics": []
+      "reposts": 41,
+      "comments": 38,
+      "attitudes": 431,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "社会多无耻\n\n南宋浙西参议官王明清（这名字也是牛B，剧透历史）的笔记“玉照新志”记载，岳飞入狱后，麾下王贵，王俊，李兴等很多将领都签字画押指认岳飞父子女婿谋反，岳飞死后家属流放福建路惠州，根据南宋法律，当地官府“日赈钱米以活其命”，\n\n漳州知府为拍秦桧马屁，上书秦桧“叛逆之后不应留， ...全文",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-09T13:46:41.986Z"
     },
     {
       "id": "5374095845754299",
@@ -341,9 +421,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 35,
-      "comments": 96,
-      "attitudes": 1244,
+      "reposts": 40,
+      "comments": 108,
+      "attitudes": 1428,
       "pics": []
     },
     {
@@ -355,9 +435,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 26,
-      "comments": 37,
-      "attitudes": 433,
+      "reposts": 29,
+      "comments": 42,
+      "attitudes": 495,
       "pics": []
     },
     {
@@ -369,13 +449,13 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 23,
-      "comments": 64,
-      "attitudes": 1096,
+      "reposts": 29,
+      "comments": 69,
+      "attitudes": 1228,
       "pics": []
     }
   ],
-  "pages": 3,
+  "pages": 4,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }
