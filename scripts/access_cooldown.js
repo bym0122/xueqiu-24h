@@ -4,7 +4,11 @@ const path = require('path');
 const dir = path.join(process.env.HOME, '.local/share');
 const file = platform => path.join(dir, `crawl-${platform}-cooldown.json`);
 function checkAccess(response, body) {
-  const waf = /interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(body || '');
+  const text = body || '';
+  // 风控页是 HTML；正常业务响应是 JSON。帖子正文里可能出现「安全验证」这类词，
+  // 若对 JSON 也做关键词匹配会误判成 WAF（2026-12-09 实测踩过：130KB 合法 JSON 被当风控）。
+  const looksJson = /^\s*[\{\[]/.test(text);
+  const waf = !looksJson && /interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(text);
   if (!waf && response.status !== 403 && response.status !== 429) return;
   throw new Error('CRAWL_ACCESS ' + JSON.stringify({
     status: response.status, kind: waf ? 'waf' : response.status === 429 ? 'rate-limit' : 'forbidden',
@@ -67,4 +71,4 @@ function recordBlock(platform, message) {
   console.error(`[${platform}] wait ${seconds}s; ${policy.source}${policy.retry_after == null ? '' : '; Retry-After=' + policy.retry_after}`);
   return true;
 }
-module.exports = { assertReady, recordBlock, decision, retryAfterUntil, throwIfException, browserAccess: checkAccess.toString() };
+module.exports = { checkAccess, assertReady, recordBlock, decision, retryAfterUntil, throwIfException, browserAccess: checkAccess.toString() };

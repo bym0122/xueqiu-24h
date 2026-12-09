@@ -93,14 +93,26 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(ratePolicy.source, 'server-retry-after', 'browser exception must preserve the response header');
   assert.equal(ratePolicy.retry_after, '120');
   assert.throws(() => throwIfException({ exceptionDetails: { exception: { description: rateError.message } } }), /CRAWL_ACCESS/);
+
+  // 风控判定：HTML 风控页要拦，合法 JSON 不能因为正文里出现「安全验证」被误判
+  {
+    const { checkAccess } = require('./access_cooldown');
+    const ok = (body, status = 200) => checkAccess({ status, headers: { get: () => null } }, body);
+    ok('{"home_timeline":[{"text":"客服说要安全验证"}]}');
+    ok('{"posts":[{"text":"滑动验证码怎么过"}]}');
+    assert.throws(() => ok('<html><script>function interceptOrigin(){}<\/script></html>'), /CRAWL_ACCESS/);
+    assert.throws(() => ok('{"a":1}', 403), /CRAWL_ACCESS/);
+  }
   const waits = [];
   const paceSandbox = { setTimeout: (fn, ms) => { waits.push(ms); fn(); }, Math };
   await vm.runInNewContext(`(async()=>{${browserPace};for(let i=0;i<11;i++)await requestPace();})()`, paceSandbox);
   assert.equal(waits.length, 11);
+  // 2026-12-09: 间隔改为 1.5–3.2s，另有概率插入 3–7s 长停顿（更接近真人翻页）。
   for (let i = 0; i < waits.length; i++) {
-    assert(waits[i] >= 1200);
-    assert(waits[i] <= 1500);
+    assert(waits[i] >= 1500);
+    assert(waits[i] <= 10500);
   }
+  assert(new Set(waits).size > 1, 'pacing must be randomized, not a fixed delay');
   const { needsFull, mergePost, entries, dayFiles } = require('./crawl_integrity');
   for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
   assert(needsFull({ text: 'no suffix but flagged', text_truncated: true }));
@@ -143,5 +155,5 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
     write('data/following/2026-12-01.json', { ...complete, stop_reason: 'feed-exhausted', today_total: 0, posts: [] });
     assert(!audit('2026-12-01', temp).ok, 'an exhausted feed with zero today posts is still a gap');
   } finally { fs.rmSync(temp, { recursive: true, force: true }); }
-  console.log('PASS: pagination, dates, full text, audits, random 1.2–1.5s pacing; 403 has no timer; 429 honors Retry-After seconds/date; verified WAF stays separate');
+  console.log('PASS: pagination, dates, full text, audits, random 1.5–3.2s pacing (+occasional pause); 403 has no timer; 429 honors Retry-After seconds/date; verified WAF stays separate');
 })().catch(error => { console.error(error); process.exitCode = 1; });

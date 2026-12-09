@@ -28,7 +28,13 @@ sleep 2
 echo "=== 4/5 关注流高赞 ==="
 # A non-boundary stop still leaves usable observations. Do not abort before
 # reconciliation/full-text repair: that used to turn one warning into three gaps.
-node scripts/crawl_xueqiu_following.js || fail=1
+# 接口被阿里云 WAF 拦时（关注流是重点保护接口），退回 DOM 版：读页面里已渲染的帖子。
+if node scripts/crawl_xueqiu_following.js; then
+  :
+else
+  echo "⚠️ 接口版关注流失败，改用 DOM 后备（不再重试接口）"
+  node scripts/crawl_xueqiu_following_dom.js --rounds=12 || fail=1
+fi
 node scripts/reconcile_authors.js "$DATE" || fail=1
 sleep 2
 

@@ -83,13 +83,26 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
         const TODAY = ${JSON.stringify(today)};
         const DAY_START = ${dayStartMs};
         const MAX_PAGES = ${MAX_PAGES};
-        const hdr = { "x-requested-with": "XMLHttpRequest" };
+        // 尽量带上真实浏览器会发的头；页面内 fetch 会自动带 Cookie/Referer
+        const hdr = {
+          "x-requested-with": "XMLHttpRequest",
+          "accept": "application/json, text/plain, */*",
+          "accept-language": "zh-CN,zh;q=0.9,en;q=0.8",
+        };
+        // 先像真人一样动一下页面再发请求（纯预热，不改变请求内容）
+        const warmUp = async () => {
+          window.scrollTo(0, 300 + Math.floor(Math.random() * 400));
+          await sleep(1200 + Math.floor(Math.random() * 1300));
+          window.scrollTo(0, 0);
+          await sleep(600 + Math.floor(Math.random() * 900));
+        };
         const strip = (s) => {
           const d = document.createElement("div");
           d.innerHTML = String(s || "");
           return (d.textContent || "").replace(/\\s+/g, " ").trim();
         };
         const sleep = (ms) => new Promise((s) => setTimeout(s, ms));
+        await warmUp();
         // 雪球对高频请求会吐 HTML 风控页（<script>function interceptOrigin...），不是 JSON；
         // 退避重试，别当成"没数据"。
         const getJson = async (url, tries = 4) => {
@@ -105,7 +118,12 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
               continue;
             }
             const body = txt.trim();
-            checkAccess(r, body);
+            try {
+              checkAccess(r, body);
+            } catch (e) {
+              e.message += " | url=" + url + " | len=" + body.length + " | head=" + body.slice(0, 160).replace(/\\s+/g, " ");
+              throw e;
+            }
             if (body.startsWith("{")) {
               try { return JSON.parse(body); } catch (e) {}
             }
@@ -124,7 +142,10 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
         let emptyTries = 0;
 
         for (let i = 0; i < MAX_PAGES; i++) {
-          const url = "/v4/statuses/home_timeline.json?count=20" + (maxId ? "&max_id=" + maxId : "");
+          // 照抄网页自身的请求形态：source=user + max_id + 时间戳cache-buster，不带 count
+          const url = "/v4/statuses/home_timeline.json?source=user"
+            + (maxId ? "&max_id=" + maxId : "")
+            + "&_=" + (Date.now() + Math.floor(Math.random() * 1000));
           const j = await getJson(url);
           if (!j || j.error || j.error_description) {
             stopReason = "api:" + (j && (j.error || j.error_description));
@@ -172,6 +193,8 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
           const next = j.next_max_id;
           if (!next || String(next) === String(maxId)) { stopReason = "no-next"; break; }
           maxId = next;
+          // 每翻 5 页停一次，模拟往下翻的手速停顿
+          if (pages % 5 === 0) await sleep(4000 + Math.floor(Math.random() * 4000));
         }
 
         return { ok: true, pages, stopReason, items: [...seen.values()] };

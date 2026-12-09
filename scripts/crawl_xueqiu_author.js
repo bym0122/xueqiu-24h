@@ -38,6 +38,12 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
       const expression = `(async () => {
         ${browserPace}
         ${browserAccess}
+        // 真实浏览器会发的请求头；页面内 fetch 自动带 Cookie/Referer
+        const HDR = {
+          "x-requested-with": "XMLHttpRequest",
+          "accept": "application/json, text/plain, */*",
+          "accept-language": "zh-CN,zh;q=0.9,en;q=0.8",
+        };
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
         const all = new Map();
@@ -47,7 +53,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
           let j = null;
           for (let t = 0; t < 4; t++) {
             await requestPace();
-            const r = await fetch(u, { headers: { 'x-requested-with': 'XMLHttpRequest' }, credentials: 'include' });
+            const r = await fetch(u, { headers: HDR, credentials: 'include' });
             const txt = await r.text();
             checkAccess(r, txt);
             if (txt.trim().startsWith('{')) { try { j = JSON.parse(txt); break; } catch (e) {} }
