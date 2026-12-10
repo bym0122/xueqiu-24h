@@ -3,13 +3,57 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/10 13:36:50",
+  "crawled_at_beijing": "2026/12/10 21:46:49",
   "crawled_date": "2026-12-10",
   "harvested": 30,
-  "in24h": 23,
+  "in24h": 26,
   "login_wall": false,
-  "post_count": 23,
+  "post_count": 26,
   "posts": [
+    {
+      "id": "5374679386951366",
+      "created_at": "2026-12-10T12:48:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RvkKCtamO",
+      "text": "你是我朝思暮想的姑娘，我是你妈妈看不上的流氓，这歌词，黄毛写的？",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 3,
+      "attitudes": 100,
+      "pics": [
+        "https://wx2.sinaimg.cn/mw2000/ec324b57gy1ijw2ivxa8yj20u01skteh.jpg"
+      ]
+    },
+    {
+      "id": "5374661874419544",
+      "created_at": "2026-12-10T11:38:30.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RvkinixIY",
+      "text": "怪不得川普骂纽约地铁12岁的凶手是畜生，原来川普的妈妈也曾经被抢劫过，导致一只眼睛视力，以及听力受到永久性损害，这是1991年发生的事情，当时川普的妈妈玛丽.特朗普79岁",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 13,
+      "comments": 17,
+      "attitudes": 376,
+      "pics": []
+    },
+    {
+      "id": "5374659680801155",
+      "created_at": "2026-12-10T11:29:47.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RvkeQ3mpR",
+      "text": "印度甲亢姐惊讶中国15分钟制造一架自杀式无人机，我操，这是有多瞧不起世界第一制造大国啊，1.5分钟我都嫌慢，一天也就1360架而已",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 26,
+      "attitudes": 304,
+      "pics": []
+    },
     {
       "id": "5374557691315490",
       "created_at": "2026-12-10T04:44:31.000Z",
@@ -19,9 +63,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 6,
-      "comments": 47,
-      "attitudes": 262,
+      "reposts": 16,
+      "comments": 111,
+      "attitudes": 730,
       "pics": []
     },
     {
@@ -33,9 +77,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 177,
-      "attitudes": 965,
+      "reposts": 16,
+      "comments": 222,
+      "attitudes": 1350,
       "pics": []
     },
     {
@@ -47,9 +91,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374504396391864",
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 59,
-      "attitudes": 302,
+      "reposts": 7,
+      "comments": 76,
+      "attitudes": 425,
       "pics": []
     },
     {
@@ -61,9 +105,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 32,
-      "comments": 65,
-      "attitudes": 932,
+      "reposts": 44,
+      "comments": 77,
+      "attitudes": 1270,
       "pics": []
     },
     {
@@ -75,9 +119,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 18,
-      "comments": 78,
-      "attitudes": 533,
+      "reposts": 26,
+      "comments": 79,
+      "attitudes": 599,
       "pics": [
         "https://wx3.sinaimg.cn/mw2000/ec324b57ly1ijvieys37ej20ho0jewn7.jpg"
       ]
@@ -91,9 +135,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 4,
+      "reposts": 7,
       "comments": 17,
-      "attitudes": 322,
+      "attitudes": 369,
       "pics": []
     },
     {
@@ -105,9 +149,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374473603911004",
       "source": "微博网页版",
-      "reposts": 11,
-      "comments": 44,
-      "attitudes": 380,
+      "reposts": 15,
+      "comments": 52,
+      "attitudes": 461,
       "pics": []
     },
     {
@@ -119,9 +163,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 12,
-      "attitudes": 360,
+      "reposts": 5,
+      "comments": 13,
+      "attitudes": 428,
       "pics": []
     },
     {
@@ -133,9 +177,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 25,
-      "comments": 54,
-      "attitudes": 650,
+      "reposts": 38,
+      "comments": 60,
+      "attitudes": 780,
       "pics": []
     },
     {
@@ -147,9 +191,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 14,
-      "attitudes": 333,
+      "reposts": 4,
+      "comments": 26,
+      "attitudes": 396,
       "pics": []
     },
     {
@@ -161,9 +205,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374487471068651",
       "source": "微博网页版",
-      "reposts": 7,
-      "comments": 26,
-      "attitudes": 216,
+      "reposts": 9,
+      "comments": 28,
+      "attitudes": 254,
       "pics": []
     },
     {
@@ -177,7 +221,7 @@
       "source": "微博网页版",
       "reposts": 4,
       "comments": 6,
-      "attitudes": 157,
+      "attitudes": 178,
       "pics": []
     },
     {
@@ -189,9 +233,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 23,
-      "comments": 68,
-      "attitudes": 592,
+      "reposts": 30,
+      "comments": 79,
+      "attitudes": 755,
       "pics": []
     },
     {
@@ -203,9 +247,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 40,
-      "comments": 71,
-      "attitudes": 1065,
+      "reposts": 46,
+      "comments": 72,
+      "attitudes": 1142,
       "pics": []
     },
     {
@@ -217,9 +261,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374391505389741",
       "source": "微博网页版",
-      "reposts": 22,
-      "comments": 31,
-      "attitudes": 184,
+      "reposts": 24,
+      "comments": 33,
+      "attitudes": 214,
       "pics": []
     },
     {
@@ -232,8 +276,8 @@
       "retweeted_status_id": null,
       "source": "微博网页版",
       "reposts": 0,
-      "comments": 29,
-      "attitudes": 309,
+      "comments": 35,
+      "attitudes": 355,
       "pics": []
     },
     {
@@ -245,9 +289,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374210168064303",
       "source": "微博网页版",
-      "reposts": 5,
-      "comments": 16,
-      "attitudes": 178,
+      "reposts": 6,
+      "comments": 19,
+      "attitudes": 205,
       "pics": []
     },
     {
@@ -260,8 +304,8 @@
       "retweeted_status_id": null,
       "source": "微博网页版",
       "reposts": 2,
-      "comments": 8,
-      "attitudes": 292,
+      "comments": 9,
+      "attitudes": 325,
       "pics": []
     },
     {
@@ -273,9 +317,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 8,
-      "comments": 25,
-      "attitudes": 534,
+      "reposts": 10,
+      "comments": 29,
+      "attitudes": 638,
       "pics": []
     },
     {
@@ -287,9 +331,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374448929604606",
       "source": "微博网页版",
-      "reposts": 5,
-      "comments": 15,
-      "attitudes": 129,
+      "reposts": 6,
+      "comments": 17,
+      "attitudes": 140,
       "pics": [],
       "text_full": true,
       "text_before_full": "回复@nobodycando:传统武术//@nobodycando:假设一个十岁以下的男孩子，对围棋，传武，羽毛球和足球的兴趣和天赋一样的话，不考虑资金投入，在付出同样的精力条件下，只能选一个或者两个业余活动长期开展，请教您会选择哪个？//@挖地瓜的超级鹿鼎公:回复@玄铁1989:会下而已，我读书时候主攻国际象棋//",
@@ -305,9 +349,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5374448929604606",
       "source": "微博网页版",
-      "reposts": 8,
+      "reposts": 9,
       "comments": 5,
-      "attitudes": 130,
+      "attitudes": 137,
       "pics": []
     },
     {
@@ -319,9 +363,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 67,
-      "comments": 37,
-      "attitudes": 710,
+      "reposts": 76,
+      "comments": 44,
+      "attitudes": 780,
       "pics": []
     },
     {
@@ -333,9 +377,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 15,
-      "comments": 48,
-      "attitudes": 282,
+      "reposts": 17,
+      "comments": 50,
+      "attitudes": 321,
       "pics": [
         "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ijvc1oby3nj20u01skwko.jpg"
       ]
