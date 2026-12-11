@@ -1,19 +1,19 @@
 {
   "date": "2026-12-11",
-  "checked_at": "2026-12-11T05:39:36.960Z",
+  "checked_at": "2026-12-11T13:52:23.435Z",
   "ok": false,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-11.json",
-      "saved_copies": 15,
+      "saved_copies": 31,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/1910783512/2026-12-11.json",
-      "saved_copies": 13,
+      "saved_copies": 24,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -27,21 +27,21 @@
     },
     {
       "file": "data/weibo/3962719063/2026-12-11.json",
-      "saved_copies": 13,
+      "saved_copies": 25,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/weibo/4044309290/2026-12-11.json",
-      "saved_copies": 1,
+      "saved_copies": 2,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/following/2026-12-11.json",
-      "saved_copies": 204,
+      "saved_copies": 370,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -61,6 +61,20 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-11_21-31.json",
+      "saved_copies": 174,
+      "unresolved": 2,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2026-12-11_21-38.json",
+      "saved_copies": 176,
+      "unresolved": 2,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-11_13-30.json",
       "saved_copies": 134,
       "unresolved": 0,
@@ -73,10 +87,26 @@
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-11_21-31.json",
+      "saved_copies": 194,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-11_21-38.json",
+      "saved_copies": 194,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
     }
   ],
   "issues": [
     "text:data/stock_hot/SH601872_2026-12-11_13-30.json:2",
-    "text:data/stock_hot/SH601872_2026-12-11_13-35.json:2"
+    "text:data/stock_hot/SH601872_2026-12-11_13-35.json:2",
+    "text:data/stock_hot/SH601872_2026-12-11_21-31.json:2",
+    "text:data/stock_hot/SH601872_2026-12-11_21-38.json:2"
   ]
 }

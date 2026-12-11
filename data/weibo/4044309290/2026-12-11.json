@@ -3,13 +3,27 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/11 13:37:26",
+  "crawled_at_beijing": "2026/12/11 21:46:05",
   "crawled_date": "2026-12-11",
   "harvested": 11,
-  "in24h": 1,
+  "in24h": 2,
   "login_wall": false,
-  "post_count": 1,
+  "post_count": 2,
   "posts": [
+    {
+      "id": "5374936799514632",
+      "created_at": "2026-12-11T05:50:57.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RvrrNDVbO",
+      "text": "#手机内存成本暴涨近4倍#\n那就不买呗，等硬件跌下来再说，不做接盘侠。\n就是五六年前的老手机现在都能正常使用。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 2,
+      "attitudes": 28,
+      "pics": []
+    },
     {
       "id": "5374889290106754",
       "created_at": "2026-12-11T02:42:10.000Z",
@@ -21,7 +35,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 0,
-      "attitudes": 24,
+      "attitudes": 30,
       "pics": []
     }
   ],
