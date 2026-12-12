@@ -1,0 +1,63 @@
+{
+  "user_id": "1910783512",
+  "profile_url": "https://xueqiu.com/u/1910783512",
+  "window": "today",
+  "posts": [
+    {
+      "id": "420796194",
+      "created_at": "2026-12-12T03:21:06.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/420796194",
+      "text": "要么展期，要么银行提供信贷兑付。",
+      "text_truncated": false,
+      "likes": 5,
+      "comments": 1,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "想猫的人",
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/12 11:21:06",
+      "like_count": 5,
+      "reply_count": 1,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 11:21",
+      "recovered_from": "following-cross-check"
+    },
+    {
+      "id": "420787953",
+      "created_at": "2026-12-12T00:42:22.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/420787953",
+      "text": "100%分红率，在高景气周期要保持扩张能力，只能增发。前有DHT，后有FRO。",
+      "text_truncated": false,
+      "likes": 19,
+      "comments": 12,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "王勇-藤壶投机资本",
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/12 08:42:22",
+      "like_count": 19,
+      "reply_count": 12,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 08:42",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-12T05:54:55.539Z",
+  "crawled_date": "2026-12-12",
+  "deep": false,
+  "post_count": 2,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-12T05:57:50.935Z",
+    "observed": 370,
+    "added": 0
+  }
+}
