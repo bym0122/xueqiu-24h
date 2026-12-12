@@ -3,13 +3,27 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/12 13:56:26",
+  "crawled_at_beijing": "2026/12/12 21:39:50",
   "crawled_date": "2026-12-12",
   "harvested": 20,
-  "in24h": 12,
+  "in24h": 13,
   "login_wall": false,
-  "post_count": 12,
+  "post_count": 13,
   "posts": [
+    {
+      "id": "5375352907761951",
+      "created_at": "2026-12-12T09:24:25.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RvCgWwzeL",
+      "text": "回复@Evan2031:七尺等于2.33米//@Evan2031:回复@藤点-时间:巴菲特不跨一米栏杆，只跨七尺栏杆。有色还是太难了，老舅也不该跳出能力圈。今年老舅要是专注煤炭，收益至少25%以上。",
+      "text_truncated": false,
+      "retweeted_status_id": "5375297936691535",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 61,
+      "attitudes": 255,
+      "pics": []
+    },
     {
       "id": "5375297936691535",
       "created_at": "2026-12-12T05:45:59.000Z",
@@ -19,9 +33,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 5,
-      "comments": 13,
-      "attitudes": 163,
+      "reposts": 104,
+      "comments": 154,
+      "attitudes": 1657,
       "pics": []
     },
     {
@@ -33,9 +47,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 0,
-      "comments": 20,
-      "attitudes": 114,
+      "reposts": 8,
+      "comments": 75,
+      "attitudes": 750,
       "pics": []
     },
     {
@@ -48,8 +62,8 @@
       "retweeted_status_id": "5374995888605990",
       "source": "微博网页版",
       "reposts": 11,
-      "comments": 29,
-      "attitudes": 259,
+      "comments": 31,
+      "attitudes": 311,
       "pics": []
     },
     {
@@ -62,8 +76,8 @@
       "retweeted_status_id": "5375170755953107",
       "source": "微博网页版",
       "reposts": 2,
-      "comments": 20,
-      "attitudes": 192,
+      "comments": 22,
+      "attitudes": 230,
       "pics": []
     },
     {
@@ -75,9 +89,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5375172819288357",
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 19,
-      "attitudes": 199,
+      "reposts": 4,
+      "comments": 21,
+      "attitudes": 231,
       "pics": []
     },
     {
@@ -90,8 +104,8 @@
       "retweeted_status_id": "5375084988467335",
       "source": "微博网页版",
       "reposts": 7,
-      "comments": 10,
-      "attitudes": 94,
+      "comments": 12,
+      "attitudes": 107,
       "pics": []
     },
     {
@@ -103,9 +117,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 25,
-      "comments": 42,
-      "attitudes": 671,
+      "reposts": 36,
+      "comments": 46,
+      "attitudes": 952,
       "pics": [],
       "text_before_full": "杭州一男子，酒店的餐厅吃晚饭，地下车库开车到地面等代驾，大概是因为妨碍了其他车辆的顺利通行，被保安指责，吵了几句\n\n等该男子回到家，警察就上门了，查酒驾，这个用脚指头想想也是被人举报了，大概率是酒店保安。\n\n好玩的来了，该男子虽然叫了代驾，但是根本没有喝酒，酒精检测为0，男子只是懒得 ...全文",
       "text_full": true,
@@ -121,9 +135,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 29,
-      "comments": 153,
-      "attitudes": 737,
+      "reposts": 32,
+      "comments": 187,
+      "attitudes": 878,
       "pics": []
     },
     {
@@ -136,8 +150,8 @@
       "retweeted_status_id": "5375079164674054",
       "source": "微博网页版",
       "reposts": 5,
-      "comments": 26,
-      "attitudes": 155,
+      "comments": 40,
+      "attitudes": 201,
       "pics": []
     },
     {
@@ -149,9 +163,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5375073382039661",
       "source": "微博网页版",
-      "reposts": 12,
-      "comments": 18,
-      "attitudes": 131,
+      "reposts": 13,
+      "comments": 20,
+      "attitudes": 159,
       "pics": []
     },
     {
@@ -163,9 +177,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5375051991094500",
       "source": "微博网页版",
-      "reposts": 48,
+      "reposts": 56,
       "comments": 13,
-      "attitudes": 175,
+      "attitudes": 219,
       "pics": []
     },
     {
@@ -177,9 +191,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5375046785696993",
       "source": "微博网页版",
-      "reposts": 28,
-      "comments": 7,
-      "attitudes": 153,
+      "reposts": 37,
+      "comments": 8,
+      "attitudes": 182,
       "pics": []
     }
   ],
