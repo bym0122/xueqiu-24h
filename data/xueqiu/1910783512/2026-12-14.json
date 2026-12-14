@@ -1,0 +1,63 @@
+{
+  "user_id": "1910783512",
+  "profile_url": "https://xueqiu.com/u/1910783512",
+  "window": "today",
+  "posts": [
+    {
+      "id": "420907984",
+      "created_at": "2026-12-14T02:43:29.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/420907984",
+      "text": "回复@王勇-藤壶投机资本: 最新临时拨款法案查看图片//@王勇-藤壶投机资本:回复@王勇-藤壶投机资本:周四晚间，两处议会完成投票。美国众议院要求总统结束对伊朗的战争；以色列议会罢免本雅明・内塔尼亚胡，由加迪・艾森科特接任。周五，布伦特原油大跌 6%，收于 84.77 美元，创下 8 月以来最低收盘价。但海上的真实局势呢？一切照旧。没有油轮返航，没有终端恢复运营，导弹发射阵地也没有静默。伊朗在周六午餐前依旧从贾斯克港发起打击。市场仅凭两项没有强制约束力的投票、外加一个并不掌控海峡的国家的议会更迭，就已经提前定价战争结束。",
+      "text_truncated": false,
+      "likes": 9,
+      "comments": 2,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "王勇-藤壶投机资本",
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/14 10:43:29",
+      "like_count": 9,
+      "reply_count": 2,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 10:43",
+      "recovered_from": "following-cross-check"
+    },
+    {
+      "id": "420901380",
+      "created_at": "2026-12-14T02:17:39.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/420901380",
+      "text": "回复@王勇-藤壶投机资本: 中国买家这么高的价位买接近20岁的老船要干嘛？//@王勇-藤壶投机资本:回复@车会跑:已知其中一艘是中国买家",
+      "text_truncated": false,
+      "likes": 10,
+      "comments": 3,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "王勇-藤壶投机资本",
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/14 10:17:39",
+      "like_count": 10,
+      "reply_count": 3,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 10:17",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-14T05:30:37.452Z",
+  "crawled_date": "2026-12-14",
+  "deep": false,
+  "post_count": 2,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-14T05:34:44.928Z",
+    "observed": 556,
+    "added": 0
+  }
+}
