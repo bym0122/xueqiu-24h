@@ -14,6 +14,7 @@ trap 'node scripts/audit_crawl.js "$DATE" >/dev/null 2>&1 || true' EXIT
 
 echo "=== 1/5 三作者雪球（$DATE）==="
 node scripts/crawl_xueqiu_author.js 9493911686 1910783512 8790885129 || exit 1
+node scripts/crawl_cube.js "$DATE" || exit 1
 sleep 2
 
 echo "=== 2/5 个股讨论 ==="

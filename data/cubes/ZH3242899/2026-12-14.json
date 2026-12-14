@@ -1,0 +1,102 @@
+{
+  "symbol": "ZH3242899",
+  "source": "https://xueqiu.com/p/ZH3242899",
+  "author": "斯托伯的天空",
+  "name": "德州-扑克",
+  "simulation": true,
+  "date": "2026-12-14",
+  "checked_bj": "2026-12-14 14:26:52",
+  "latest_bj": "2026-12-14 09:44:31",
+  "batches": [
+    {
+      "id": 244393694,
+      "cube": 3276948,
+      "time": "2026-12-14 09:43:45",
+      "status": "success",
+      "category": "user_rebalancing",
+      "changes": [
+        {
+          "name": "标普油气ETF嘉实",
+          "symbol": "SZ159518",
+          "before_pct": 9.43,
+          "after_pct": 0,
+          "price": 1.087,
+          "active": true
+        }
+      ]
+    },
+    {
+      "id": 244393931,
+      "cube": 3276948,
+      "time": "2026-12-14 09:44:31",
+      "status": "success",
+      "category": "user_rebalancing",
+      "changes": [
+        {
+          "name": "川恒股份",
+          "symbol": "SZ002895",
+          "before_pct": 10.96,
+          "after_pct": 10,
+          "price": 33.27,
+          "active": true
+        },
+        {
+          "name": "云天化",
+          "symbol": "SH600096",
+          "before_pct": 9.62,
+          "after_pct": 9,
+          "price": 26.75,
+          "active": true
+        },
+        {
+          "name": "云铝股份",
+          "symbol": "SZ000807",
+          "before_pct": 10.4,
+          "after_pct": 10,
+          "price": 20.04,
+          "active": true
+        },
+        {
+          "name": "宝丰能源",
+          "symbol": "SH600989",
+          "before_pct": 10.53,
+          "after_pct": 10,
+          "price": 21.19,
+          "active": true
+        },
+        {
+          "name": "神火股份",
+          "symbol": "SZ000933",
+          "before_pct": 10.61,
+          "after_pct": 11,
+          "price": 21.09,
+          "active": true
+        },
+        {
+          "name": "中国石油",
+          "symbol": "SH601857",
+          "before_pct": 11.38,
+          "after_pct": 12,
+          "price": 11.91,
+          "active": true
+        },
+        {
+          "name": "紫金矿业",
+          "symbol": "SH601899",
+          "before_pct": 12.17,
+          "after_pct": 13,
+          "price": 25.09,
+          "active": true
+        },
+        {
+          "name": "中国海油",
+          "symbol": "SH600938",
+          "before_pct": null,
+          "after_pct": 7,
+          "price": 28.95,
+          "active": true
+        }
+      ]
+    }
+  ]
+}
