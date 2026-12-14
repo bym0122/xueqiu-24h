@@ -42,6 +42,11 @@ sleep 2
 echo "=== 5/5 补全正文（列表接口只给 ~150 字摘要）==="
 node scripts/fill_full_text.js --date="$DATE" || fail=1
 
+echo "=== 6/6 Tankers International VLCC fixtures（可选公开源）==="
+# Optional industry source: record its failure explicitly without causing a
+# second full Xueqiu crawl; the core author-crawl completeness gate stays separate.
+python3 scripts/crawl_ti_fixtures.py "$DATE" || echo "⚠️ TI公开Fixture接口未成功；本轮油运成交数据未知"
+
 echo "=== 汇总 ==="
 node scripts/audit_crawl.js "$DATE" || fail=1
 

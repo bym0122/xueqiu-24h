@@ -33,8 +33,14 @@ function audit(date, root = ROOT) {
     const missing = [...new Set(observed.filter(p => String(p.author_id) === uid && !ids.has(String(p.id))).map(p => String(p.id)))];
     if (missing.length) issues.push(`author-cross-check:${uid}:${missing.join(',')}`);
   }
+  const tiPath = path.join(root, `data/shipping/ti/${date}.json`);
+  let ti = null;
+  try { ti = JSON.parse(fs.readFileSync(tiPath, 'utf8')); } catch (e) {}
   return { date, checked_at: new Date().toISOString(), ok: issues.length === 0,
-    scope: 'Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.', files, issues };
+    scope: 'Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.',
+    optional_sources: { tankers_international: ti ? { ok: true, record_count: ti.record_count,
+      checked_at_bj: ti.runs?.at(-1)?.checked_at_bj, source: ti.source } : { ok: false, note: 'Optional VLCC fixture feed absent or failed; not part of Xueqiu core completeness gate.' } },
+    files, issues };
 }
 module.exports = { audit };
 if (require.main === module) {
