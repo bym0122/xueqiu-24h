@@ -5,9 +5,9 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 39,
+  "record_count": 40,
   "status_counts": {
-    "On Subs": 16,
+    "On Subs": 17,
     "Fixed": 20,
     "Failed": 3
   },
@@ -49,9 +49,95 @@
         "updated": [],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-14T21:43:58+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 40,
+      "status_counts": {
+        "On Subs": 17,
+        "Fixed": 20,
+        "Failed": 3
+      },
+      "latest_publication_timestamp": "2026-12-14T12:52:13",
+      "comparison_file": "2026-12-14.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "d5cdcce2-8ffb-4096-a618-f2bb8e85e9f6"
+        ],
+        "updated": [
+          {
+            "id": "6e5855ed-e5be-4afa-a8e7-ce35d031c35f",
+            "vessel": "Olympic Lion (2010)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 261,992",
+                "to": "USD 261,837"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
+    },
+    {
+      "checked_at_bj": "2026-12-14T21:54:02+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 40,
+      "status_counts": {
+        "On Subs": 17,
+        "Fixed": 20,
+        "Failed": 3
+      },
+      "latest_publication_timestamp": "2026-12-14T12:52:13",
+      "comparison_file": "2026-12-14.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [],
+        "status_changes": []
+      }
     }
   ],
   "records": [
+    {
+      "id": "d5cdcce2-8ffb-4096-a618-f2bb8e85e9f6",
+      "fixture_id": 130188,
+      "vessel": "Front Fraser (2026)",
+      "vessel_age": 0,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "Frontline",
+      "charterer": "Petrobras",
+      "reported_time": "14 Dec 2026 12:50",
+      "publication_timestamp": "2026-12-14T12:52:13",
+      "trade": null,
+      "load_area": "Other",
+      "sub_load_area": "Singapore (Area)",
+      "sub_discharge_area": "Korea",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 256,775",
+      "tce_per_day_inc_idle": "256K/Day",
+      "tce_per_day_ex_idle": "USD 313,353",
+      "total_days": "27.86 days",
+      "rv_days": "22.84 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "93d5476e-97e2-4040-975b-649b9c96040f",
       "fixture_id": 130150,
@@ -386,11 +472,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 261,992",
+      "actual_tce_per_day": "USD 261,837",
       "tce_per_day_inc_idle": "261K/Day",
-      "tce_per_day_ex_idle": "USD 272,393",
+      "tce_per_day_ex_idle": "USD 273,861",
       "total_days": "50.61 days",
-      "rv_days": "48.64 days",
+      "rv_days": "48.39 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
