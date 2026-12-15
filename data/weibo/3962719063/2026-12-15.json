@@ -3,13 +3,111 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/15 13:40:29",
+  "crawled_at_beijing": "2026/12/15 21:44:20",
   "crawled_date": "2026-12-15",
-  "harvested": 30,
-  "in24h": 24,
+  "harvested": 39,
+  "in24h": 30,
   "login_wall": false,
-  "post_count": 24,
+  "post_count": 31,
   "posts": [
+    {
+      "id": "5376486383292746",
+      "created_at": "2026-12-15T12:28:27.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rw5L8dOAO",
+      "text": "2026年12月15日CCI指数\n5500大卡 1039 （+6）\n5000大卡 924 （+6）\n4500大卡 801 （+6）",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 13,
+      "attitudes": 184,
+      "pics": []
+    },
+    {
+      "id": "5376420706783047",
+      "created_at": "2026-12-15T08:07:28.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rw43csszZ",
+      "text": "人家说是小账户//@彬子滚雪球:闯关东清仓电解铝了[允悲] //@挖地瓜的超级鹿鼎公:回复@行者老茶客:上周4//@行者老茶客:公公啥时候把正宫买回来了？",
+      "text_truncated": false,
+      "retweeted_status_id": "5376380402405905",
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 2,
+      "comments": 33,
+      "attitudes": 205,
+      "pics": []
+    },
+    {
+      "id": "5376420492611678",
+      "created_at": "2026-12-15T08:06:37.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rw42RaXpQ",
+      "text": "又看到有东北人说要冻死在杭州了",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 5,
+      "comments": 63,
+      "attitudes": 374,
+      "pics": []
+    },
+    {
+      "id": "5376398822999461",
+      "created_at": "2026-12-15T06:40:31.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rw3tUcAip",
+      "text": "回复@行者老茶客:上周4//@行者老茶客:公公啥时候把正宫买回来了？",
+      "text_truncated": false,
+      "retweeted_status_id": "5376380402405905",
+      "source": "微博网页版",
+      "reposts": 7,
+      "comments": 20,
+      "attitudes": 177,
+      "pics": []
+    },
+    {
+      "id": "5376398502136005",
+      "created_at": "2026-12-15T06:39:14.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rw3to8XFH",
+      "text": "回想以前上班的我为什么那么拼，因为工资从90年代出的机关的120元，只用了10年就涨了100倍，现在的年轻人根本没有这种机会有这种涨薪幅度，所以没有那么拼也是可以理解的",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 28,
+      "comments": 92,
+      "attitudes": 924,
+      "pics": []
+    },
+    {
+      "id": "5376386862940966",
+      "created_at": "2026-12-15T05:52:59.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rw3aCcl4W",
+      "text": "美元指数106了，欧元日元真是弱爆了",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 16,
+      "comments": 17,
+      "attitudes": 367,
+      "pics": []
+    },
+    {
+      "id": "5376385464140656",
+      "created_at": "2026-12-15T05:47:26.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rw38mhnaM",
+      "text": "回复@始终有盼头:嗯，3天摸了2块，满意了//@始终有盼头:应该是最近几天才重新入住正宫，没点功夫，鹿公的作业也不好抄的。",
+      "text_truncated": false,
+      "retweeted_status_id": "5376380402405905",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 12,
+      "attitudes": 198,
+      "pics": []
+    },
     {
       "id": "5376381640245923",
       "created_at": "2026-12-15T05:32:14.000Z",
@@ -19,9 +117,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 0,
-      "comments": 13,
-      "attitudes": 89,
+      "reposts": 4,
+      "comments": 46,
+      "attitudes": 467,
       "pics": []
     },
     {
@@ -33,9 +131,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376380402405905",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 10,
-      "attitudes": 65,
+      "reposts": 5,
+      "comments": 19,
+      "attitudes": 245,
       "pics": []
     },
     {
@@ -47,9 +145,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 16,
-      "attitudes": 92,
+      "reposts": 24,
+      "comments": 49,
+      "attitudes": 358,
       "pics": []
     },
     {
@@ -61,9 +159,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376376465260881",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 4,
-      "comments": 1,
-      "attitudes": 27,
+      "reposts": 15,
+      "comments": 11,
+      "attitudes": 128,
       "pics": []
     },
     {
@@ -75,9 +173,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5375675712145120",
       "source": "微博网页版",
-      "reposts": 12,
-      "comments": 8,
-      "attitudes": 64,
+      "reposts": 35,
+      "comments": 14,
+      "attitudes": 179,
       "pics": []
     },
     {
@@ -89,9 +187,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376323066530001",
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 13,
-      "attitudes": 51,
+      "reposts": 27,
+      "comments": 24,
+      "attitudes": 153,
       "pics": []
     },
     {
@@ -103,9 +201,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376170611971631",
       "source": "微博网页版",
-      "reposts": 21,
-      "comments": 9,
-      "attitudes": 95,
+      "reposts": 58,
+      "comments": 29,
+      "attitudes": 254,
       "pics": []
     },
     {
@@ -135,9 +233,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376371497896560",
       "source": "微博网页版",
-      "reposts": 15,
-      "comments": 2,
-      "attitudes": 74,
+      "reposts": 25,
+      "comments": 10,
+      "attitudes": 139,
       "pics": []
     },
     {
@@ -149,9 +247,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 4,
-      "comments": 6,
-      "attitudes": 122,
+      "reposts": 11,
+      "comments": 17,
+      "attitudes": 285,
       "pics": []
     },
     {
@@ -163,9 +261,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 18,
-      "comments": 26,
-      "attitudes": 565,
+      "reposts": 39,
+      "comments": 49,
+      "attitudes": 1318,
       "pics": []
     },
     {
@@ -177,9 +275,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 29,
-      "comments": 45,
-      "attitudes": 514,
+      "reposts": 38,
+      "comments": 53,
+      "attitudes": 701,
       "pics": []
     },
     {
@@ -192,8 +290,8 @@
       "retweeted_status_id": "5376314521422025",
       "source": "HUAWEI Mate 70 Pro",
       "reposts": 4,
-      "comments": 38,
-      "attitudes": 182,
+      "comments": 40,
+      "attitudes": 217,
       "pics": [],
       "text_before_full": "我说的是留学，不是蓝领打技术工//@盐官先生:底层人出去发达国家就业是可行的，尤其是蓝领工人，工资比国内高一大截也是事实，注意前提，是底层+会点技术+愿意吃苦+愿意几年不回家。国外有很多问题也是事实，比如在国外看病比较麻烦，往返机票费也比较贵，安全问题等等。实事求是讲开来，总得给大家一",
       "text_full": true,
@@ -209,9 +307,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376318078455657",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 4,
-      "comments": 19,
-      "attitudes": 165,
+      "reposts": 3,
+      "comments": 20,
+      "attitudes": 187,
       "pics": []
     },
     {
@@ -223,9 +321,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376314521422025",
       "source": "微博网页版",
-      "reposts": 13,
-      "comments": 45,
-      "attitudes": 216,
+      "reposts": 17,
+      "comments": 50,
+      "attitudes": 264,
       "pics": []
     },
     {
@@ -238,8 +336,8 @@
       "retweeted_status_id": null,
       "source": "微博网页版",
       "reposts": 6,
-      "comments": 15,
-      "attitudes": 404,
+      "comments": 16,
+      "attitudes": 467,
       "pics": []
     },
     {
@@ -251,9 +349,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376107645763803",
       "source": "微博网页版",
-      "reposts": 5,
+      "reposts": 4,
       "comments": 11,
-      "attitudes": 160,
+      "attitudes": 182,
       "pics": []
     },
     {
@@ -265,9 +363,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 59,
-      "attitudes": 292,
+      "reposts": 9,
+      "comments": 62,
+      "attitudes": 336,
       "pics": []
     },
     {
@@ -279,9 +377,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 82,
-      "comments": 102,
-      "attitudes": 693,
+      "reposts": 91,
+      "comments": 112,
+      "attitudes": 799,
       "pics": []
     },
     {
@@ -294,8 +392,8 @@
       "retweeted_status_id": "5376276070137957",
       "source": "微博网页版",
       "reposts": 11,
-      "comments": 8,
-      "attitudes": 174,
+      "comments": 9,
+      "attitudes": 202,
       "pics": []
     },
     {
@@ -307,9 +405,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376276070137957",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 2,
+      "reposts": 1,
       "comments": 21,
-      "attitudes": 246,
+      "attitudes": 253,
       "pics": []
     },
     {
@@ -321,9 +419,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5375945449933964",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 33,
-      "comments": 48,
-      "attitudes": 291,
+      "reposts": 36,
+      "comments": 51,
+      "attitudes": 327,
       "pics": []
     },
     {
@@ -335,9 +433,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376107645763803",
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 15,
+      "reposts": 13,
       "comments": 15,
-      "attitudes": 225,
+      "attitudes": 243,
       "pics": []
     },
     {
@@ -349,13 +447,13 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 43,
-      "comments": 136,
-      "attitudes": 1006,
+      "reposts": 44,
+      "comments": 147,
+      "attitudes": 1161,
       "pics": []
     }
   ],
-  "pages": 3,
+  "pages": 4,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }

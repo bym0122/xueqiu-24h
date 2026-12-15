@@ -5,11 +5,11 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 42,
+  "record_count": 44,
   "status_counts": {
-    "On Subs": 14,
-    "Fixed": 25,
-    "Failed": 3
+    "On Subs": 8,
+    "Fixed": 32,
+    "Failed": 4
   },
   "runs": [
     {
@@ -236,9 +236,324 @@
         "updated": [],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-15T21:39:50+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 44,
+      "status_counts": {
+        "On Subs": 8,
+        "Fixed": 32,
+        "Failed": 4
+      },
+      "latest_publication_timestamp": "2026-12-15T11:52:28",
+      "comparison_file": "2026-12-15.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "0a23b12c-289e-4848-9516-ac0848246f96",
+          "ff086f64-cb8a-4d2e-ac43-bd48434f9f63"
+        ],
+        "updated": [
+          {
+            "id": "3ec5092e-2347-4645-b066-0868cceb5129",
+            "vessel": "Red Nova (2013)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 281,791",
+                "to": "USD 283,123"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "281K/Day",
+                "to": "283K/Day"
+              }
+            }
+          },
+          {
+            "id": "4876a5a5-1c4d-4a0e-b96c-4935f0feedb8",
+            "vessel": "Princess Natalie (2011)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              },
+              "charterer": {
+                "from": "CNR",
+                "to": "Mercuria"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 639,285",
+                "to": "USD 641,698"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "639K/Day",
+                "to": "641K/Day"
+              }
+            }
+          },
+          {
+            "id": "9580017e-8bce-4688-b3f2-25317bc0b398",
+            "vessel": "Seaways Endeavor (2023)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 214,718",
+                "to": "USD 214,617"
+              }
+            }
+          },
+          {
+            "id": "33a766a9-d241-4b01-9663-763ab63f5f09",
+            "vessel": "Seaways Enterprise (2023)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "a3057878-3fa9-445e-adc9-2e1d593f13c6",
+            "vessel": "Grand Bonanza (2021)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "6e5855ed-e5be-4afa-a8e7-ce35d031c35f",
+            "vessel": "Olympic Lion (2010)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 262,514",
+                "to": "USD 262,360"
+              }
+            }
+          },
+          {
+            "id": "21451d24-24c1-4ca1-83b5-b77009c165bc",
+            "vessel": "Universal Leader (2019)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 273,335",
+                "to": "USD 274,133"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "273K/Day",
+                "to": "274K/Day"
+              }
+            }
+          },
+          {
+            "id": "58031b9d-845a-47db-a346-2ce921682f18",
+            "vessel": "Desh Vibhor (2015)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Failed"
+              }
+            }
+          },
+          {
+            "id": "ca4b2ca8-543c-4b41-90ea-d66777e772ec",
+            "vessel": "Landbridge Fortune (2016)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "cb018a04-5798-4935-8a63-91912c892578",
+            "vessel": "Universal Victor (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 240,271",
+                "to": "USD 241,382"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "240K/Day",
+                "to": "241K/Day"
+              }
+            }
+          },
+          {
+            "id": "3cbb81d7-f0ca-49cf-b39e-6f6ebe3c73a7",
+            "vessel": "New Paradise (2010)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 271,579",
+                "to": "USD 267,541"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "271K/Day",
+                "to": "267K/Day"
+              },
+              "total_days": {
+                "from": "50.10 days",
+                "to": "53.79 days"
+              }
+            }
+          }
+        ],
+        "status_changes": [
+          {
+            "id": "3ec5092e-2347-4645-b066-0868cceb5129",
+            "vessel": "Red Nova (2013)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "4876a5a5-1c4d-4a0e-b96c-4935f0feedb8",
+            "vessel": "Princess Natalie (2011)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "33a766a9-d241-4b01-9663-763ab63f5f09",
+            "vessel": "Seaways Enterprise (2023)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "a3057878-3fa9-445e-adc9-2e1d593f13c6",
+            "vessel": "Grand Bonanza (2021)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "6e5855ed-e5be-4afa-a8e7-ce35d031c35f",
+            "vessel": "Olympic Lion (2010)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "21451d24-24c1-4ca1-83b5-b77009c165bc",
+            "vessel": "Universal Leader (2019)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "58031b9d-845a-47db-a346-2ce921682f18",
+            "vessel": "Desh Vibhor (2015)",
+            "from": "On Subs",
+            "to": "Failed"
+          },
+          {
+            "id": "ca4b2ca8-543c-4b41-90ea-d66777e772ec",
+            "vessel": "Landbridge Fortune (2016)",
+            "from": "On Subs",
+            "to": "Fixed"
+          }
+        ]
+      }
+    },
+    {
+      "checked_at_bj": "2026-12-15T21:48:05+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 44,
+      "status_counts": {
+        "On Subs": 8,
+        "Fixed": 32,
+        "Failed": 4
+      },
+      "latest_publication_timestamp": "2026-12-15T11:52:28",
+      "comparison_file": "2026-12-15.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [],
+        "status_changes": []
+      }
     }
   ],
   "records": [
+    {
+      "id": "0a23b12c-289e-4848-9516-ac0848246f96",
+      "fixture_id": 130210,
+      "vessel": "Delta Aigaion (2014)",
+      "vessel_age": 12,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "Delta Tankers",
+      "charterer": "Petrobras",
+      "reported_time": "15 Dec 2026 11:49",
+      "publication_timestamp": "2026-12-15T11:52:28",
+      "trade": null,
+      "load_area": "Latin America",
+      "sub_load_area": "Brazil",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 176,528",
+      "tce_per_day_inc_idle": "176K/Day",
+      "tce_per_day_ex_idle": "USD 198,843",
+      "total_days": "101.22 days",
+      "rv_days": "90.56 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "ff086f64-cb8a-4d2e-ac43-bd48434f9f63",
+      "fixture_id": 130209,
+      "vessel": "Desh Vaibhav (2005)",
+      "vessel_age": 21,
+      "vessel_category": "+15 Years (VLSFO)",
+      "status": "On Subs",
+      "operator": "SCI (Shipping Corp. of India)",
+      "charterer": "Bharat Petroleum Corp.",
+      "reported_time": "14 Dec 2026 08:30",
+      "publication_timestamp": "2026-12-15T09:16:14",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "WCIndia",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD ",
+      "tce_per_day_inc_idle": null,
+      "tce_per_day_ex_idle": "USD ",
+      "total_days": "44.22 days",
+      "rv_days": "14.25 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "2c6976ad-b481-4908-9ddb-89fc4d523e2e",
       "fixture_id": 130207,
@@ -385,7 +700,7 @@
       "vessel": "Red Nova (2013)",
       "vessel_age": 14,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Zodiac Maritime Limited",
       "charterer": "Petrorio",
       "reported_time": "09 Dec 2026 17:00",
@@ -398,9 +713,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 281,791",
-      "tce_per_day_inc_idle": "281K/Day",
-      "tce_per_day_ex_idle": "USD 251,199",
+      "actual_tce_per_day": "USD 283,123",
+      "tce_per_day_inc_idle": "283K/Day",
+      "tce_per_day_ex_idle": "USD 252,499",
       "total_days": "78.78 days",
       "rv_days": "87.36 days",
       "idle_days": null,
@@ -455,9 +770,9 @@
       "vessel": "Princess Natalie (2011)",
       "vessel_age": 15,
       "vessel_category": "+15 Years (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Hellenic Tankers",
-      "charterer": "CNR",
+      "charterer": "Mercuria",
       "reported_time": "10 Dec 2026 12:30",
       "publication_timestamp": "2026-12-14T09:07:26",
       "trade": null,
@@ -468,9 +783,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 639,285",
-      "tce_per_day_inc_idle": "639K/Day",
-      "tce_per_day_ex_idle": "USD 901,359",
+      "actual_tce_per_day": "USD 641,698",
+      "tce_per_day_inc_idle": "641K/Day",
+      "tce_per_day_ex_idle": "USD 904,748",
       "total_days": "65.22 days",
       "rv_days": "46.45 days",
       "idle_days": null,
@@ -538,11 +853,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 214,718",
+      "actual_tce_per_day": "USD 214,617",
       "tce_per_day_inc_idle": "214K/Day",
-      "tce_per_day_ex_idle": "USD 229,365",
+      "tce_per_day_ex_idle": "USD 230,526",
       "total_days": "91.69 days",
-      "rv_days": " days",
+      "rv_days": "85.71 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -595,7 +910,7 @@
       "vessel": "Seaways Enterprise (2023)",
       "vessel_age": 3,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Stasco",
       "charterer": "Petrobras",
       "reported_time": "10 Dec 2026 15:52",
@@ -630,7 +945,7 @@
       "vessel": "Grand Bonanza (2021)",
       "vessel_age": 5,
       "vessel_category": "Modern (VLSFO)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Pan Ocean Co. Ltd",
       "charterer": "SK Energy",
       "reported_time": "10 Dec 2026 08:17",
@@ -665,7 +980,7 @@
       "vessel": "Olympic Lion (2010)",
       "vessel_age": 16,
       "vessel_category": "+15 Years (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Trafigura",
       "charterer": "Vitol",
       "reported_time": "09 Dec 2026 14:43",
@@ -678,11 +993,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 262,514",
+      "actual_tce_per_day": "USD 262,360",
       "tce_per_day_inc_idle": "262K/Day",
-      "tce_per_day_ex_idle": "USD 272,939",
+      "tce_per_day_ex_idle": "USD 274,457",
       "total_days": "50.61 days",
-      "rv_days": "48.64 days",
+      "rv_days": "48.38 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -700,7 +1015,7 @@
       "vessel": "Universal Leader (2019)",
       "vessel_age": 7,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "BP",
       "charterer": "Unipec (Lon)",
       "reported_time": "09 Dec 2026 15:32",
@@ -713,9 +1028,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 273,335",
-      "tce_per_day_inc_idle": "273K/Day",
-      "tce_per_day_ex_idle": "USD 282,085",
+      "actual_tce_per_day": "USD 274,133",
+      "tce_per_day_inc_idle": "274K/Day",
+      "tce_per_day_ex_idle": "USD 282,887",
       "total_days": "79.78 days",
       "rv_days": "77.48 days",
       "idle_days": null,
@@ -735,7 +1050,7 @@
       "vessel": "Desh Vibhor (2015)",
       "vessel_age": 11,
       "vessel_category": "Modern (VLSFO)",
-      "status": "On Subs",
+      "status": "Failed",
       "operator": "SCI (Shipping Corp. of India)",
       "charterer": "Vitol",
       "reported_time": "08 Dec 2026 12:30",
@@ -840,7 +1155,7 @@
       "vessel": "Landbridge Fortune (2016)",
       "vessel_age": 10,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Koch",
       "charterer": "Sinochem Oil Shipping (Singapore) Pte. Ltd",
       "reported_time": "08 Dec 2026 12:39",
@@ -958,11 +1273,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 240,271",
-      "tce_per_day_inc_idle": "240K/Day",
-      "tce_per_day_ex_idle": "USD 245,943",
+      "actual_tce_per_day": "USD 241,382",
+      "tce_per_day_inc_idle": "241K/Day",
+      "tce_per_day_ex_idle": "USD 245,792",
       "total_days": "90.16 days",
-      "rv_days": "88.16 days",
+      "rv_days": "88.61 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1273,11 +1588,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 271,579",
-      "tce_per_day_inc_idle": "271K/Day",
-      "tce_per_day_ex_idle": "USD 308,321",
-      "total_days": "50.10 days",
-      "rv_days": "43.78 days",
+      "actual_tce_per_day": "USD 267,541",
+      "tce_per_day_inc_idle": "267K/Day",
+      "tce_per_day_ex_idle": "USD 300,884",
+      "total_days": "53.79 days",
+      "rv_days": "47.48 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
