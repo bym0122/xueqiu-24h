@@ -1,27 +1,27 @@
 {
   "date": "2026-12-16",
-  "checked_at": "2026-12-16T05:34:41.088Z",
+  "checked_at": "2026-12-16T13:37:23.615Z",
   "ok": true,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "optional_sources": {
     "tankers_international": {
       "ok": true,
-      "record_count": 44,
-      "checked_at_bj": "2026-12-16T13:34:40+08:00",
+      "record_count": 47,
+      "checked_at_bj": "2026-12-16T21:37:23+08:00",
       "source": "Tankers International VLCC Fixture App — public/basic feed"
     }
   },
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-16.json",
-      "saved_copies": 13,
+      "saved_copies": 22,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/1910783512/2026-12-16.json",
-      "saved_copies": 2,
+      "saved_copies": 20,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -35,21 +35,21 @@
     },
     {
       "file": "data/weibo/3962719063/2026-12-16.json",
-      "saved_copies": 21,
+      "saved_copies": 37,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/weibo/4044309290/2026-12-16.json",
-      "saved_copies": 1,
+      "saved_copies": 4,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/following/2026-12-16.json",
-      "saved_copies": 140,
+      "saved_copies": 303,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -62,8 +62,22 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-16_21-31.json",
+      "saved_copies": 138,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-16_13-31.json",
       "saved_copies": 33,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-16_21-31.json",
+      "saved_copies": 76,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"

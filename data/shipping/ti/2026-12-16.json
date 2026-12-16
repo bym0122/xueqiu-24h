@@ -5,11 +5,11 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 44,
+  "record_count": 47,
   "status_counts": {
-    "On Subs": 8,
+    "On Subs": 10,
     "Fixed": 32,
-    "Failed": 4
+    "Failed": 5
   },
   "runs": [
     {
@@ -109,9 +109,201 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-16T21:37:23+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 47,
+      "status_counts": {
+        "On Subs": 10,
+        "Fixed": 32,
+        "Failed": 5
+      },
+      "latest_publication_timestamp": "2026-12-16T09:10:47",
+      "comparison_file": "2026-12-16.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "c7600009-5790-4ac8-9dc8-a2fc9aa5b176",
+          "d09ab314-47b6-49a0-97ee-294678252719",
+          "5d525de3-4a35-4fd1-929e-d1ffeee2b8ec"
+        ],
+        "updated": [
+          {
+            "id": "ff086f64-cb8a-4d2e-ac43-bd48434f9f63",
+            "vessel": "Desh Vaibhav (2005)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Failed"
+              }
+            }
+          },
+          {
+            "id": "4f4a306f-53c5-4f2d-97e8-5b7aba0abb86",
+            "vessel": "Atokos (2025)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 291,805",
+                "to": "USD 292,146"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "291K/Day",
+                "to": "292K/Day"
+              }
+            }
+          },
+          {
+            "id": "a56ccb9b-a2fb-4010-b14e-330909ab9c6b",
+            "vessel": "Front Driva (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 219,270",
+                "to": "USD 218,066"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "219K/Day",
+                "to": "218K/Day"
+              },
+              "total_days": {
+                "from": "98.43 days",
+                "to": "98.96 days"
+              }
+            }
+          },
+          {
+            "id": "3cbb81d7-f0ca-49cf-b39e-6f6ebe3c73a7",
+            "vessel": "New Paradise (2010)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 266,671",
+                "to": "USD 266,369"
+              },
+              "total_days": {
+                "from": "54.66 days",
+                "to": "54.97 days"
+              }
+            }
+          }
+        ],
+        "status_changes": [
+          {
+            "id": "ff086f64-cb8a-4d2e-ac43-bd48434f9f63",
+            "vessel": "Desh Vaibhav (2005)",
+            "from": "On Subs",
+            "to": "Failed"
+          }
+        ]
+      }
     }
   ],
   "records": [
+    {
+      "id": "c7600009-5790-4ac8-9dc8-a2fc9aa5b176",
+      "fixture_id": 130235,
+      "vessel": "Desh Vaibhav (2005)",
+      "vessel_age": 21,
+      "vessel_category": "+15 Years (VLSFO)",
+      "status": "On Subs",
+      "operator": "SCI (Shipping Corp. of India)",
+      "charterer": "MRPL",
+      "reported_time": "16 Dec 2026 09:04",
+      "publication_timestamp": "2026-12-16T09:10:47",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "WCIndia",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 55,712",
+      "tce_per_day_inc_idle": "55K/Day",
+      "tce_per_day_ex_idle": "USD 255,854",
+      "total_days": "57.64 days",
+      "rv_days": "15.83 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "d09ab314-47b6-49a0-97ee-294678252719",
+      "fixture_id": 130233,
+      "vessel": "Maran Lynx (2011)",
+      "vessel_age": 15,
+      "vessel_category": "+15 Years (Scrubber)",
+      "status": "On Subs",
+      "operator": "Maran Tankers Management",
+      "charterer": "Hyundai Oilbank",
+      "reported_time": "15 Dec 2026 16:30",
+      "publication_timestamp": "2026-12-16T09:04:44",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "RSea",
+      "sub_discharge_area": "Korea",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 351,036",
+      "tce_per_day_inc_idle": "351K/Day",
+      "tce_per_day_ex_idle": "USD 326,988",
+      "total_days": "47.64 days",
+      "rv_days": "50.82 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "5d525de3-4a35-4fd1-929e-d1ffeee2b8ec",
+      "fixture_id": 130234,
+      "vessel": "Andromeda (2008)",
+      "vessel_age": 18,
+      "vessel_category": "+15 Years (VLSFO)",
+      "status": "On Subs",
+      "operator": "Minerva",
+      "charterer": "Bharat Petroleum Corp.",
+      "reported_time": "15 Dec 2026 16:35",
+      "publication_timestamp": "2026-12-16T09:04:44",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "RSea",
+      "sub_discharge_area": "WCIndia",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 299,539",
+      "tce_per_day_inc_idle": "299K/Day",
+      "tce_per_day_ex_idle": "USD 435,461",
+      "total_days": "30.38 days",
+      "rv_days": "21.49 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "0a23b12c-289e-4848-9516-ac0848246f96",
       "fixture_id": 130210,
@@ -153,7 +345,7 @@
       "vessel": "Desh Vaibhav (2005)",
       "vessel_age": 21,
       "vessel_category": "+15 Years (VLSFO)",
-      "status": "On Subs",
+      "status": "Failed",
       "operator": "SCI (Shipping Corp. of India)",
       "charterer": "Bharat Petroleum Corp.",
       "reported_time": "14 Dec 2026 08:30",
@@ -376,11 +568,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 291,805",
-      "tce_per_day_inc_idle": "291K/Day",
-      "tce_per_day_ex_idle": "USD 292,751",
+      "actual_tce_per_day": "USD 292,146",
+      "tce_per_day_inc_idle": "292K/Day",
+      "tce_per_day_ex_idle": "USD 289,348",
       "total_days": "33.53 days",
-      "rv_days": "33.33 days",
+      "rv_days": "33.76 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1006,10 +1198,10 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 219,270",
-      "tce_per_day_inc_idle": "219K/Day",
+      "actual_tce_per_day": "USD 218,066",
+      "tce_per_day_inc_idle": "218K/Day",
       "tce_per_day_ex_idle": "USD 245,763",
-      "total_days": "98.43 days",
+      "total_days": "98.96 days",
       "rv_days": "88.22 days",
       "idle_days": null,
       "cargo_size": null,
@@ -1216,11 +1408,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 266,671",
+      "actual_tce_per_day": "USD 266,369",
       "tce_per_day_inc_idle": "266K/Day",
-      "tce_per_day_ex_idle": "USD 299,301",
-      "total_days": "54.66 days",
-      "rv_days": "48.35 days",
+      "tce_per_day_ex_idle": "USD 298,753",
+      "total_days": "54.97 days",
+      "rv_days": "48.66 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,

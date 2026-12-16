@@ -3,13 +3,57 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/16 13:32:30",
+  "crawled_at_beijing": "2026/12/16 21:33:34",
   "crawled_date": "2026-12-16",
   "harvested": 12,
-  "in24h": 1,
+  "in24h": 4,
   "login_wall": false,
-  "post_count": 1,
+  "post_count": 4,
   "posts": [
+    {
+      "id": "5376820409272146",
+      "created_at": "2026-12-16T10:35:45.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RwerSCU6K",
+      "text": "今天聊聊地产。\n#金科股份 sz000656[股票]##房地产##金科股份退市#",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 14,
+      "pics": [
+        "https://wx1.sinaimg.cn/mw2000/f10f432agy1ik2weatfq5j20wr1aitej.jpg"
+      ]
+    },
+    {
+      "id": "5376808610432742",
+      "created_at": "2026-12-16T09:48:52.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rwe8R1OzI",
+      "text": "#艺考名师性侵后逼女生洗澡洗床单#\n2005年至2020年间，杜某哲涉嫌相继对20多名女性实施强奸和强制猥亵，其中涉及多名未成年。\n这么多年竟然都没被抓，多少人没报案？实际被强奸的肯定远不止这个数，可能上百。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 8,
+      "pics": []
+    },
+    {
+      "id": "5376767334548145",
+      "created_at": "2026-12-16T07:04:51.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/Rwd4hj5bb",
+      "text": "#荣梓杉用女生私密照当头像#\n这人是谁？什么情况？什么私密照？\n每次微博的吃瓜热搜我都是一脸懵逼",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 5,
+      "attitudes": 9,
+      "pics": []
+    },
     {
       "id": "5376733261072612",
       "created_at": "2026-12-16T04:49:27.000Z",
@@ -20,8 +64,8 @@
       "retweeted_status_id": null,
       "source": "iPhone 16",
       "reposts": 0,
-      "comments": 2,
-      "attitudes": 9,
+      "comments": 3,
+      "attitudes": 21,
       "pics": []
     }
   ],
