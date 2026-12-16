@@ -1,0 +1,63 @@
+{
+  "user_id": "1910783512",
+  "profile_url": "https://xueqiu.com/u/1910783512",
+  "window": "today",
+  "posts": [
+    {
+      "id": "421219720",
+      "created_at": "2026-12-16T05:26:31.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/421219720",
+      "text": "在我的投资体系里面，没有波段和博弈，或者说这是我非常不擅长的领域。但市场不可能永远只有博弈和波段，等到了看基本面的时候，就进入我的节奏了。今天，和LP出来旅游，她的一番话，让我眼前一亮。她说，今年的退休金到现在还没涨，估计不会涨了。这说明国家很缺钱，而股市是取之于民，用之于民的地方，今后要适应这样的局面。她完全不炒股，但却经常能让我茅塞顿开。",
+      "text_truncated": false,
+      "likes": 16,
+      "comments": 3,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/16 13:26:31",
+      "like_count": 16,
+      "reply_count": 3,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "6分钟前",
+      "recovered_from": "following-cross-check"
+    },
+    {
+      "id": "421214387",
+      "created_at": "2026-12-16T04:48:06.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/421214387",
+      "text": "史上前三。",
+      "text_truncated": false,
+      "likes": 16,
+      "comments": 1,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "子倪贫道",
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/16 12:48:06",
+      "like_count": 16,
+      "reply_count": 1,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "44分钟前",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-16T05:30:56.006Z",
+  "crawled_date": "2026-12-16",
+  "deep": false,
+  "post_count": 2,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-16T05:34:12.185Z",
+    "observed": 506,
+    "added": 0
+  }
+}
