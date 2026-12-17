@@ -1,0 +1,66 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/17 13:36:45",
+  "crawled_date": "2026-12-17",
+  "harvested": 11,
+  "in24h": 3,
+  "login_wall": false,
+  "post_count": 3,
+  "posts": [
+    {
+      "id": "5377061279499002",
+      "created_at": "2026-12-17T02:32:53.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RwkInDR7I",
+      "text": "#东北人口流失一次走一家三代#\n就是经济差，就业差，生存环境不好……",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 4,
+      "attitudes": 25,
+      "pics": [],
+      "text_full": false
+    },
+    {
+      "id": "5377022625055349",
+      "created_at": "2026-12-16T23:59:16.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/RwjI2ld7T",
+      "text": "回复@Athena_blue:肯定啊，金葵花很多就是办张卡没啥存款，比如我们公司以前都免费办。 细算下来好像0.2%的人拥有30%+的存款。 总之，单看存款的话，贫富差距大的吓人。//@Athena_blue:金葵花里面的贫富差距也很大。",
+      "text_truncated": false,
+      "retweeted_status_id": "5376906729098993",
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 0,
+      "attitudes": 7,
+      "pics": []
+    },
+    {
+      "id": "5376906729098993",
+      "created_at": "2026-12-16T16:18:45.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/4044309290/RwgH6Cb3X",
+      "text": "#居民回归现金为王#\n这里面没有多少是普通家庭的，大部分是富裕群体。\n招商银行每年都会公布存款结构的，基本是贫富差距越来越大的节奏。其他银行不公布，但拍脑袋都想得到差不多。\n“占招商客户总量97.5%的普通人，仅贡献了招行零售客户总资产约18%。\n仅占客户总量2.5%的金葵花及更高级别的私人银行客户，却掌控着82%的资产。”\n大多数普通家庭银行卡里没多少存款的，都是被平均。单身年轻人更是大部分月光族，存不起来几个钱。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 4,
+      "comments": 6,
+      "attitudes": 36,
+      "pics": [
+        "https://wx3.sinaimg.cn/mw2000/f10f432agy1ik369ep30bj20qv0of45q.jpg"
+      ],
+      "text_before_full": "#居民回归现金为王#\n这里面没有多少是普通家庭的，大部分是富裕群体。\n招商银行每年都会公布存款结构的，基本是贫富差距越来越大的节奏。其他银行不公布，但拍脑袋都想得到差不多。\n“占招商客户总量97.5%的普通人，仅贡献了招行零售客户总资产约18%。\n仅占客户总量2.5%的金葵花及更高级别的私人银行客 ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-17T05:34:43.158Z"
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}
