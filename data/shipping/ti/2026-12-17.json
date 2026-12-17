@@ -5,9 +5,9 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 46,
+  "record_count": 48,
   "status_counts": {
-    "On Subs": 10,
+    "On Subs": 12,
     "Fixed": 31,
     "Failed": 5
   },
@@ -124,9 +124,173 @@
         "updated": [],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-17T21:55:23+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 48,
+      "status_counts": {
+        "On Subs": 12,
+        "Fixed": 31,
+        "Failed": 5
+      },
+      "latest_publication_timestamp": "2026-12-17T13:01:12",
+      "comparison_file": "2026-12-17.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "0c369b85-50a8-4708-9d07-8b853bdff218",
+          "58b7bac9-8a3e-4689-9c7c-603ec94302da"
+        ],
+        "updated": [
+          {
+            "id": "2c6976ad-b481-4908-9ddb-89fc4d523e2e",
+            "vessel": "Eagle Vellore (2023)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 283,383",
+                "to": "USD 283,294"
+              }
+            }
+          },
+          {
+            "id": "a3057878-3fa9-445e-adc9-2e1d593f13c6",
+            "vessel": "Grand Bonanza (2021)",
+            "changes": {
+              "total_days": {
+                "from": "37.89 days",
+                "to": "43.73 days"
+              }
+            }
+          },
+          {
+            "id": "a56ccb9b-a2fb-4010-b14e-330909ab9c6b",
+            "vessel": "Front Driva (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 216,147",
+                "to": "USD 215,035"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "216K/Day",
+                "to": "215K/Day"
+              },
+              "total_days": {
+                "from": "99.99 days",
+                "to": "100.56 days"
+              }
+            }
+          },
+          {
+            "id": "3cbb81d7-f0ca-49cf-b39e-6f6ebe3c73a7",
+            "vessel": "New Paradise (2010)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 265,698",
+                "to": "USD 265,431"
+              },
+              "total_days": {
+                "from": "55.67 days",
+                "to": "55.95 days"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
+    },
+    {
+      "checked_at_bj": "2026-12-17T22:02:19+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 48,
+      "status_counts": {
+        "On Subs": 12,
+        "Fixed": 31,
+        "Failed": 5
+      },
+      "latest_publication_timestamp": "2026-12-17T13:01:12",
+      "comparison_file": "2026-12-17.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [],
+        "status_changes": []
+      }
     }
   ],
   "records": [
+    {
+      "id": "0c369b85-50a8-4708-9d07-8b853bdff218",
+      "fixture_id": 130286,
+      "vessel": "Nissos Nikouria (2022)",
+      "vessel_age": 4,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "Koch",
+      "charterer": "KPC",
+      "reported_time": "17 Dec 2026 12:59",
+      "publication_timestamp": "2026-12-17T13:01:12",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 357,655",
+      "tce_per_day_inc_idle": "357K/Day",
+      "tce_per_day_ex_idle": "USD 286,860",
+      "total_days": "34.34 days",
+      "rv_days": "41.68 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "58b7bac9-8a3e-4689-9c7c-603ec94302da",
+      "fixture_id": 130285,
+      "vessel": "Eagle Vallery (2022)",
+      "vessel_age": 4,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "CSSA",
+      "charterer": "Petrobras",
+      "reported_time": "17 Dec 2026 12:47",
+      "publication_timestamp": "2026-12-17T12:49:12",
+      "trade": null,
+      "load_area": "Latin America",
+      "sub_load_area": "Brazil",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 202,656",
+      "tce_per_day_inc_idle": "202K/Day",
+      "tce_per_day_ex_idle": "USD 177,221",
+      "total_days": "78.65 days",
+      "rv_days": "88.15 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "c7600009-5790-4ac8-9dc8-a2fc9aa5b176",
       "fixture_id": 130235,
@@ -321,11 +485,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 283,383",
+      "actual_tce_per_day": "USD 283,294",
       "tce_per_day_inc_idle": "283K/Day",
-      "tce_per_day_ex_idle": "USD 334,950",
+      "tce_per_day_ex_idle": "USD 337,027",
       "total_days": "70.43 days",
-      "rv_days": "60.23 days",
+      "rv_days": "59.83 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -709,8 +873,8 @@
       "actual_tce_per_day": "USD ",
       "tce_per_day_inc_idle": null,
       "tce_per_day_ex_idle": "USD ",
-      "total_days": "37.89 days",
-      "rv_days": " days",
+      "total_days": "43.73 days",
+      "rv_days": "43.79 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1126,10 +1290,10 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 216,147",
-      "tce_per_day_inc_idle": "216K/Day",
-      "tce_per_day_ex_idle": "USD 246,201",
-      "total_days": "99.99 days",
+      "actual_tce_per_day": "USD 215,035",
+      "tce_per_day_inc_idle": "215K/Day",
+      "tce_per_day_ex_idle": "USD 246,360",
+      "total_days": "100.56 days",
       "rv_days": "88.22 days",
       "idle_days": null,
       "cargo_size": null,
@@ -1336,11 +1500,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 265,698",
+      "actual_tce_per_day": "USD 265,431",
       "tce_per_day_inc_idle": "265K/Day",
-      "tce_per_day_ex_idle": "USD 297,538",
-      "total_days": "55.67 days",
-      "rv_days": "49.36 days",
+      "tce_per_day_ex_idle": "USD 297,056",
+      "total_days": "55.95 days",
+      "rv_days": "49.64 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1655,7 +1819,7 @@
       "tce_per_day_inc_idle": "241K/Day",
       "tce_per_day_ex_idle": "USD 267,264",
       "total_days": "95.50 days",
-      "rv_days": "84.30 days",
+      "rv_days": "83.80 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
