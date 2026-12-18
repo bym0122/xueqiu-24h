@@ -1,0 +1,31 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/18 13:16:02",
+  "crawled_date": "2026-12-18",
+  "harvested": 11,
+  "in24h": 1,
+  "login_wall": false,
+  "post_count": 1,
+  "posts": [
+    {
+      "id": "5377411017343516",
+      "created_at": "2026-12-18T01:42:37.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RwtOtuOnO",
+      "text": "#网传西南交大女生向服务员泼咖啡#\n就是西南交大，3教的公共自习区。\n其实这个咖啡店的服务员大多都是勤工俭学的女大学生，本来就活得很不容易了。\n属于互相伤害了。\n这儿提供自习座位、免费的WiFi，咖啡还给你送到跟前。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 4,
+      "attitudes": 32,
+      "pics": []
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}
