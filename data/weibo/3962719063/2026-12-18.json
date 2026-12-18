@@ -3,13 +3,234 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/18 13:16:00",
+  "crawled_at_beijing": "2026/12/18 21:55:26",
   "crawled_date": "2026-12-18",
-  "harvested": 30,
-  "in24h": 29,
+  "harvested": 50,
+  "in24h": 44,
   "login_wall": false,
-  "post_count": 29,
+  "post_count": 44,
   "posts": [
+    {
+      "id": "5377588840366648",
+      "created_at": "2026-12-18T13:29:12.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rwyri1xnG",
+      "text": "环太平洋地震带啊，你没看到11月底墨西哥出了一个6.8级，11月中下旬智利这边一串的小震，同一个地震带的日本群岛怎么可能不跟着来呢？//@五月暖风2016:牛逼，怎么预测的？",
+      "text_truncated": false,
+      "retweeted_status_id": "5377587225565962",
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 14,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5377587225565962",
+      "created_at": "2026-12-18T13:22:48.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RwyoGnlXA",
+      "text": "#日本北海道发生7.2级地震#   \n我没瞎说吧，1个月就震了，俺地理还是可以的",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 15,
+      "comments": 53,
+      "attitudes": 200,
+      "pics": [
+        "https://wx4.sinaimg.cn/mw2000/ec324b57ly1ik5ch0brnnj20hq04zq3p.jpg",
+        "https://wx1.sinaimg.cn/mw2000/ec324b57ly1ik5ch2uxhxj20gp0g0gpo.jpg"
+      ]
+    },
+    {
+      "id": "5377582950252957",
+      "created_at": "2026-12-18T13:05:48.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwyhN13NX",
+      "text": "回复@小锅脐儿:祸害？？？现代社会，还有真有谁敢强奸不成（正常人，非暴力罪犯），女人不松开裤带，男人还能隔着裤子让你怀孕不成//@小锅脐儿:怀孕进厂常规操作，男的祸害那么多都不用群体背锅呢[无聊]",
+      "text_truncated": false,
+      "retweeted_status_id": "5377537242566297",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 8,
+      "attitudes": 62,
+      "pics": []
+    },
+    {
+      "id": "5377540747167882",
+      "created_at": "2026-12-18T10:18:07.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RwxbIu4H0",
+      "text": "智利首都一名中国籍男子在路上被摩托车劫犯开枪打死，随身财物被抢劫",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 3,
+      "comments": 10,
+      "attitudes": 157,
+      "pics": []
+    },
+    {
+      "id": "5377537242566297",
+      "created_at": "2026-12-18T10:04:11.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/3962719063/Rwx64aLBT",
+      "text": "女性慢慢被逐出职场是大概率的事情，小红书里部分女性传播用各种欺骗手段面试，进去后疯狂砍树，后面的正常的，不欺骗的女性纷纷被暴晒，被影响，这种女人还洋洋得意，到处宣扬，鼓动更多人加入，被反噬只是时间问题\n\n很多女性也是看懂了，于是改变策略，去考公，考事业编，哪里是最讲程序正义的地方，所以考公上岸人员中，女性占比越来越大。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 36,
+      "comments": 82,
+      "attitudes": 737,
+      "pics": [],
+      "text_before_full": "女性慢慢被逐出职场是大概率的事情，小红书里部分女性传播用各种欺骗手段面试，进去后疯狂砍树，后面的正常的，不欺骗的女性纷纷被暴晒，被影响，这种女人还洋洋得意，到处宣扬，鼓动更多人加入，被反噬只是时间问题\n\n很多女性也是看懂了，于是改变策略，去考公，考事业编，哪里是最讲程序正义的地方， ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-18T13:52:41.195Z"
+    },
+    {
+      "id": "5377535586078097",
+      "created_at": "2026-12-18T09:57:36.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rwx3opvbP",
+      "text": "2026年12月18日CCI指数\n5500大卡 1064 （+10）\n5000大卡 949 （+10）\n4500大卡 826 （+10）",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 12,
+      "attitudes": 189,
+      "pics": []
+    },
+    {
+      "id": "5377513057945959",
+      "created_at": "2026-12-18T08:28:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rwwt3xl6D",
+      "text": "这小孩成精了 挖地瓜的超级鹿鼎公的微博视频",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博视频号",
+      "reposts": 47,
+      "comments": 27,
+      "attitudes": 248,
+      "pics": []
+    },
+    {
+      "id": "5377504390941357",
+      "created_at": "2026-12-18T07:53:39.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rwwf53WTb",
+      "text": "回复@Zheng_hit:体制内才多少人啊，男女老中青一共几千万而已//@Zheng_hit:其实应该想办法让体制内的人生孩子，这是最容易执行的。但是提前退休对体制内的人是没有吸引力的，大部分体制内的人一希望延迟退休。",
+      "text_truncated": false,
+      "retweeted_status_id": "5377498598605851",
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 32,
+      "attitudes": 105,
+      "pics": []
+    },
+    {
+      "id": "5377503889981963",
+      "created_at": "2026-12-18T07:51:38.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwwegFSLp",
+      "text": "回复@去冰不加糖_16:是啊，我没说她上班不交啊//@去冰不加糖_16:女性上班也交社保和纳税了呀",
+      "text_truncated": false,
+      "retweeted_status_id": "5377503355211824",
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 14,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5377503355211824",
+      "created_at": "2026-12-18T07:49:32.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RwwdplRPG",
+      "text": "实话实说，女性就业率越高，孩子生的越少，你可以不生孩子去就业，那么也请跟男性一样，为这个社会后续有人承担社保和税收",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 8,
+      "comments": 72,
+      "attitudes": 415,
+      "pics": []
+    },
+    {
+      "id": "5377502618583924",
+      "created_at": "2026-12-18T07:46:36.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwwcdA14o",
+      "text": "三个孩子就是15年社保缴纳了啊//@江枫渔火游子吟:没工作的怎么办？",
+      "text_truncated": false,
+      "retweeted_status_id": "5377498598605851",
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 11,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5377498598605851",
+      "created_at": "2026-12-18T07:30:38.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/3962719063/Rww5JA6M3",
+      "text": "梁建章建议给每养一孩的妈妈每月发2000元工资，两孩发4000，三孩发6000元。\n\n他有没有算过一个账，假设每年出生1000万，18年后，光这笔钱，政府一年就支出4.3万亿\n\n我的建议：男女退休年龄一致，全部65岁，每生育一个孩子，母亲退休年龄提前5年，父亲退休年龄提前1年，生育两个母亲退休年龄提前10年，父亲退休年龄提前2年，生育3个母亲退休年龄提前15年，父亲退休年龄提前3年，生育4个或以上，母亲退休年龄提前17年，父亲退休年龄提前5年\n\n这样每个孩子差不多支付6年养老金，类似于养老金开设前的视同于已缴（政府出钱，按照现在的成本差不多12万，相比较梁建章的方案节约一半）",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 62,
+      "comments": 204,
+      "attitudes": 591,
+      "pics": [],
+      "text_before_full": "梁建章建议给每养一孩的妈妈每月发2000元工资，两孩发4000，三孩发6000元。\n\n他有没有算过一个账，假设每年出生1000万，18年后，光这笔钱，政府一年就支出4.3万亿\n\n我的建议：男女退休年龄一致，全部65岁，每生育一个孩子，母亲退休年龄提前5年，父亲退休年龄提前1年，生育两个母亲退休年龄提前10年， ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-18T13:52:47.056Z"
+    },
+    {
+      "id": "5377496262640704",
+      "created_at": "2026-12-18T07:21:21.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rww1Yb4Y0",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5377440065002018",
+      "source": "微博网页版",
+      "reposts": 13,
+      "comments": 18,
+      "attitudes": 135,
+      "pics": []
+    },
+    {
+      "id": "5377494471673385",
+      "created_at": "2026-12-18T07:14:14.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwvZ571k5",
+      "text": "奖池是不是基本清空了",
+      "text_truncated": false,
+      "retweeted_status_id": "5377487627617083",
+      "source": "微博网页版",
+      "reposts": 17,
+      "comments": 62,
+      "attitudes": 211,
+      "pics": []
+    },
+    {
+      "id": "5377492819906363",
+      "created_at": "2026-12-18T07:07:40.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RwvWpFz63",
+      "text": "A00铝锭 无锡 19940 +50 12-18\n氧化铝 山西 2660 0",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 20,
+      "attitudes": 252,
+      "pics": []
+    },
     {
       "id": "5377437829694085",
       "created_at": "2026-12-18T03:29:08.000Z",
@@ -20,8 +241,8 @@
       "retweeted_status_id": "5377414362563720",
       "source": "HUAWEI Mate 70 Pro",
       "reposts": 6,
-      "comments": 57,
-      "attitudes": 199,
+      "comments": 82,
+      "attitudes": 392,
       "pics": []
     },
     {
@@ -34,8 +255,8 @@
       "retweeted_status_id": "5377412840032644",
       "source": "微博网页版",
       "reposts": 0,
-      "comments": 35,
-      "attitudes": 195,
+      "comments": 37,
+      "attitudes": 246,
       "pics": []
     },
     {
@@ -47,9 +268,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 45,
-      "comments": 162,
-      "attitudes": 1035,
+      "reposts": 76,
+      "comments": 217,
+      "attitudes": 2076,
       "pics": []
     },
     {
@@ -61,9 +282,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 48,
-      "attitudes": 172,
+      "reposts": 5,
+      "comments": 59,
+      "attitudes": 217,
       "pics": []
     },
     {
@@ -75,9 +296,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 40,
-      "attitudes": 469,
+      "reposts": 2,
+      "comments": 43,
+      "attitudes": 566,
       "pics": []
     },
     {
@@ -90,8 +311,8 @@
       "retweeted_status_id": "5377393082761739",
       "source": "微博网页版",
       "reposts": 4,
-      "comments": 23,
-      "attitudes": 115,
+      "comments": 24,
+      "attitudes": 144,
       "pics": []
     },
     {
@@ -103,9 +324,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 17,
-      "attitudes": 281,
+      "reposts": 4,
+      "comments": 18,
+      "attitudes": 351,
       "pics": []
     },
     {
@@ -117,9 +338,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377399811474594",
       "source": "微博网页版",
-      "reposts": 15,
-      "comments": 29,
-      "attitudes": 227,
+      "reposts": 18,
+      "comments": 37,
+      "attitudes": 296,
       "pics": []
     },
     {
@@ -132,8 +353,8 @@
       "retweeted_status_id": "5377393082761739",
       "source": "微博网页版",
       "reposts": 3,
-      "comments": 5,
-      "attitudes": 101,
+      "comments": 6,
+      "attitudes": 124,
       "pics": []
     },
     {
@@ -145,9 +366,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377094483706421",
       "source": "微博网页版",
-      "reposts": 7,
-      "comments": 38,
-      "attitudes": 279,
+      "reposts": 6,
+      "comments": 40,
+      "attitudes": 328,
       "pics": [],
       "text_before_full": "回复@北漂的陈大:现在普遍性是什么？大家瞎搞？？别人喝过的吸管你不会再用，别人吐痰的痰盂你倒是不嫌弃//@北漂的陈大:也只是您有这个思想，不代表普遍性//@挖地瓜的超级鹿鼎公:回复@将开创万亿级Ai应用产业:我们这个年纪的人都讲究富一次，携一人手足以，不理解你这种半点朱唇万客尝，一双玉臂千人枕",
       "text_full": true,
@@ -163,9 +384,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 1,
-      "comments": 49,
-      "attitudes": 266,
+      "reposts": 3,
+      "comments": 55,
+      "attitudes": 333,
       "pics": []
     },
     {
@@ -178,8 +399,8 @@
       "retweeted_status_id": "5377393082761739",
       "source": "微博网页版",
       "reposts": 3,
-      "comments": 39,
-      "attitudes": 119,
+      "comments": 43,
+      "attitudes": 161,
       "pics": [],
       "text_before_full": "回复@汗湿先生:对决4次，库里赢了3个总冠军，还要怎么样//@汗湿先生:库里都来了，总决赛库里和詹姆斯对位，库里没拿过一次FMVP//@挖地瓜的超级鹿鼎公:回复@盛氏危言:我倒不是说看不到詹姆斯的能力，我是不屑他那种对于GOLD的窥视，明明实力到不了，很强但是统治力还真的比不了乔丹，奥胖，库里//",
       "text_full": true,
@@ -195,9 +416,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377393082761739",
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 17,
-      "attitudes": 125,
+      "reposts": 5,
+      "comments": 28,
+      "attitudes": 157,
       "pics": []
     },
     {
@@ -209,9 +430,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377392669624435",
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 20,
-      "attitudes": 100,
+      "reposts": 3,
+      "comments": 21,
+      "attitudes": 105,
       "pics": []
     },
     {
@@ -223,9 +444,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 20,
-      "comments": 46,
-      "attitudes": 202,
+      "reposts": 21,
+      "comments": 51,
+      "attitudes": 251,
       "pics": []
     },
     {
@@ -237,9 +458,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 15,
-      "attitudes": 126,
+      "reposts": 5,
+      "comments": 22,
+      "attitudes": 152,
       "pics": []
     },
     {
@@ -252,8 +473,8 @@
       "retweeted_status_id": null,
       "source": "微博网页版",
       "reposts": 0,
-      "comments": 19,
-      "attitudes": 143,
+      "comments": 22,
+      "attitudes": 169,
       "pics": []
     },
     {
@@ -266,8 +487,8 @@
       "retweeted_status_id": "5377365775483979",
       "source": "微博网页版",
       "reposts": 6,
-      "comments": 25,
-      "attitudes": 359,
+      "comments": 28,
+      "attitudes": 394,
       "pics": []
     },
     {
@@ -279,9 +500,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 11,
-      "comments": 12,
-      "attitudes": 335,
+      "reposts": 10,
+      "comments": 15,
+      "attitudes": 372,
       "pics": []
     },
     {
@@ -295,7 +516,7 @@
       "source": "微博网页版",
       "reposts": 3,
       "comments": 6,
-      "attitudes": 315,
+      "attitudes": 357,
       "pics": []
     },
     {
@@ -307,9 +528,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 4,
+      "reposts": 3,
       "comments": 15,
-      "attitudes": 272,
+      "attitudes": 294,
       "pics": []
     },
     {
@@ -321,9 +542,9 @@
       "text_truncated": false,
       "retweeted_status_id": null,
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 8,
-      "attitudes": 227,
+      "reposts": 3,
+      "comments": 9,
+      "attitudes": 259,
       "pics": []
     },
     {
@@ -336,8 +557,8 @@
       "retweeted_status_id": null,
       "source": "HUAWEI Mate 70 Pro",
       "reposts": 8,
-      "comments": 41,
-      "attitudes": 499,
+      "comments": 43,
+      "attitudes": 547,
       "pics": []
     },
     {
@@ -349,9 +570,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377264398634828",
       "source": "微博网页版",
-      "reposts": 17,
-      "comments": 31,
-      "attitudes": 343,
+      "reposts": 20,
+      "comments": 35,
+      "attitudes": 409,
       "pics": []
     },
     {
@@ -363,9 +584,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5376877009045962",
       "source": "微博网页版",
-      "reposts": 15,
+      "reposts": 16,
       "comments": 10,
-      "attitudes": 112,
+      "attitudes": 124,
       "pics": []
     },
     {
@@ -377,9 +598,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377263894790295",
       "source": "微博网页版",
-      "reposts": 21,
+      "reposts": 23,
       "comments": 17,
-      "attitudes": 219,
+      "attitudes": 244,
       "pics": []
     },
     {
@@ -391,9 +612,9 @@
       "text_truncated": false,
       "retweeted_status_id": "5377238468924914",
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 11,
-      "attitudes": 178,
+      "reposts": 15,
+      "comments": 16,
+      "attitudes": 199,
       "pics": []
     },
     {
@@ -406,8 +627,8 @@
       "retweeted_status_id": "5377269757383214",
       "source": "微博网页版",
       "reposts": 20,
-      "comments": 18,
-      "attitudes": 162,
+      "comments": 21,
+      "attitudes": 192,
       "pics": []
     },
     {
@@ -419,13 +640,13 @@
       "text_truncated": false,
       "retweeted_status_id": "5377094483706421",
       "source": "微博网页版",
-      "reposts": 18,
-      "comments": 18,
-      "attitudes": 313,
+      "reposts": 17,
+      "comments": 21,
+      "attitudes": 336,
       "pics": []
     }
   ],
-  "pages": 3,
+  "pages": 5,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }

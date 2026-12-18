@@ -112,6 +112,109 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-18T21:53:12+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 50,
+      "status_counts": {
+        "On Subs": 13,
+        "Fixed": 31,
+        "Failed": 6
+      },
+      "latest_publication_timestamp": "2026-12-17T14:28:20",
+      "comparison_file": "2026-12-18.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [
+          {
+            "id": "10911388-e509-43aa-95fd-1f778e4916a3",
+            "vessel": "Delta Apollonia (2015)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 205,303",
+                "to": "USD 205,243"
+              },
+              "total_days": {
+                "from": "80.93 days",
+                "to": "80.96 days"
+              }
+            }
+          },
+          {
+            "id": "58b7bac9-8a3e-4689-9c7c-603ec94302da",
+            "vessel": "Eagle Vallery (2022)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 203,332",
+                "to": "USD 204,003"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "203K/Day",
+                "to": "204K/Day"
+              },
+              "total_days": {
+                "from": "78.08 days",
+                "to": "77.83 days"
+              }
+            }
+          },
+          {
+            "id": "2c6976ad-b481-4908-9ddb-89fc4d523e2e",
+            "vessel": "Eagle Vellore (2023)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 283,045",
+                "to": "USD 273,301"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "283K/Day",
+                "to": "273K/Day"
+              },
+              "total_days": {
+                "from": "70.43 days",
+                "to": "74.40 days"
+              }
+            }
+          },
+          {
+            "id": "ccdfbc6c-6dc1-4c50-8f44-1dc9bce553fd",
+            "vessel": "Delta Glory (2012)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 250,993",
+                "to": "USD 251,898"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "250K/Day",
+                "to": "251K/Day"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
+    },
+    {
+      "checked_at_bj": "2026-12-18T21:59:17+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 50,
+      "status_counts": {
+        "On Subs": 13,
+        "Fixed": 31,
+        "Failed": 6
+      },
+      "latest_publication_timestamp": "2026-12-17T14:28:20",
+      "comparison_file": "2026-12-18.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [],
+        "status_changes": []
+      }
     }
   ],
   "records": [
@@ -169,10 +272,10 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 205,303",
+      "actual_tce_per_day": "USD 205,243",
       "tce_per_day_inc_idle": "205K/Day",
       "tce_per_day_ex_idle": "USD 187,597",
-      "total_days": "80.93 days",
+      "total_days": "80.96 days",
       "rv_days": "87.07 days",
       "idle_days": null,
       "cargo_size": null,
@@ -239,10 +342,10 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 203,332",
-      "tce_per_day_inc_idle": "203K/Day",
+      "actual_tce_per_day": "USD 204,003",
+      "tce_per_day_inc_idle": "204K/Day",
       "tce_per_day_ex_idle": "USD 176,367",
-      "total_days": "78.08 days",
+      "total_days": "77.83 days",
       "rv_days": "88.15 days",
       "idle_days": null,
       "cargo_size": null,
@@ -449,11 +552,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 283,045",
-      "tce_per_day_inc_idle": "283K/Day",
-      "tce_per_day_ex_idle": "USD 339,216",
-      "total_days": "70.43 days",
-      "rv_days": "59.42 days",
+      "actual_tce_per_day": "USD 273,301",
+      "tce_per_day_inc_idle": "273K/Day",
+      "tce_per_day_ex_idle": "USD 333,162",
+      "total_days": "74.40 days",
+      "rv_days": "61.64 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -694,9 +797,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 250,993",
-      "tce_per_day_inc_idle": "250K/Day",
-      "tce_per_day_ex_idle": "USD 251,599",
+      "actual_tce_per_day": "USD 251,898",
+      "tce_per_day_inc_idle": "251K/Day",
+      "tce_per_day_ex_idle": "USD 252,594",
       "total_days": "85.48 days",
       "rv_days": "84.31 days",
       "idle_days": null,
