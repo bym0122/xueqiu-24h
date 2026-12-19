@@ -1,0 +1,35 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/19 21:33:39",
+  "crawled_date": "2026-12-19",
+  "harvested": 11,
+  "in24h": 1,
+  "login_wall": false,
+  "post_count": 1,
+  "posts": [
+    {
+      "id": "5377857014467073",
+      "created_at": "2026-12-19T07:14:51.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/4044309290/RwFpPiK5z",
+      "text": "#尊界V800责任华为还是江淮#\n都有责任，华为说过负责设计，但具体过程估计华为参与不多，江淮的品控更低（华为自己人估计不敢这么干的）。\n而且谁汤姆大几十万一百万买江淮啊，都是奔着华为来的。\n说白了就是江淮利用了华为的名气，把几万十万的车一百万卖给“家人们”。\n华为如果不尽快出来发声就属于过于傲慢（你们爱买不买）。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "source": "iPhone 16",
+      "reposts": 0,
+      "comments": 2,
+      "attitudes": 10,
+      "pics": [],
+      "text_before_full": "#尊界V800责任华为还是江淮#\n都有责任，华为说过负责设计，但具体过程估计华为参与不多，江淮的品控更低（华为自己人估计不敢这么干的）。\n而且谁汤姆大几十万一百万买江淮啊，都是奔着华为来的。\n说白了就是江淮利用了华为的名气，把几万十万的车一百万卖给“家人们”。\n华为如果不尽快出来发声就属于 ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-19T13:40:08.786Z"
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}
