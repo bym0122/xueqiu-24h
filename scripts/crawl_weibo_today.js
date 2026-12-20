@@ -48,6 +48,15 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         const DAY_START = ${DAY_START};
         const MAX_PAGES = ${MAX_PAGES};
         const hdr = { 'x-requested-with': 'XMLHttpRequest', 'referer': 'https://m.weibo.cn/' };
+        const clean = (s) => String(s || '')
+          .replace(/<br\\s*\\/?>/gi, '\\n').replace(/<[^>]+>/g, '')
+          .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
+          .trim();
+        const toIso = (s) => {
+          if (s == null) return null;
+          const t = Date.parse(String(s).replace(' +0800', ' +08:00'));
+          return Number.isNaN(t) ? null : new Date(t).toISOString();
+        };
         const all = new Map();
         let since = null, pages = 0, stop = 'max-pages', err = null;
         for (let i = 0; i < MAX_PAGES; i++) {
@@ -76,17 +85,26 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
               const ms = Date.parse(String(m.created_at || '').replace(' +0800', ' +08:00'));
               if (!Number.isNaN(ms) && ms < minMs) minMs = ms;
               if (!all.has(String(m.id))) {
+                const rt = m.retweeted_status || null;
                 all.set(String(m.id), {
                   id: String(m.id),
-                  created_at: Number.isNaN(ms) ? null : new Date(ms).toISOString(),
-                  kind: m.retweeted_status ? 'retweet' : (m.isLongText ? 'long' : 'status'),
+                  created_at: toIso(m.created_at),
+                  kind: rt ? 'retweet' : (m.isLongText ? 'long' : 'status'),
                   url: 'https://weibo.com/${uid}/' + (m.bid || m.id),
-                  text: String(m.raw_text || m.text || '')
-                    .replace(/<br\\s*\\/?>/gi, '\\n').replace(/<[^>]+>/g, '')
-                    .replace(/&nbsp;/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
-                    .trim(),
+                  text: clean(m.raw_text || m.text || ''),
                   text_truncated: !!m.isLongText,
-                  retweeted_status_id: m.retweeted_status ? String(m.retweeted_status.id) : null,
+                  retweeted_status_id: rt ? String(rt.id) : null,
+                  retweet_from: rt && rt.user ? rt.user.screen_name : null,
+                  retweeted_status: rt ? {
+                    id: String(rt.id),
+                    author: rt.user && rt.user.screen_name || null,
+                    author_id: rt.user && rt.user.id != null ? String(rt.user.id) : null,
+                    created_at: toIso(rt.created_at),
+                    url: 'https://weibo.com/' + ((rt.user && rt.user.id) || '') + '/' + (rt.bid || rt.id),
+                    text: clean(rt.raw_text || rt.text || ''),
+                    text_truncated: !!rt.isLongText,
+                    pics: (rt.pics || []).map((p) => (p.large && p.large.url) || p.url).filter(Boolean),
+                  } : null,
                   source: String(m.source || '').replace(/<[^>]+>/g, '').trim(),
                   reposts: m.reposts_count ?? null,
                   comments: m.comments_count ?? null,

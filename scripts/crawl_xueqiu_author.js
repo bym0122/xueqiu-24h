@@ -46,6 +46,11 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
         };
         const DAY_START = ${DAY_START};
         const strip = (s) => { const d = document.createElement('div'); d.innerHTML = String(s || ''); return (d.textContent || '').replace(/\\s+/g, ' ').trim(); };
+        const toIso = (v) => {
+          if (v == null) return null;
+          const ms = typeof v === 'number' ? v : Date.parse(String(v));
+          return Number.isNaN(ms) ? null : new Date(ms).toISOString();
+        };
         const all = new Map();
         let stop = 'max-pages';
         for (let p = 1; p <= 40; p++) {
@@ -66,19 +71,33 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
           let minMs = Infinity;
           for (const s of arr) {
             if (s.created_at < minMs) minMs = s.created_at;
-            if (!all.has(String(s.id))) all.set(String(s.id), {
-              id: String(s.id),
-              created_at: new Date(s.created_at).toISOString(),
-              kind: s.retweet_status_id ? 'retweet' : (s.longTextForIOS ? 'long' : 'status'),
-              url: 'https://xueqiu.com/' + (s.user_id || '${uid}') + '/' + s.id,
-              text: strip(s.text || s.description || ''),
-              text_truncated: !!s.truncated,
-              likes: s.like_count || 0,
-              comments: s.reply_count || 0,
-              retweets: s.retweet_count || 0,
-              symbol: (s.topic_symbol || '') || null,
-              retweet_from: s.retweeted_status && s.retweeted_status.user ? s.retweeted_status.user.screen_name : null,
-            });
+            if (!all.has(String(s.id))) {
+              const rt = s.retweeted_status || null;
+              const rtPics = rt ? (Array.isArray(rt.pics) ? rt.pics.map((p) => (p && p.url) || p).filter(Boolean) : String(rt.pic || '').split(',').map((x) => x.trim()).filter(Boolean)) : [];
+              all.set(String(s.id), {
+                id: String(s.id),
+                created_at: toIso(s.created_at),
+                kind: s.retweet_status_id || rt ? 'retweet' : (s.longTextForIOS ? 'long' : 'status'),
+                url: 'https://xueqiu.com/' + (s.user_id || '${uid}') + '/' + s.id,
+                text: strip(s.text || s.description || ''),
+                text_truncated: !!s.truncated,
+                likes: s.like_count || 0,
+                comments: s.reply_count || 0,
+                retweets: s.retweet_count || 0,
+                symbol: (s.topic_symbol || '') || null,
+                retweet_from: rt && rt.user ? rt.user.screen_name : null,
+                retweeted_status: rt ? {
+                  id: String(rt.id),
+                  author: rt.user && rt.user.screen_name || null,
+                  author_id: rt.user && rt.user.id != null ? String(rt.user.id) : (rt.user_id != null ? String(rt.user_id) : null),
+                  created_at: toIso(rt.created_at),
+                  url: 'https://xueqiu.com/' + (rt.user_id || (rt.user && rt.user.id) || '') + '/' + rt.id,
+                  text: strip(rt.text || rt.description || ''),
+                  text_truncated: !!rt.truncated,
+                  pics: rtPics,
+                } : null,
+              });
+            }
           }
           if (minMs < DAY_START) { stop = 'reached-yesterday'; break; }
           // A filtered/short page is NOT an end marker.

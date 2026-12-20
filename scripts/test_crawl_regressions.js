@@ -63,6 +63,51 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(author.result.stop, 'reached-yesterday');
   assert.equal((await authorRun([[post(1)], [post(1)]])).result.stop, 'no-progress');
   assert.equal((await authorRun([[post(1)], []])).result.stop, 'empty');
+  const quoted = await authorRun([[
+    {
+      id: 10, created_at: dayStart + 1000, user_id: 8790885129, retweet_status_id: 99,
+      text: '我的评论', retweeted_status: {
+        id: 99, user_id: 2, created_at: dayStart - 5000, text: '原帖内容',
+        user: { id: 2, screen_name: '原作者' }, pic: 'https://a.jpg,https://b.jpg',
+      },
+    },
+    post(11, dayStart - 1),
+  ]]);
+  const quotedPost = quoted.result.today[0];
+  assert.equal(quotedPost.retweet_from, '原作者', 'xueqiu quoted author captured');
+  assert.equal(quotedPost.retweeted_status.text, '原帖内容');
+  assert.equal(quotedPost.retweeted_status.pics.join(','), 'https://a.jpg,https://b.jpg');
+  const weiboSource = fs.readFileSync(path.join(__dirname, 'crawl_weibo_today.js'), 'utf8');
+  const wstart = weiboSource.indexOf('const expression = `');
+  const wend = weiboSource.indexOf('`;', wstart + 20) + 2;
+  const wt = { DAY_START: dayStart, uid: '3962719063', MAX_PAGES: 1, browserPace, browserAccess };
+  vm.runInNewContext(weiboSource.slice(wstart, wend).replace('const expression =', 'globalThis.expression ='), wt);
+  const wb = await vm.runInNewContext(wt.expression, {
+    document: { createElement: () => ({ textContent: '', set innerHTML(s) { this.textContent = s; } }) },
+    fetch: async () => ({
+      status: 200, headers: { get: () => null },
+      text: async () => JSON.stringify({
+        ok: 1, data: {
+          cardlistInfo: {},
+          cards: [{
+            mblog: {
+              id: 50, created_at: 'Sun Dec 20 07:47:13 +0800 2026', raw_text: '转发微博', bid: 'abc',
+              retweeted_status: {
+                id: 49, user: { id: 2, screen_name: '原作者' }, created_at: 'Sat Dec 19 11:26:52 +0800 2026',
+                raw_text: '原帖<b>正文</b>', bid: 'xyz', pics: [{ large: { url: 'https://img' } }],
+              },
+            },
+          }],
+        },
+      }),
+    }),
+    setTimeout: fn => fn(),
+  });
+  assert.equal(wb.today.length, 1);
+  assert.equal(wb.today[0].retweet_from, '原作者', 'weibo retweet author captured');
+  assert.equal(wb.today[0].retweeted_status.text, '原帖正文');
+  assert.equal(wb.today[0].retweeted_status.url, 'https://weibo.com/2/xyz');
+  assert.equal(wb.today[0].retweeted_status.pics.join(','), 'https://img');
   let blockedCalls = 0;
   await assert.rejects(() => vm.runInNewContext(at.expression, {
     fetch: async () => { blockedCalls++; return { status: 403, text: async () => '<html>Denied</html>' }; },
