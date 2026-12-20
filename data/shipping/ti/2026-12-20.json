@@ -109,6 +109,54 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-20T21:33:30+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 47,
+      "status_counts": {
+        "On Subs": 14,
+        "Fixed": 27,
+        "Failed": 6
+      },
+      "latest_publication_timestamp": "2026-12-18T15:19:26",
+      "comparison_file": "2026-12-20.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [
+          {
+            "id": "58b7bac9-8a3e-4689-9c7c-603ec94302da",
+            "vessel": "Eagle Vallery (2022)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 209,040",
+                "to": "USD 193,362"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "209K/Day",
+                "to": "193K/Day"
+              },
+              "total_days": {
+                "from": "75.93 days",
+                "to": "80.98 days"
+              }
+            }
+          },
+          {
+            "id": "2c6976ad-b481-4908-9ddb-89fc4d523e2e",
+            "vessel": "Eagle Vellore (2023)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 273,301",
+                "to": "USD 273,220"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
     }
   ],
   "records": [
@@ -271,11 +319,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 209,040",
-      "tce_per_day_inc_idle": "209K/Day",
-      "tce_per_day_ex_idle": "USD 177,671",
-      "total_days": "75.93 days",
-      "rv_days": "87.40 days",
+      "actual_tce_per_day": "USD 193,362",
+      "tce_per_day_inc_idle": "193K/Day",
+      "tce_per_day_ex_idle": "USD 174,264",
+      "total_days": "80.98 days",
+      "rv_days": "88.06 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -481,11 +529,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 273,301",
+      "actual_tce_per_day": "USD 273,220",
       "tce_per_day_inc_idle": "273K/Day",
-      "tce_per_day_ex_idle": "USD 333,162",
+      "tce_per_day_ex_idle": "USD 333,297",
       "total_days": "74.40 days",
-      "rv_days": "61.64 days",
+      "rv_days": "61.62 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
