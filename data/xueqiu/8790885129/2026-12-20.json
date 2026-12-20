@@ -1,0 +1,26 @@
+{
+  "user_id": "8790885129",
+  "profile_url": "https://xueqiu.com/u/8790885129",
+  "window": "today",
+  "posts": [
+    {
+      "id": "421625574",
+      "created_at": "2026-12-19T13:56:52.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/8790885129/421625574",
+      "text": "今年还有9个交易日，游戏仓还有50个缓冲垫可以霍霍，万一还倒涨50个呢？梦想一定要有，万一实现呢"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-20T07:34:25.158Z",
+  "crawled_date": "2026-12-20",
+  "deep": false,
+  "post_count": 1,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-20T07:36:36.783Z",
+    "observed": 289,
+    "added": 0
+  }
+}
