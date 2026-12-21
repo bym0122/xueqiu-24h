@@ -1,0 +1,42 @@
+{
+  "user_id": "9493911686",
+  "profile_url": "https://xueqiu.com/u/9493911686",
+  "window": "today",
+  "posts": [
+    {
+      "id": "421723706",
+      "created_at": "2026-12-21T05:11:16.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/9493911686/421723706",
+      "text": "马斯克自然是担忧过度，但很多人确实没有意识到AI会带来的冲击，包括IT行业。AI最终目标就是为了取代全部的程序员，并取代大多数技术岗位。一个电子星球，一个智能星球。AI如果有思想，它恐怕不会喜欢人类。感觉管理者也没想明白，只觉得更快更好更大，所以要发展。这些都无关投资问题，而是对于生存和生活的思考。先知先觉的人已经开始用AI大规模的盈利和降本，而更多只是用来搜索（高等百度）。不过，马斯克确实很少思考到郑智层面，真到了那个时候，直立人是会拿起烧火棍要求分钱的，那可能就是破坏性的了。",
+      "text_truncated": false,
+      "likes": 30,
+      "comments": 8,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/21 13:11:16",
+      "like_count": 30,
+      "reply_count": 8,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "20分钟前",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-21T05:30:37.885Z",
+  "crawled_date": "2026-12-21",
+  "deep": false,
+  "post_count": 1,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-21T05:33:40.402Z",
+    "observed": 485,
+    "added": 0
+  }
+}
