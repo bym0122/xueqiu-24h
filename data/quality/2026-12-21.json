@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "checked_at": "2026-12-21T05:34:08.753Z",
+  "checked_at": "2026-12-21T13:45:24.422Z",
   "ok": true,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "optional_sources": {
@@ -14,14 +14,14 @@
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-21.json",
-      "saved_copies": 1,
+      "saved_copies": 7,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/1910783512/2026-12-21.json",
-      "saved_copies": 11,
+      "saved_copies": 18,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -35,21 +35,21 @@
     },
     {
       "file": "data/weibo/3962719063/2026-12-21.json",
-      "saved_copies": 12,
+      "saved_copies": 22,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/weibo/4044309290/2026-12-21.json",
-      "saved_copies": 0,
+      "saved_copies": 3,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/following/2026-12-21.json",
-      "saved_copies": 111,
+      "saved_copies": 223,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -62,8 +62,22 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-21_21-33.json",
+      "saved_copies": 150,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-21_13-30.json",
       "saved_copies": 14,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-21_21-33.json",
+      "saved_copies": 33,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"

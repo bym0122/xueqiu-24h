@@ -3,13 +3,260 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/21 13:31:27",
+  "crawled_at_beijing": "2026/12/21 21:39:53",
   "crawled_date": "2026-12-21",
-  "harvested": 20,
-  "in24h": 12,
+  "harvested": 30,
+  "in24h": 22,
   "login_wall": false,
-  "post_count": 12,
+  "post_count": 22,
   "posts": [
+    {
+      "id": "5378646537671099",
+      "created_at": "2026-12-21T11:32:08.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RwZXfwbBp",
+      "text": "年纪越大，越来越觉得这个世界就是一个草台班子，无论发达国家欧美日韩还是菲律宾这种傻叉国家",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 39,
+      "attitudes": 406,
+      "pics": []
+    },
+    {
+      "id": "5378643293377193",
+      "created_at": "2026-12-21T11:19:14.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwZS1eayR",
+      "text": "这种学校，低三下四，还沾沾自喜，我呸你一脸//@盲龙V://@作家圆圆:[笑cry]//@黑手道人:这没安排学伴，你这工作开展得不用心啊，你没走心啊[笑而不语]",
+      "text_truncated": false,
+      "retweeted_status_id": "5378526129686568",
+      "retweet_from": "国学讲师倪可",
+      "retweeted_status": {
+        "id": "5378526129686568",
+        "author": "国学讲师倪可",
+        "author_id": "2037903475",
+        "created_at": "2026-12-21T03:33:40.000Z",
+        "url": "https://weibo.com/2037903475/RwWP2EDUY",
+        "text": "本以为山东大学樊校长都够埋汰了，没想到她还后继有人#留学#",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/7977f073ly1ik8cangfl9j20u01d0k23.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 48,
+      "comments": 54,
+      "attitudes": 263,
+      "pics": []
+    },
+    {
+      "id": "5378642948656703",
+      "created_at": "2026-12-21T11:17:52.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwZRsAk0f",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5378534713591400",
+      "retweet_from": "子夜梦廊",
+      "retweeted_status": {
+        "id": "5378534713591400",
+        "author": "子夜梦廊",
+        "author_id": "1647486362",
+        "created_at": "2026-12-21T04:07:47.000Z",
+        "url": "https://weibo.com/1647486362/RwX2Tf4hO",
+        "text": "你是什么时候发现，这个世界其实就是一个巨大的草台班子？",
+        "text_truncated": false,
+        "pics": [
+          "https://wx1.sinaimg.cn/mw2000/6232a59agy1ik8daixg61j20u00ti79s.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 9,
+      "comments": 6,
+      "attitudes": 113,
+      "pics": []
+    },
+    {
+      "id": "5378642261051923",
+      "created_at": "2026-12-21T11:15:08.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwZQm4pEv",
+      "text": "//@Rebirth毣毣毣转生号:然而迄今为止我没有看到任何一个对她采取行动[柯基]",
+      "text_truncated": false,
+      "retweeted_status_id": "5320492491737256",
+      "retweet_from": "防务的避风港",
+      "retweeted_status": {
+        "id": "5320492491737256",
+        "author": "防务的避风港",
+        "author_id": "2003059572",
+        "created_at": "2026-07-14T00:08:43.000Z",
+        "url": "https://weibo.com/2003059572/R8B6p7hWg",
+        "text": "最支持某群体对她进行正义拷打的一次……",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/77644374ly1if377wg1i7j20u00zs79m.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 11,
+      "comments": 7,
+      "attitudes": 102,
+      "pics": []
+    },
+    {
+      "id": "5378636812650005",
+      "created_at": "2026-12-21T10:53:29.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwZHzb7o1",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5378625255768234",
+      "retweet_from": "朝阳吃瓜群众一枚",
+      "retweeted_status": {
+        "id": "5378625255768234",
+        "author": "朝阳吃瓜群众一枚",
+        "author_id": "5094751249",
+        "created_at": "2026-12-21T10:07:33.000Z",
+        "url": "https://weibo.com/5094751249/RwZoVocA2",
+        "text": "#易炼红被双开#经查，易炼红丧失理想信念，背弃初心使命，私自阅看有严重政治问题的书籍，对抗组织审查；违反中央八项规定精神，违规决定举办节庆活动，接受可能影响公正执行公务的宴请；不按规定报告个人有关事项，在组织函询时不如实说明问题，在干部选拔任用等工作中违规为他人谋取利益；违规收受礼 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx2.sinaimg.cn/mw2000/005yN3xfgy1ik8nouyrzcj30u02lstwo.jpg",
+          "https://wx1.sinaimg.cn/mw2000/005yN3xfgy1ik8novc7zbj30r11boq75.jpg"
+        ]
+      },
+      "source": "微博搜索",
+      "reposts": 9,
+      "comments": 25,
+      "attitudes": 103,
+      "pics": []
+    },
+    {
+      "id": "5378604523586509",
+      "created_at": "2026-12-21T08:45:10.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwYRuf30V",
+      "text": "回复@东晋十六国之一:都不知道你怎么看出我崇洋的，前几天还有人说我除了股市，看啥都是偏见和无知，妈的，他其实应该说我连股市做的都跟烂泥一样[嘻嘻][嘻嘻]//@东晋十六国之一:回复@挖地瓜的超级鹿鼎公:鹿公需要接受新事物以及摈弃崇洋[允悲]",
+      "text_truncated": false,
+      "retweeted_status_id": "5378500414669298",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5378500414669298",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-21T01:51:29.000Z",
+        "url": "https://weibo.com/3962719063/RwW9zjAHg",
+        "text": "网友：油车除了费油，其他都是优点，电车除了省钱，都是缺点\n\n认同",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 6,
+      "comments": 73,
+      "attitudes": 351,
+      "pics": []
+    },
+    {
+      "id": "5378600473985340",
+      "created_at": "2026-12-21T08:29:04.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwYKXgILG",
+      "text": "回复@用户7805611286:还没，走势意图抹掉我的50，实际抹掉10个，还有40滴血//@用户7805611286:卧槽，50个浮赢都抹了，鹿公可是稳健著称",
+      "text_truncated": false,
+      "retweeted_status_id": "5378521249874305",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5378521249874305",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-21T03:14:16.000Z",
+        "url": "https://weibo.com/3962719063/RwWHaFqKZ",
+        "text": "股市真狠啊，死活要把我游戏仓的50个浮盈给抹掉",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 14,
+      "attitudes": 172,
+      "pics": []
+    },
+    {
+      "id": "5378574343472161",
+      "created_at": "2026-12-21T06:45:15.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwY4OezgB",
+      "text": "回复@Victoria-Sophia:千3肯定够了//@Victoria-Sophia:回复@Victoria-Sophia:想知道港股通的话差价多少可以覆盖手续费？",
+      "text_truncated": false,
+      "retweeted_status_id": "5378572040799920",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5378572040799920",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-21T06:36:06.000Z",
+        "url": "https://weibo.com/3962719063/RwY163m5W",
+        "text": "小手一抖，盒饭到手",
+        "text_truncated": false,
+        "pics": [
+          "https://wx4.sinaimg.cn/mw2000/ec324b57ly1ik8hk33oolj205o03dq30.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 10,
+      "attitudes": 139,
+      "pics": []
+    },
+    {
+      "id": "5378572040799920",
+      "created_at": "2026-12-21T06:36:06.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RwY163m5W",
+      "text": "小手一抖，盒饭到手",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 7,
+      "comments": 56,
+      "attitudes": 422,
+      "pics": [
+        "https://wx4.sinaimg.cn/mw2000/ec324b57ly1ik8hk33oolj205o03dq30.jpg"
+      ]
+    },
+    {
+      "id": "5378555875953928",
+      "created_at": "2026-12-21T05:31:52.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RwXB1oYT6",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5378496265718266",
+      "retweet_from": "邪能之槌",
+      "retweeted_status": {
+        "id": "5378496265718266",
+        "author": "邪能之槌",
+        "author_id": "6284371042",
+        "created_at": "2026-12-21T01:35:00.000Z",
+        "url": "https://weibo.com/6284371042/RwW2SnZA6",
+        "text": "泼男友硫酸致重伤二级毁容，居然也能缓刑......",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/006RizZgly1ik5qeis5sej30y06sokjn.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 23,
+      "comments": 27,
+      "attitudes": 215,
+      "pics": []
+    },
     {
       "id": "5378533717181544",
       "created_at": "2026-12-21T04:03:49.000Z",
@@ -21,9 +268,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 6,
-      "comments": 12,
-      "attitudes": 213,
+      "reposts": 7,
+      "comments": 24,
+      "attitudes": 374,
       "pics": []
     },
     {
@@ -46,9 +293,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 8,
-      "comments": 24,
-      "attitudes": 135,
+      "reposts": 12,
+      "comments": 33,
+      "attitudes": 222,
       "pics": []
     },
     {
@@ -62,9 +309,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 66,
-      "attitudes": 545,
+      "reposts": 6,
+      "comments": 81,
+      "attitudes": 821,
       "pics": []
     },
     {
@@ -93,9 +340,9 @@
         ]
       },
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 19,
+      "reposts": 23,
       "comments": 18,
-      "attitudes": 106,
+      "attitudes": 135,
       "pics": []
     },
     {
@@ -118,9 +365,9 @@
         "pics": []
       },
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 7,
-      "comments": 54,
-      "attitudes": 207,
+      "reposts": 10,
+      "comments": 66,
+      "attitudes": 293,
       "pics": []
     },
     {
@@ -143,9 +390,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 14,
-      "comments": 17,
-      "attitudes": 129,
+      "reposts": 17,
+      "comments": 19,
+      "attitudes": 160,
       "pics": []
     },
     {
@@ -168,9 +415,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 4,
-      "comments": 18,
-      "attitudes": 109,
+      "reposts": 5,
+      "comments": 22,
+      "attitudes": 137,
       "pics": []
     },
     {
@@ -193,9 +440,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 26,
-      "comments": 28,
-      "attitudes": 178,
+      "reposts": 34,
+      "comments": 35,
+      "attitudes": 250,
       "pics": []
     },
     {
@@ -209,9 +456,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 49,
-      "comments": 220,
-      "attitudes": 752,
+      "reposts": 74,
+      "comments": 295,
+      "attitudes": 1128,
       "pics": []
     },
     {
@@ -225,9 +472,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 13,
-      "comments": 83,
-      "attitudes": 482,
+      "reposts": 15,
+      "comments": 101,
+      "attitudes": 614,
       "pics": []
     },
     {
@@ -241,9 +488,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 7,
-      "comments": 20,
-      "attitudes": 313,
+      "reposts": 9,
+      "comments": 21,
+      "attitudes": 369,
       "pics": [
         "https://wx4.sinaimg.cn/mw2000/ec324b57ly1ik88nt1i4yj210k15c7g9.jpg"
       ]
@@ -259,9 +506,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 97,
-      "comments": 74,
-      "attitudes": 681,
+      "reposts": 114,
+      "comments": 83,
+      "attitudes": 837,
       "pics": [],
       "text_before_full": "人的思想不是一成不变的\n15岁的你，大概率是热血中二的，恨不能化身大能，斩妖除魔\n30岁的你，总是满腔不忿的，见不得这世界腌臜事，抱怨社会，气愤不公，这个时候，你若不觉得自由更重要，民主有力量，公平为什么不降临，说明你日子过得太顺了\n45岁的你，若看不明白这个世界本质是弱肉强食，尔虞我诈 ...全文",
       "text_full": true,
@@ -269,7 +516,7 @@
       "text_filled_at": "2026-12-21T05:33:47.328Z"
     }
   ],
-  "pages": 2,
+  "pages": 3,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }
