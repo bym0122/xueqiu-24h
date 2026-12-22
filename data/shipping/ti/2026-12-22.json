@@ -5,11 +5,11 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 47,
+  "record_count": 51,
   "status_counts": {
-    "On Subs": 13,
-    "Fixed": 27,
-    "Failed": 7
+    "On Subs": 7,
+    "Fixed": 36,
+    "Failed": 8
   },
   "runs": [
     {
@@ -196,9 +196,422 @@
           }
         ]
       }
+    },
+    {
+      "checked_at_bj": "2026-12-22T22:28:20+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 51,
+      "status_counts": {
+        "On Subs": 7,
+        "Fixed": 36,
+        "Failed": 8
+      },
+      "latest_publication_timestamp": "2026-12-22T12:52:24",
+      "comparison_file": "2026-12-22.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "e49801fd-e91f-45d8-b648-f095e836c36b",
+          "37730574-7839-400f-a795-63fcf24ed8ef",
+          "99848e34-826d-4030-bf17-901f4282a1cb",
+          "230b0fef-0e75-4481-a68c-af0ae89a127b"
+        ],
+        "updated": [
+          {
+            "id": "10911388-e509-43aa-95fd-1f778e4916a3",
+            "vessel": "Delta Apollonia (2015)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 205,219",
+                "to": "USD 205,083"
+              }
+            }
+          },
+          {
+            "id": "0c369b85-50a8-4708-9d07-8b853bdff218",
+            "vessel": "Nissos Nikouria (2022)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "58b7bac9-8a3e-4689-9c7c-603ec94302da",
+            "vessel": "Eagle Vallery (2022)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 193,362",
+                "to": "USD 193,239"
+              }
+            }
+          },
+          {
+            "id": "c7600009-5790-4ac8-9dc8-a2fc9aa5b176",
+            "vessel": "Desh Vaibhav (2005)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "d09ab314-47b6-49a0-97ee-294678252719",
+            "vessel": "Maran Lynx (2011)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Failed"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 339,277",
+                "to": "USD 338,496"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "339K/Day",
+                "to": "338K/Day"
+              }
+            }
+          },
+          {
+            "id": "5d525de3-4a35-4fd1-929e-d1ffeee2b8ec",
+            "vessel": "Andromeda (2008)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "0a23b12c-289e-4848-9516-ac0848246f96",
+            "vessel": "Delta Aigaion (2014)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "2c6976ad-b481-4908-9ddb-89fc4d523e2e",
+            "vessel": "Eagle Vellore (2023)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "93d5476e-97e2-4040-975b-649b9c96040f",
+            "vessel": "Maran Apollo (2016)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "4f4a306f-53c5-4f2d-97e8-5b7aba0abb86",
+            "vessel": "Atokos (2025)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 292,146",
+                "to": "USD 292,082"
+              }
+            }
+          },
+          {
+            "id": "ccdfbc6c-6dc1-4c50-8f44-1dc9bce553fd",
+            "vessel": "Delta Glory (2012)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 251,898",
+                "to": "USD 251,753"
+              }
+            }
+          },
+          {
+            "id": "9580017e-8bce-4688-b3f2-25317bc0b398",
+            "vessel": "Seaways Endeavor (2023)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "a56ccb9b-a2fb-4010-b14e-330909ab9c6b",
+            "vessel": "Front Driva (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 215,035",
+                "to": "USD 216,386"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "215K/Day",
+                "to": "216K/Day"
+              },
+              "total_days": {
+                "from": "100.56 days",
+                "to": "98.51 days"
+              }
+            }
+          },
+          {
+            "id": "84c61117-75a4-4416-8fc5-8cfd459636ee",
+            "vessel": "New Prosperity (2015)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD ",
+                "to": "USD 248,155"
+              },
+              "tce_per_day_inc_idle": {
+                "from": null,
+                "to": "248K/Day"
+              }
+            }
+          }
+        ],
+        "status_changes": [
+          {
+            "id": "0c369b85-50a8-4708-9d07-8b853bdff218",
+            "vessel": "Nissos Nikouria (2022)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "c7600009-5790-4ac8-9dc8-a2fc9aa5b176",
+            "vessel": "Desh Vaibhav (2005)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "d09ab314-47b6-49a0-97ee-294678252719",
+            "vessel": "Maran Lynx (2011)",
+            "from": "On Subs",
+            "to": "Failed"
+          },
+          {
+            "id": "5d525de3-4a35-4fd1-929e-d1ffeee2b8ec",
+            "vessel": "Andromeda (2008)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "0a23b12c-289e-4848-9516-ac0848246f96",
+            "vessel": "Delta Aigaion (2014)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "2c6976ad-b481-4908-9ddb-89fc4d523e2e",
+            "vessel": "Eagle Vellore (2023)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "93d5476e-97e2-4040-975b-649b9c96040f",
+            "vessel": "Maran Apollo (2016)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "4f4a306f-53c5-4f2d-97e8-5b7aba0abb86",
+            "vessel": "Atokos (2025)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "ccdfbc6c-6dc1-4c50-8f44-1dc9bce553fd",
+            "vessel": "Delta Glory (2012)",
+            "from": "On Subs",
+            "to": "Fixed"
+          },
+          {
+            "id": "9580017e-8bce-4688-b3f2-25317bc0b398",
+            "vessel": "Seaways Endeavor (2023)",
+            "from": "On Subs",
+            "to": "Fixed"
+          }
+        ]
+      }
+    },
+    {
+      "checked_at_bj": "2026-12-22T22:34:06+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 51,
+      "status_counts": {
+        "On Subs": 7,
+        "Fixed": 36,
+        "Failed": 8
+      },
+      "latest_publication_timestamp": "2026-12-22T12:52:24",
+      "comparison_file": "2026-12-22.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [],
+        "status_changes": []
+      }
     }
   ],
   "records": [
+    {
+      "id": "e49801fd-e91f-45d8-b648-f095e836c36b",
+      "fixture_id": 130344,
+      "vessel": "Hikosan (2021)",
+      "vessel_age": 5,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "MOL Energia Pte Ltd",
+      "charterer": "Petrobras",
+      "reported_time": "22 Dec 2026 12:50",
+      "publication_timestamp": "2026-12-22T12:52:24",
+      "trade": null,
+      "load_area": "Latin America",
+      "sub_load_area": "Brazil",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 220,952",
+      "tce_per_day_inc_idle": "220K/Day",
+      "tce_per_day_ex_idle": "USD 222,292",
+      "total_days": "87.49 days",
+      "rv_days": "86.64 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "37730574-7839-400f-a795-63fcf24ed8ef",
+      "fixture_id": 130329,
+      "vessel": "Kokkari (2008)",
+      "vessel_age": 18,
+      "vessel_category": "+15 Years (Scrubber)",
+      "status": "On Subs",
+      "operator": "ExxonMobil",
+      "charterer": "Vitol",
+      "reported_time": "22 Dec 2026 11:43",
+      "publication_timestamp": "2026-12-22T11:46:12",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 233,843",
+      "tce_per_day_inc_idle": "233K/Day",
+      "tce_per_day_ex_idle": "USD 247,240",
+      "total_days": "48.13 days",
+      "rv_days": "45.58 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "99848e34-826d-4030-bf17-901f4282a1cb",
+      "fixture_id": 130313,
+      "vessel": "Eagle Veracruz (2024)",
+      "vessel_age": 3,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "Stasco",
+      "charterer": "Petrobras",
+      "reported_time": "21 Dec 2026 15:13",
+      "publication_timestamp": "2026-12-22T10:58:25",
+      "trade": null,
+      "load_area": "Latin America",
+      "sub_load_area": "Brazil",
+      "sub_discharge_area": "ECIndia",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 233,703",
+      "tce_per_day_inc_idle": "233K/Day",
+      "tce_per_day_ex_idle": "USD 272,947",
+      "total_days": "77.51 days",
+      "rv_days": "67.20 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "230b0fef-0e75-4481-a68c-af0ae89a127b",
+      "fixture_id": 130317,
+      "vessel": "Universal Challenger (2019)",
+      "vessel_age": 7,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "HMM (Hyundai Merchant Marine)",
+      "charterer": "Mercuria",
+      "reported_time": "22 Dec 2026 09:35",
+      "publication_timestamp": "2026-12-22T09:37:13",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "Japan",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 409,952",
+      "tce_per_day_inc_idle": "409K/Day",
+      "tce_per_day_ex_idle": "USD 262,584",
+      "total_days": "32.86 days",
+      "rv_days": "48.55 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "3c21ab95-c23b-4aef-af5c-e6ab17640809",
       "fixture_id": 130300,
@@ -323,9 +736,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 205,219",
+      "actual_tce_per_day": "USD 205,083",
       "tce_per_day_inc_idle": "205K/Day",
-      "tce_per_day_ex_idle": "USD 187,597",
+      "tce_per_day_ex_idle": "USD 187,457",
       "total_days": "80.97 days",
       "rv_days": "87.07 days",
       "idle_days": null,
@@ -345,7 +758,7 @@
       "vessel": "Nissos Nikouria (2022)",
       "vessel_age": 4,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Koch",
       "charterer": "KPC",
       "reported_time": "17 Dec 2026 12:59",
@@ -393,9 +806,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 193,362",
+      "actual_tce_per_day": "USD 193,239",
       "tce_per_day_inc_idle": "193K/Day",
-      "tce_per_day_ex_idle": "USD 174,264",
+      "tce_per_day_ex_idle": "USD 174,138",
       "total_days": "80.98 days",
       "rv_days": "88.06 days",
       "idle_days": null,
@@ -415,7 +828,7 @@
       "vessel": "Desh Vaibhav (2005)",
       "vessel_age": 21,
       "vessel_category": "+15 Years (VLSFO)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "SCI (Shipping Corp. of India)",
       "charterer": "MRPL",
       "reported_time": "16 Dec 2026 09:04",
@@ -450,7 +863,7 @@
       "vessel": "Maran Lynx (2011)",
       "vessel_age": 15,
       "vessel_category": "+15 Years (Scrubber)",
-      "status": "On Subs",
+      "status": "Failed",
       "operator": "Maran Tankers Management",
       "charterer": "Hyundai Oilbank",
       "reported_time": "15 Dec 2026 16:30",
@@ -463,11 +876,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 339,277",
-      "tce_per_day_inc_idle": "339K/Day",
-      "tce_per_day_ex_idle": "USD 319,818",
+      "actual_tce_per_day": "USD 338,496",
+      "tce_per_day_inc_idle": "338K/Day",
+      "tce_per_day_ex_idle": "USD 327,638",
       "total_days": "49.93 days",
-      "rv_days": "52.60 days",
+      "rv_days": "51.34 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -485,7 +898,7 @@
       "vessel": "Andromeda (2008)",
       "vessel_age": 18,
       "vessel_category": "+15 Years (VLSFO)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Minerva",
       "charterer": "Bharat Petroleum Corp.",
       "reported_time": "15 Dec 2026 16:35",
@@ -520,7 +933,7 @@
       "vessel": "Delta Aigaion (2014)",
       "vessel_age": 12,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Delta Tankers",
       "charterer": "Petrobras",
       "reported_time": "15 Dec 2026 11:49",
@@ -590,7 +1003,7 @@
       "vessel": "Eagle Vellore (2023)",
       "vessel_age": 3,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Stasco",
       "charterer": "Petrobras",
       "reported_time": "14 Dec 2026 17:23",
@@ -695,7 +1108,7 @@
       "vessel": "Maran Apollo (2016)",
       "vessel_age": 10,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Marathon",
       "charterer": "Sinochem Oil Shipping (Singapore) Pte. Ltd",
       "reported_time": "14 Dec 2026 10:09",
@@ -765,7 +1178,7 @@
       "vessel": "Atokos (2025)",
       "vessel_age": 1,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Dynacom",
       "charterer": "PTT",
       "reported_time": "14 Dec 2026 09:38",
@@ -778,9 +1191,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 292,146",
+      "actual_tce_per_day": "USD 292,082",
       "tce_per_day_inc_idle": "292K/Day",
-      "tce_per_day_ex_idle": "USD 289,348",
+      "tce_per_day_ex_idle": "USD 289,282",
       "total_days": "33.53 days",
       "rv_days": "33.76 days",
       "idle_days": null,
@@ -835,7 +1248,7 @@
       "vessel": "Delta Glory (2012)",
       "vessel_age": 14,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Delta Tankers",
       "charterer": "CSSA",
       "reported_time": "11 Dec 2026 19:18",
@@ -848,9 +1261,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 251,898",
+      "actual_tce_per_day": "USD 251,753",
       "tce_per_day_inc_idle": "251K/Day",
-      "tce_per_day_ex_idle": "USD 252,594",
+      "tce_per_day_ex_idle": "USD 252,435",
       "total_days": "85.48 days",
       "rv_days": "84.31 days",
       "idle_days": null,
@@ -870,7 +1283,7 @@
       "vessel": "Seaways Endeavor (2023)",
       "vessel_age": 3,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Stasco",
       "charterer": "Petrobras",
       "reported_time": "11 Dec 2026 12:53",
@@ -1408,11 +1821,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 215,035",
-      "tce_per_day_inc_idle": "215K/Day",
-      "tce_per_day_ex_idle": "USD 246,360",
-      "total_days": "100.56 days",
-      "rv_days": "88.22 days",
+      "actual_tce_per_day": "USD 216,386",
+      "tce_per_day_inc_idle": "216K/Day",
+      "tce_per_day_ex_idle": "USD 242,975",
+      "total_days": "98.51 days",
+      "rv_days": "88.14 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1513,9 +1926,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD ",
-      "tce_per_day_inc_idle": null,
-      "tce_per_day_ex_idle": "USD ",
+      "actual_tce_per_day": "USD 248,155",
+      "tce_per_day_inc_idle": "248K/Day",
+      "tce_per_day_ex_idle": "USD 240,280",
       "total_days": "76.95 days",
       "rv_days": "78.67 days",
       "idle_days": null,

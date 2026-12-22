@@ -3,13 +3,197 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/22 13:39:33",
+  "crawled_at_beijing": "2026/12/22 22:30:05",
   "crawled_date": "2026-12-22",
-  "harvested": 20,
-  "in24h": 16,
+  "harvested": 30,
+  "in24h": 26,
   "login_wall": false,
-  "post_count": 16,
+  "post_count": 26,
   "posts": [
+    {
+      "id": "5379047878298833",
+      "created_at": "2026-12-22T14:06:55.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RxaozyOU9",
+      "text": "成本最低的铝朋友最近走势也是最强的",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 26,
+      "attitudes": 162,
+      "pics": []
+    },
+    {
+      "id": "5379042796634948",
+      "created_at": "2026-12-22T13:46:42.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxagnrQ3i",
+      "text": "回复@myself曹运祥:我觉得认识到自己的无能很重要，人不难看，5分小姑娘，嫁人问题不大，找个家境过得去的，不要追求外貌，身高，很容易//@myself曹运祥:收拾好心情还是要继续考编，总得找个工作。",
+      "text_truncated": false,
+      "retweeted_status_id": "5379028284347294",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5379028284347294",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-22T12:49:03.000Z",
+        "url": "https://weibo.com/3962719063/Rx9SYieVE",
+        "text": "一个普通家庭，培养独生女硕士毕业，工作一年去创业，失败，然后回家考编，当然也没考进，人生低谷，沮丧，抑郁，幸好父母还上班，家里吃口饭还是有的，但是30岁的女生就迷茫了，不知道接下去怎么办\n\n我个人看法，好好学做菜，做家务，找个善良勤奋的，早点结婚生孩子",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 2,
+      "comments": 5,
+      "attitudes": 80,
+      "pics": []
+    },
+    {
+      "id": "5379028284347294",
+      "created_at": "2026-12-22T12:49:03.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rx9SYieVE",
+      "text": "一个普通家庭，培养独生女硕士毕业，工作一年去创业，失败，然后回家考编，当然也没考进，人生低谷，沮丧，抑郁，幸好父母还上班，家里吃口饭还是有的，但是30岁的女生就迷茫了，不知道接下去怎么办\n\n我个人看法，好好学做菜，做家务，找个善良勤奋的，早点结婚生孩子",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 17,
+      "comments": 60,
+      "attitudes": 450,
+      "pics": []
+    },
+    {
+      "id": "5379024768471696",
+      "created_at": "2026-12-22T12:35:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rx9NizxSg",
+      "text": "日本媒体：川普干的最蠢的事情就是，让大家误以为中美是平起平坐的关系\n\n鬼子，是不是以为还可以再来一次甲午战争？",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 1,
+      "comments": 24,
+      "attitudes": 247,
+      "pics": []
+    },
+    {
+      "id": "5379020917316359",
+      "created_at": "2026-12-22T12:19:47.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rx9H5uHjN",
+      "text": "冬至安康，今夜漫漫长夜，祝大家睡得好",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 123,
+      "attitudes": 767,
+      "pics": []
+    },
+    {
+      "id": "5379005249487916",
+      "created_at": "2026-12-22T11:17:31.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/3962719063/Rx9hODOeU",
+      "text": "火电涨价，主因是煤炭贵了\n所以火电涨价，最得益的首先是煤电一体的企业\n其次是跟火电价格联动的水电，承包不变，上涨的全是利润，但是一般而言，水电上网电价涨跌，是火电价格和变动的折扣，比如火电涨3分，水电可能只涨1.5分，有些会折扣更少一点，也有跟随比例高的，当然也有完全定死价格的，比如三峡大坝\n最后是纯火电企业，但是一般纯火电企业需要高煤价核定了当年的高电价后，等煤价跌一跌，部分年度价格定死在哪里，利润就出来了，但是煤价高，也代表火电成本高了",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 81,
+      "comments": 38,
+      "attitudes": 447,
+      "pics": [],
+      "text_full": true,
+      "text_before_full": "火电涨价，主因是煤炭贵了\n所以火电涨价，最得益的首先是煤电一体的企业\n其次是跟火电价格联动的水电，承包不变，上涨的全是利润，但是一般而言，水电上网电价涨跌，是火电价格和变动的折扣，比如火电涨3分，水电可能只涨1.5分，有些会折扣更少一点，也有跟随比例高的，当然也有完全定死价格的，比如三 ...全文",
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-22T14:27:59.511Z"
+    },
+    {
+      "id": "5379003829454399",
+      "created_at": "2026-12-22T11:11:53.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rx9fwDFwj",
+      "text": "2026年12月22日CCI指数\n5500大卡 1084 （+10）\n5000大卡 969 （+10）\n4500大卡 848 （+12）",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 7,
+      "comments": 12,
+      "attitudes": 209,
+      "pics": []
+    },
+    {
+      "id": "5378957814006695",
+      "created_at": "2026-12-22T08:09:02.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rx83jgOk7",
+      "text": "游戏仓回来8个，到年底还有48个安全垫",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 62,
+      "attitudes": 580,
+      "pics": []
+    },
+    {
+      "id": "5378937178030748",
+      "created_at": "2026-12-22T06:47:02.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Rx7w1xHac",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5378915012969348",
+      "retweet_from": "汉族之声",
+      "retweeted_status": {
+        "id": "5378915012969348",
+        "author": "汉族之声",
+        "author_id": "5940003315",
+        "created_at": "2026-12-22T05:18:57.000Z",
+        "url": "https://weibo.com/5940003315/Rx6WhcssI",
+        "text": "被限流了，发一下图片",
+        "text_truncated": false,
+        "pics": [
+          "https://wx4.sinaimg.cn/mw2000/006tZEd5ly1ik9kykoe4lj30k0870hdt.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 58,
+      "comments": 12,
+      "attitudes": 289,
+      "pics": []
+    },
+    {
+      "id": "5378936600791516",
+      "created_at": "2026-12-22T06:44:44.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rx7v63jUo",
+      "text": "火电上网电价涨价谁最得益？？",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 14,
+      "comments": 89,
+      "attitudes": 583,
+      "pics": []
+    },
     {
       "id": "5378907269759283",
       "created_at": "2026-12-22T04:48:11.000Z",
@@ -21,9 +205,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 2,
-      "comments": 18,
-      "attitudes": 136,
+      "reposts": 9,
+      "comments": 32,
+      "attitudes": 374,
       "pics": [
         "https://wx3.sinaimg.cn/mw2000/ec324b57gy1ik9k2v46wyj20u01skdlk.jpg"
       ]
@@ -48,9 +232,9 @@
         "pics": []
       },
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 20,
-      "comments": 7,
-      "attitudes": 117,
+      "reposts": 30,
+      "comments": 8,
+      "attitudes": 157,
       "pics": []
     },
     {
@@ -64,9 +248,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 9,
-      "comments": 122,
-      "attitudes": 500,
+      "reposts": 12,
+      "comments": 137,
+      "attitudes": 676,
       "pics": []
     },
     {
@@ -91,9 +275,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 30,
-      "comments": 19,
-      "attitudes": 234,
+      "reposts": 38,
+      "comments": 22,
+      "attitudes": 291,
       "pics": []
     },
     {
@@ -118,9 +302,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 14,
+      "reposts": 16,
       "comments": 29,
-      "attitudes": 230,
+      "attitudes": 277,
       "pics": []
     },
     {
@@ -146,8 +330,8 @@
       },
       "source": "微博网页版",
       "reposts": 5,
-      "comments": 128,
-      "attitudes": 293,
+      "comments": 157,
+      "attitudes": 416,
       "pics": []
     },
     {
@@ -161,9 +345,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 12,
-      "comments": 64,
-      "attitudes": 543,
+      "reposts": 13,
+      "comments": 75,
+      "attitudes": 652,
       "pics": []
     },
     {
@@ -189,8 +373,8 @@
       },
       "source": "微博网页版",
       "reposts": 3,
-      "comments": 19,
-      "attitudes": 137,
+      "comments": 21,
+      "attitudes": 166,
       "pics": []
     },
     {
@@ -205,8 +389,8 @@
       "retweeted_status": null,
       "source": "微博网页版",
       "reposts": 15,
-      "comments": 286,
-      "attitudes": 961,
+      "comments": 332,
+      "attitudes": 1242,
       "pics": []
     },
     {
@@ -231,9 +415,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 7,
-      "comments": 29,
-      "attitudes": 253,
+      "reposts": 11,
+      "comments": 30,
+      "attitudes": 301,
       "pics": []
     },
     {
@@ -266,9 +450,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 13,
+      "reposts": 14,
       "comments": 3,
-      "attitudes": 100,
+      "attitudes": 102,
       "pics": []
     },
     {
@@ -282,9 +466,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 17,
-      "comments": 217,
-      "attitudes": 689,
+      "reposts": 20,
+      "comments": 235,
+      "attitudes": 820,
       "pics": []
     },
     {
@@ -298,9 +482,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 8,
-      "comments": 102,
-      "attitudes": 352,
+      "reposts": 10,
+      "comments": 125,
+      "attitudes": 426,
       "pics": []
     },
     {
@@ -323,9 +507,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 63,
-      "comments": 116,
-      "attitudes": 613,
+      "reposts": 74,
+      "comments": 146,
+      "attitudes": 732,
       "pics": []
     },
     {
@@ -339,9 +523,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 41,
-      "comments": 52,
-      "attitudes": 599,
+      "reposts": 46,
+      "comments": 57,
+      "attitudes": 718,
       "pics": []
     },
     {
@@ -355,13 +539,13 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 174,
-      "comments": 89,
-      "attitudes": 1189,
+      "reposts": 205,
+      "comments": 105,
+      "attitudes": 1427,
       "pics": []
     }
   ],
-  "pages": 2,
+  "pages": 3,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }
