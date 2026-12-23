@@ -1,30 +1,30 @@
 {
   "date": "2026-12-23",
-  "checked_at": "2026-12-23T13:42:32.217Z",
+  "checked_at": "2026-12-23T14:28:24.953Z",
   "ok": false,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "optional_sources": {
     "tankers_international": {
       "ok": true,
-      "record_count": 62,
-      "checked_at_bj": "2026-12-23T21:38:47+08:00",
+      "record_count": 63,
+      "checked_at_bj": "2026-12-23T22:28:24+08:00",
       "source": "Tankers International VLCC Fixture App — public/basic feed"
     }
   },
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-23.json",
-      "saved_copies": 30,
+      "saved_copies": 34,
       "unresolved": 0,
       "unavailable": [],
-      "stop": "blocked"
+      "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/1910783512/2026-12-23.json",
       "saved_copies": 17,
       "unresolved": 0,
       "unavailable": [],
-      "stop": "blocked"
+      "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/8790885129/2026-12-23.json",
@@ -49,10 +49,10 @@
     },
     {
       "file": "data/following/2026-12-23.json",
-      "saved_copies": 129,
+      "saved_copies": 321,
       "unresolved": 0,
       "unavailable": [],
-      "stop": "dom-stable"
+      "stop": "reached-yesterday"
     },
     {
       "file": "data/stock_hot/SH601872_2026-12-23_13-30.json",
@@ -69,6 +69,13 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-23_22-21.json",
+      "saved_copies": 252,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-23_13-30.json",
       "saved_copies": 4,
       "unresolved": 0,
@@ -78,16 +85,19 @@
     {
       "file": "data/stock_hot/SZ000933_2026-12-23_21-34.json",
       "saved_copies": 21,
-      "unresolved": 1,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-23_22-21.json",
+      "saved_copies": 22,
+      "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     }
   ],
   "issues": [
-    "coverage:data/xueqiu/9493911686/2026-12-23.json:blocked",
-    "coverage:data/xueqiu/1910783512/2026-12-23.json:blocked",
-    "text:data/weibo/4044309290/2026-12-23.json:1",
-    "coverage:data/following/2026-12-23.json:dom-stable",
-    "text:data/stock_hot/SZ000933_2026-12-23_21-34.json:1"
+    "text:data/weibo/4044309290/2026-12-23.json:1"
   ]
 }

@@ -5,9 +5,9 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 62,
+  "record_count": 63,
   "status_counts": {
-    "On Subs": 18,
+    "On Subs": 19,
     "Fixed": 36,
     "Failed": 8
   },
@@ -174,9 +174,94 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-23T22:28:24+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 63,
+      "status_counts": {
+        "On Subs": 19,
+        "Fixed": 36,
+        "Failed": 8
+      },
+      "latest_publication_timestamp": "2026-12-23T13:25:37",
+      "comparison_file": "2026-12-23.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "7459206b-f29a-4bb6-b3ba-f2d67493ecbb"
+        ],
+        "updated": [
+          {
+            "id": "5d3d37e3-f629-4a03-b599-e795422de0fc",
+            "vessel": "Sea Emerald (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 317,948",
+                "to": "USD 317,644"
+              }
+            }
+          },
+          {
+            "id": "22d9b36f-78c6-4255-85cb-0d847dc53545",
+            "vessel": "Kalamos I (2026)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 383,831",
+                "to": "USD 381,842"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "383K/Day",
+                "to": "381K/Day"
+              },
+              "total_days": {
+                "from": "44.37 days",
+                "to": "44.61 days"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
     }
   ],
   "records": [
+    {
+      "id": "7459206b-f29a-4bb6-b3ba-f2d67493ecbb",
+      "fixture_id": 130410,
+      "vessel": "Nave Allegro (2020)",
+      "vessel_age": 6,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "ADMIC",
+      "charterer": "Petrobras",
+      "reported_time": "23 Dec 2026 13:24",
+      "publication_timestamp": "2026-12-23T13:25:37",
+      "trade": null,
+      "load_area": "Latin America",
+      "sub_load_area": "Brazil",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 209,962",
+      "tce_per_day_inc_idle": "209K/Day",
+      "tce_per_day_ex_idle": "USD 235,269",
+      "total_days": "98.40 days",
+      "rv_days": "88.37 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "1236a1aa-d70e-4b15-8a31-d39ae9ca14dc",
       "fixture_id": 130400,
@@ -406,11 +491,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 317,948",
+      "actual_tce_per_day": "USD 317,644",
       "tce_per_day_inc_idle": "317K/Day",
-      "tce_per_day_ex_idle": "USD 327,335",
+      "tce_per_day_ex_idle": "USD 328,178",
       "total_days": "52.19 days",
-      "rv_days": "50.86 days",
+      "rv_days": "50.73 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -476,11 +561,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 383,831",
-      "tce_per_day_inc_idle": "383K/Day",
-      "tce_per_day_ex_idle": "USD 324,372",
-      "total_days": "44.37 days",
-      "rv_days": "52.02 days",
+      "actual_tce_per_day": "USD 381,842",
+      "tce_per_day_inc_idle": "381K/Day",
+      "tce_per_day_ex_idle": "USD 322,261",
+      "total_days": "44.61 days",
+      "rv_days": "52.37 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,

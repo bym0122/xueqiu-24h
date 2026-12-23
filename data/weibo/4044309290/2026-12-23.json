@@ -3,7 +3,7 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/23 21:36:44",
+  "crawled_at_beijing": "2026/12/23 22:23:46",
   "crawled_date": "2026-12-23",
   "harvested": 11,
   "in24h": 7,
@@ -23,7 +23,7 @@
       "source": "iPhone 16",
       "reposts": 0,
       "comments": 0,
-      "attitudes": 8,
+      "attitudes": 9,
       "pics": []
     },
     {
@@ -38,8 +38,8 @@
       "retweeted_status": null,
       "source": "iPhone 16",
       "reposts": 1,
-      "comments": 3,
-      "attitudes": 4,
+      "comments": 4,
+      "attitudes": 6,
       "pics": []
     },
     {
@@ -79,9 +79,10 @@
       "retweeted_status": null,
       "source": "iPhone 16",
       "reposts": 0,
-      "comments": 0,
+      "comments": 1,
       "attitudes": 7,
-      "pics": []
+      "pics": [],
+      "text_full": false
     },
     {
       "id": "5379358516839438",
