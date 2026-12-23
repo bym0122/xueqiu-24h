@@ -3,16 +3,11 @@
   "profile_url": "https://xueqiu.com/u/8790885129",
   "window": "today",
   "posts": [],
-  "crawled_at_beijing": "2026-12-23T05:30:27.873Z",
+  "crawled_at_beijing": "2026-12-23T13:42:32.009Z",
   "crawled_date": "2026-12-23",
   "deep": false,
   "post_count": 0,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary",
-  "cross_check": {
-    "at": "2026-12-23T05:33:34.272Z",
-    "observed": 455,
-    "added": 0
-  }
+  "coverage": "reached-day-boundary"
 }

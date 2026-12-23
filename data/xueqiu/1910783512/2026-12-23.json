@@ -4,6 +4,190 @@
   "window": "today",
   "posts": [
     {
+      "id": "422069473",
+      "created_at": "2026-12-23T12:54:29.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422069473",
+      "text": "回复@葡萄爱Alex: 受载日期是明年1月7日-11日，和上面几单的受载期高度重合，就不知道这几单目前看不绕行的，还有啥补充条款？//@葡萄爱Alex:回复@看好股市的新人:航程 压载 6,646 nm / 重载 13,699 nm 看这个数据 就知道了",
+      "text_truncated": false,
+      "likes": 5,
+      "comments": 1,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "葡萄爱Alex",
+      "retweeted_status": {
+        "id": "422060303",
+        "author": "葡萄爱Alex",
+        "author_id": "3304449576",
+        "created_at": "2026-12-23T11:13:46.000Z",
+        "url": "https://xueqiu.com/3304449576/422060303",
+        "text": "VLCC 新增 5 笔成交抓取 12-23 19:00（北京） · 接口共 224 条 · 已排除 Failed 31 笔 · Cloudflare 自动抓取（token 缓存命中）1. Sea Emerald (2019)船型 Modern (Scrubber) · DWT 300,636 · CII B状态 On Subs租家 CNR经营 Pantheon Tankers Management航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 327,335/天ActTCE USD 317,948/天RV/Total 50.86/52.19 天空驶 0.00 天（占 0%）航程 压载 6,979 nm / 重载 6,655 nm ← 压载里程比 51.2%本笔费率(Rate) WS 310.00 ← 由 WS 310.00 (2026) - 270,000 mts →平 0% 推算折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Yosu - 09 Dec 2026航速 压载/重载 13.8 - 12.0 kn压载比 时长 40.0%（占航次 52.2 天） · 里程 51.2%时段分布 压载/重载/港口 40% / 44% / 15%预计受载窗口(推算) 2026-12-30 ~ 2027-01-03 └ 开放日 12-09 + 压载 21.1 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 12:30 · RSea/China）报告时间 21 Dec 2026 12:35 LT━━━━━━━━━━2. Kalamos I (2026)船型 Modern (Scrubber) · DWT 320,000 · CII B状态 On Subs租家 CNR经营 Dynacom航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 324,372/天ActTCE USD 383,831/天RV/Total 52.02/44.37 天空驶 0.00 天（占 0%）航程 压载 4,484 nm / 重载 6,655 nm ← 压载里程比 40.3%本笔费率(Rate) WS 310.00 ←「Sea Emerald (2019)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Singapore - 23 Dec 2026航速 压载/重载 13.1 - 12.0 kn压载比 时长 32.0%（占航次 44.4 天） · 里程 40.3%时段分布 压载/重载/港口 32% / 52% / 16%预计受载窗口(推算) 2027-01-06 ~ 10 Jan └ 开放日 12-23 + 压载 14.3 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 10:30 · RSea/Korea ≠本笔航线）报告时间 21 Dec 2026 12:30 LT━━━━━━━━━━3. DHT Bronco (2018)船型 Modern (Scrubber) · DWT 317,975 · CII B状态 On Subs租家 CNR经营 DHT Management航线(装卸区) RSea → Korea货量 270,000 mts基准运价 USD 23.27/mt（WS100）RvTCE USD 334,552/天ActTCE USD 329,833/天RV/Total 51.08/51.79 天空驶 1.36 天（占 2.6%）航程 压载 7,022 nm / 重载 7,032 nm ← 压载里程比 50.0%本笔费率(Rate) WS 310.00 ←「Kalamos I (2026)」的 Last Done 直接引用本笔折合运费 USD 72.14/mt（整船 USD 19.48M）来向/开放日 Onsan - 21 Dec 2026航速 压载/重载 13.5 - 12.0 kn压载比 时长 42.0%（占航次 51.8 天） · 里程 50.0%时段分布 压载/重载/港口 42% / 47% / 11%预计受载窗口(推算) 2027-01-13 ~ 17 Jan └ 开放日 12-21 + 压载 21.7 天 + 空闲 1.4 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 10:08 · RSea/China ≠本笔航线）报告时间 21 Dec 2026 10:30 LT━━━━━━━━━━4. Maran Atalanta (2018)船型 Modern (Scrubber) · DWT 299,995 · CII D状态 On Subs租家 CNR经营 Maran Tankers Management航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 326,204/天ActTCE USD 322,447/天RV/Total 49.63/50.06 天空驶 0.00 天（占 0%）航程 压载 7,061 nm / 重载 6,655 nm ← 压载里程比 51.5%本笔费率(Rate) WS 310.00 ←「DHT Bronco (2018)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Ulsan - 18 Dec 2026航速 压载/重载 14.7 - 12.0 kn压载比 时长 40.0%（占航次 50.1 天） · 里程 51.5%时段分布 压载/重载/港口 40% / 46% / 14%预计受载窗口(推算) 2027-01-07 ~ 11 Jan └ 开放日 12-18 + 压载 20.0 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 09:30 · RSea/China）报告时间 21 Dec 2026 10:08 LT━━━━━━━━━━5. Front Earl (2017)船型 Modern (Scrubber) · DWT 299,994 · CII C状态 On Subs租家 CNR经营 Frontline航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 310,541/天ActTCE USD 301,072/天RV/Total 52.71/54.20 天空驶 0.04 天（占 0.1%）航程 压载 7,027 nm / 重载 6,655 nm ← 压载里程比 51.4%本笔费率(Rate) WS 310.00 ←「Maran Atalanta (2018)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Onsan - 17 Dec 2026航速 压载/重载 12.7 - 12.0 kn压载比 时长 43.0%（占航次 54.2 天） · 里程 51.4%时段分布 压载/重载/港口 43% / 43% / 15%预计受载窗口(推算) 2027-01-09 ~ 13 Jan └ 开放日 12-17 + 压载 23.1 天 + 空闲 0.0 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 397.50 (2026) - 274,000 mts（27 Nov 2026 08:00 · RSea/Korea ≠本笔航线）报告时间 21 Dec 2026 09:30 LT数据源 Tankers International · VLCC fixtures",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422069188",
+      "created_at": "2026-12-23T12:51:02.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422069188",
+      "text": "没想到国手兄的波段+仓位控制也这么厉害，价值+成长+波段+仓位控制，无敌了。我辈学习楷模，向国手兄致敬",
+      "text_truncated": false,
+      "likes": 15,
+      "comments": 2,
+      "retweets": 1,
+      "symbol": null,
+      "retweet_from": "笨笨的投资者2",
+      "retweeted_status": {
+        "id": "422064524",
+        "author": "笨笨的投资者2",
+        "author_id": "4364582897",
+        "created_at": "2026-12-23T12:00:57.000Z",
+        "url": "https://xueqiu.com/4364582897/422064524",
+        "text": "年底行情寡淡，对市场不报过多期望。早点交出总结安心过圣诞！对于今年的市场表现，我猜错了开局，也猜错了结尾，甚至连过程也没有猜对，水平使然！确实，市场从上半年极致的科技，到下半年极致的红利。这种极寒到极热的变化，超出了所有人的认知。而我，上半年依靠运气加持，收获...",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422068762",
+      "created_at": "2026-12-23T12:46:51.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422068762",
+      "text": "回复@亲切的红利火龙: 从日期及上货地推算，这个单子基本可以确定是空载走曼德，北上苏伊士，在地中海装油，然后绕行好望角，最终达到韩国。//@亲切的红利火龙:回复@看好股市的新人:这单是绕行了吧",
+      "text_truncated": false,
+      "likes": 7,
+      "comments": 3,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "葡萄爱Alex",
+      "retweeted_status": {
+        "id": "422060303",
+        "author": "葡萄爱Alex",
+        "author_id": "3304449576",
+        "created_at": "2026-12-23T11:13:46.000Z",
+        "url": "https://xueqiu.com/3304449576/422060303",
+        "text": "VLCC 新增 5 笔成交抓取 12-23 19:00（北京） · 接口共 224 条 · 已排除 Failed 31 笔 · Cloudflare 自动抓取（token 缓存命中）1. Sea Emerald (2019)船型 Modern (Scrubber) · DWT 300,636 · CII B状态 On Subs租家 CNR经营 Pantheon Tankers Management航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 327,335/天ActTCE USD 317,948/天RV/Total 50.86/52.19 天空驶 0.00 天（占 0%）航程 压载 6,979 nm / 重载 6,655 nm ← 压载里程比 51.2%本笔费率(Rate) WS 310.00 ← 由 WS 310.00 (2026) - 270,000 mts →平 0% 推算折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Yosu - 09 Dec 2026航速 压载/重载 13.8 - 12.0 kn压载比 时长 40.0%（占航次 52.2 天） · 里程 51.2%时段分布 压载/重载/港口 40% / 44% / 15%预计受载窗口(推算) 2026-12-30 ~ 2027-01-03 └ 开放日 12-09 + 压载 21.1 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 12:30 · RSea/China）报告时间 21 Dec 2026 12:35 LT━━━━━━━━━━2. Kalamos I (2026)船型 Modern (Scrubber) · DWT 320,000 · CII B状态 On Subs租家 CNR经营 Dynacom航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 324,372/天ActTCE USD 383,831/天RV/Total 52.02/44.37 天空驶 0.00 天（占 0%）航程 压载 4,484 nm / 重载 6,655 nm ← 压载里程比 40.3%本笔费率(Rate) WS 310.00 ←「Sea Emerald (2019)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Singapore - 23 Dec 2026航速 压载/重载 13.1 - 12.0 kn压载比 时长 32.0%（占航次 44.4 天） · 里程 40.3%时段分布 压载/重载/港口 32% / 52% / 16%预计受载窗口(推算) 2027-01-06 ~ 10 Jan └ 开放日 12-23 + 压载 14.3 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 10:30 · RSea/Korea ≠本笔航线）报告时间 21 Dec 2026 12:30 LT━━━━━━━━━━3. DHT Bronco (2018)船型 Modern (Scrubber) · DWT 317,975 · CII B状态 On Subs租家 CNR经营 DHT Management航线(装卸区) RSea → Korea货量 270,000 mts基准运价 USD 23.27/mt（WS100）RvTCE USD 334,552/天ActTCE USD 329,833/天RV/Total 51.08/51.79 天空驶 1.36 天（占 2.6%）航程 压载 7,022 nm / 重载 7,032 nm ← 压载里程比 50.0%本笔费率(Rate) WS 310.00 ←「Kalamos I (2026)」的 Last Done 直接引用本笔折合运费 USD 72.14/mt（整船 USD 19.48M）来向/开放日 Onsan - 21 Dec 2026航速 压载/重载 13.5 - 12.0 kn压载比 时长 42.0%（占航次 51.8 天） · 里程 50.0%时段分布 压载/重载/港口 42% / 47% / 11%预计受载窗口(推算) 2027-01-13 ~ 17 Jan └ 开放日 12-21 + 压载 21.7 天 + 空闲 1.4 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 10:08 · RSea/China ≠本笔航线）报告时间 21 Dec 2026 10:30 LT━━━━━━━━━━4. Maran Atalanta (2018)船型 Modern (Scrubber) · DWT 299,995 · CII D状态 On Subs租家 CNR经营 Maran Tankers Management航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 326,204/天ActTCE USD 322,447/天RV/Total 49.63/50.06 天空驶 0.00 天（占 0%）航程 压载 7,061 nm / 重载 6,655 nm ← 压载里程比 51.5%本笔费率(Rate) WS 310.00 ←「DHT Bronco (2018)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Ulsan - 18 Dec 2026航速 压载/重载 14.7 - 12.0 kn压载比 时长 40.0%（占航次 50.1 天） · 里程 51.5%时段分布 压载/重载/港口 40% / 46% / 14%预计受载窗口(推算) 2027-01-07 ~ 11 Jan └ 开放日 12-18 + 压载 20.0 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 09:30 · RSea/China）报告时间 21 Dec 2026 10:08 LT━━━━━━━━━━5. Front Earl (2017)船型 Modern (Scrubber) · DWT 299,994 · CII C状态 On Subs租家 CNR经营 Frontline航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 310,541/天ActTCE USD 301,072/天RV/Total 52.71/54.20 天空驶 0.04 天（占 0.1%）航程 压载 7,027 nm / 重载 6,655 nm ← 压载里程比 51.4%本笔费率(Rate) WS 310.00 ←「Maran Atalanta (2018)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Onsan - 17 Dec 2026航速 压载/重载 12.7 - 12.0 kn压载比 时长 43.0%（占航次 54.2 天） · 里程 51.4%时段分布 压载/重载/港口 43% / 43% / 15%预计受载窗口(推算) 2027-01-09 ~ 13 Jan └ 开放日 12-17 + 压载 23.1 天 + 空闲 0.0 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 397.50 (2026) - 274,000 mts（27 Nov 2026 08:00 · RSea/Korea ≠本笔航线）报告时间 21 Dec 2026 09:30 LT数据源 Tankers International · VLCC fixtures",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422067428",
+      "created_at": "2026-12-23T12:32:57.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422067428",
+      "text": "和这一堆延布的单子相比，下面这个单子显得很另类。查看图片",
+      "text_truncated": false,
+      "likes": 9,
+      "comments": 6,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "葡萄爱Alex",
+      "retweeted_status": {
+        "id": "422060303",
+        "author": "葡萄爱Alex",
+        "author_id": "3304449576",
+        "created_at": "2026-12-23T11:13:46.000Z",
+        "url": "https://xueqiu.com/3304449576/422060303",
+        "text": "VLCC 新增 5 笔成交抓取 12-23 19:00（北京） · 接口共 224 条 · 已排除 Failed 31 笔 · Cloudflare 自动抓取（token 缓存命中）1. Sea Emerald (2019)船型 Modern (Scrubber) · DWT 300,636 · CII B状态 On Subs租家 CNR经营 Pantheon Tankers Management航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 327,335/天ActTCE USD 317,948/天RV/Total 50.86/52.19 天空驶 0.00 天（占 0%）航程 压载 6,979 nm / 重载 6,655 nm ← 压载里程比 51.2%本笔费率(Rate) WS 310.00 ← 由 WS 310.00 (2026) - 270,000 mts →平 0% 推算折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Yosu - 09 Dec 2026航速 压载/重载 13.8 - 12.0 kn压载比 时长 40.0%（占航次 52.2 天） · 里程 51.2%时段分布 压载/重载/港口 40% / 44% / 15%预计受载窗口(推算) 2026-12-30 ~ 2027-01-03 └ 开放日 12-09 + 压载 21.1 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 12:30 · RSea/China）报告时间 21 Dec 2026 12:35 LT━━━━━━━━━━2. Kalamos I (2026)船型 Modern (Scrubber) · DWT 320,000 · CII B状态 On Subs租家 CNR经营 Dynacom航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 324,372/天ActTCE USD 383,831/天RV/Total 52.02/44.37 天空驶 0.00 天（占 0%）航程 压载 4,484 nm / 重载 6,655 nm ← 压载里程比 40.3%本笔费率(Rate) WS 310.00 ←「Sea Emerald (2019)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Singapore - 23 Dec 2026航速 压载/重载 13.1 - 12.0 kn压载比 时长 32.0%（占航次 44.4 天） · 里程 40.3%时段分布 压载/重载/港口 32% / 52% / 16%预计受载窗口(推算) 2027-01-06 ~ 10 Jan └ 开放日 12-23 + 压载 14.3 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 10:30 · RSea/Korea ≠本笔航线）报告时间 21 Dec 2026 12:30 LT━━━━━━━━━━3. DHT Bronco (2018)船型 Modern (Scrubber) · DWT 317,975 · CII B状态 On Subs租家 CNR经营 DHT Management航线(装卸区) RSea → Korea货量 270,000 mts基准运价 USD 23.27/mt（WS100）RvTCE USD 334,552/天ActTCE USD 329,833/天RV/Total 51.08/51.79 天空驶 1.36 天（占 2.6%）航程 压载 7,022 nm / 重载 7,032 nm ← 压载里程比 50.0%本笔费率(Rate) WS 310.00 ←「Kalamos I (2026)」的 Last Done 直接引用本笔折合运费 USD 72.14/mt（整船 USD 19.48M）来向/开放日 Onsan - 21 Dec 2026航速 压载/重载 13.5 - 12.0 kn压载比 时长 42.0%（占航次 51.8 天） · 里程 50.0%时段分布 压载/重载/港口 42% / 47% / 11%预计受载窗口(推算) 2027-01-13 ~ 17 Jan └ 开放日 12-21 + 压载 21.7 天 + 空闲 1.4 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 10:08 · RSea/China ≠本笔航线）报告时间 21 Dec 2026 10:30 LT━━━━━━━━━━4. Maran Atalanta (2018)船型 Modern (Scrubber) · DWT 299,995 · CII D状态 On Subs租家 CNR经营 Maran Tankers Management航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 326,204/天ActTCE USD 322,447/天RV/Total 49.63/50.06 天空驶 0.00 天（占 0%）航程 压载 7,061 nm / 重载 6,655 nm ← 压载里程比 51.5%本笔费率(Rate) WS 310.00 ←「DHT Bronco (2018)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Ulsan - 18 Dec 2026航速 压载/重载 14.7 - 12.0 kn压载比 时长 40.0%（占航次 50.1 天） · 里程 51.5%时段分布 压载/重载/港口 40% / 46% / 14%预计受载窗口(推算) 2027-01-07 ~ 11 Jan └ 开放日 12-18 + 压载 20.0 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 310.00 (2026) - 270,000 mts（21 Dec 2026 09:30 · RSea/China）报告时间 21 Dec 2026 10:08 LT━━━━━━━━━━5. Front Earl (2017)船型 Modern (Scrubber) · DWT 299,994 · CII C状态 On Subs租家 CNR经营 Frontline航线(装卸区) RSea → China货量 270,000 mts基准运价 USD 22.40/mt（WS100）RvTCE USD 310,541/天ActTCE USD 301,072/天RV/Total 52.71/54.20 天空驶 0.04 天（占 0.1%）航程 压载 7,027 nm / 重载 6,655 nm ← 压载里程比 51.4%本笔费率(Rate) WS 310.00 ←「Maran Atalanta (2018)」的 Last Done 直接引用本笔折合运费 USD 69.44/mt（整船 USD 18.75M）来向/开放日 Onsan - 17 Dec 2026航速 压载/重载 12.7 - 12.0 kn压载比 时长 43.0%（占航次 54.2 天） · 里程 51.4%时段分布 压载/重载/港口 43% / 43% / 15%预计受载窗口(推算) 2027-01-09 ~ 13 Jan └ 开放日 12-17 + 压载 23.1 天 + 空闲 0.0 天；5 天窗口，非合同受载期，误差约 ±1 周上一条成交 WS 397.50 (2026) - 274,000 mts（27 Nov 2026 08:00 · RSea/Korea ≠本笔航线）报告时间 21 Dec 2026 09:30 LT数据源 Tankers International · VLCC fixtures",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422060883",
+      "created_at": "2026-12-23T11:20:05.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422060883",
+      "text": "假的",
+      "text_truncated": false,
+      "likes": 27,
+      "comments": 3,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "7X24快讯",
+      "retweeted_status": {
+        "id": "422060703",
+        "author": "7X24快讯",
+        "author_id": "5124430882",
+        "created_at": "2026-12-23T11:18:00.000Z",
+        "url": "https://xueqiu.com/5124430882/422060703",
+        "text": "伊朗军方声称，周三又有3艘油轮在霍尔木兹海峡触雷。",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422045061",
+      "created_at": "2026-12-23T09:01:48.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422045061",
+      "text": "回复@魔力333: 我支持涨价10倍。//@魔力333:回复@看好股市的新人:涨价后，财政补贴省下来了钱，可以转移支付到其他需要的地方。亏你这么多粉丝",
+      "text_truncated": false,
+      "likes": 9,
+      "comments": 1,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "赵大夫_思考耐心",
+      "retweeted_status": {
+        "id": "422040592",
+        "author": "赵大夫_思考耐心",
+        "author_id": "1096519231",
+        "created_at": "2026-12-23T08:27:56.000Z",
+        "url": "https://xueqiu.com/1096519231/422040592",
+        "text": "经济工作会议已经把公共事业价格改革写进了2027年工作部署，一定会推进的",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422045020",
+      "created_at": "2026-12-23T09:01:27.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422045020",
+      "text": "这个税还是交了的好。",
+      "text_truncated": false,
+      "likes": 14,
+      "comments": 9,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "钓鱼蜜-布莱恩特",
+      "retweeted_status": {
+        "id": "422038092",
+        "author": "钓鱼蜜-布莱恩特",
+        "author_id": "2144421443",
+        "created_at": "2026-12-23T08:09:59.000Z",
+        "url": "https://xueqiu.com/2144421443/422038092",
+        "text": "部门公告提醒潘张欣等5人办理离岸信托个税申报",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422044542",
+      "created_at": "2026-12-23T08:59:01.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422044542",
+      "text": "如果涨价，就能解决经济问题，这世上就没有经济问题了。",
+      "text_truncated": false,
+      "likes": 17,
+      "comments": 4,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "赵大夫_思考耐心",
+      "retweeted_status": {
+        "id": "422040592",
+        "author": "赵大夫_思考耐心",
+        "author_id": "1096519231",
+        "created_at": "2026-12-23T08:27:56.000Z",
+        "url": "https://xueqiu.com/1096519231/422040592",
+        "text": "经济工作会议已经把公共事业价格改革写进了2027年工作部署，一定会推进的",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
       "id": "421988019",
       "created_at": "2026-12-23T03:38:24.000Z",
       "kind": "retweet",
@@ -287,16 +471,11 @@
       "recovered_from": "following-cross-check"
     }
   ],
-  "crawled_at_beijing": "2026-12-23T05:30:25.859Z",
+  "crawled_at_beijing": "2026-12-23T13:41:22.953Z",
   "crawled_date": "2026-12-23",
   "deep": false,
-  "post_count": 9,
+  "post_count": 17,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
-  "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary",
-  "cross_check": {
-    "at": "2026-12-23T05:33:34.271Z",
-    "observed": 455,
-    "added": 0
-  }
+  "stop_reason": "blocked",
+  "coverage": "unverified"
 }

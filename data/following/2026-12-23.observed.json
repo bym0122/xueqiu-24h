@@ -1,8 +1,8 @@
 {
   "date": "2026-12-23",
-  "source": "xueqiu-home-timeline-cdp",
-  "stop_reason": "reached-yesterday",
-  "crawled_at_beijing": "2026/12/23 13:33:34",
+  "source": "xueqiu-home-timeline-dom",
+  "stop_reason": "dom-stable",
+  "crawled_at_beijing": "2026/12/23 21:38:29",
   "posts": [
     {
       "id": "422002831",

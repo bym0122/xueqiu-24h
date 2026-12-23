@@ -3,13 +3,363 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/23 13:31:47",
+  "crawled_at_beijing": "2026/12/23 21:36:42",
   "crawled_date": "2026-12-23",
-  "harvested": 30,
-  "in24h": 24,
+  "harvested": 39,
+  "in24h": 38,
   "login_wall": false,
-  "post_count": 24,
+  "post_count": 39,
   "posts": [
+    {
+      "id": "5379388799720017",
+      "created_at": "2026-12-23T12:41:37.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxjgrEMCt",
+      "text": "指数出来了啊",
+      "text_truncated": false,
+      "retweeted_status_id": "5379325681472273",
+      "retweet_from": "新·小卡拉·米",
+      "retweeted_status": {
+        "id": "5379325681472273",
+        "author": "新·小卡拉·米",
+        "author_id": "1027939263",
+        "created_at": "2026-12-23T08:30:48.000Z",
+        "url": "https://weibo.com/1027939263/RxhCE6b0l",
+        "text": "2026/12/23  CCTD环渤海动力煤现货参考价：\n5500K 1093    (+11）\n5000K 982      (+11）\n4500K 856     (+11）",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 0,
+      "comments": 7,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5379388646100592",
+      "created_at": "2026-12-23T12:41:00.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxjgcpB2E",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5379384663873217",
+      "retweet_from": "大象观点",
+      "retweeted_status": {
+        "id": "5379384663873217",
+        "author": "大象观点",
+        "author_id": "1944375784",
+        "created_at": "2026-12-23T12:25:11.000Z",
+        "url": "https://weibo.com/1944375784/Rxj9MgfBf",
+        "text": "佟达宁间谍案：潜伏14年的正司局级官员\n\n2006年4月21日，全国社会保障基金理事会原办公厅主任佟达宁因间谍罪被执行死刑，结束了长达14年的间谍生涯。\n佟达宁1950年生于辽宁北镇，满族，大学文化，1975年入党。他长期在国家经济体制改革部门任职，历任国家体改委主任科员、副处长、处长，国务院体改办秘 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/73e4d1e8ly1ikb2wnq5fjj20k80mzq7n.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 8,
+      "attitudes": 61,
+      "pics": []
+    },
+    {
+      "id": "5379388269135773",
+      "created_at": "2026-12-23T12:39:30.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxjfACkDb",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5379383751347038",
+      "retweet_from": "她锐评",
+      "retweeted_status": {
+        "id": "5379383751347038",
+        "author": "她锐评",
+        "author_id": "2606812875",
+        "created_at": "2026-12-23T12:21:33.000Z",
+        "url": "https://weibo.com/2606812875/Rxj8j5Eqq",
+        "text": "加拿大爆发大规模抗议，要求印度裔移民&quot;滚回印度&quot;？现场差点动手！\n请神容易送神难——印度人这波操作真精明：每年全球侨汇回流超2000亿美元，反哺国内经济和人口增长。政府有组织、有培训，从留学到经商、就业、开车，各行各业成体系走向世界。 她锐评的微博视频",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 3,
+      "attitudes": 47,
+      "pics": []
+    },
+    {
+      "id": "5379370583590833",
+      "created_at": "2026-12-23T11:29:14.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RxiN4f48F",
+      "text": "#留学的天塌了# 除了名校，其他学校都被国内认定为水鱼，出国读书退潮明显",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 11,
+      "comments": 20,
+      "attitudes": 292,
+      "pics": []
+    },
+    {
+      "id": "5379369031961069",
+      "created_at": "2026-12-23T11:23:04.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxiKz8ea9",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5379304348189214",
+      "retweet_from": "斯图卡98",
+      "retweeted_status": {
+        "id": "5379304348189214",
+        "author": "斯图卡98",
+        "author_id": "3279710155",
+        "created_at": "2026-12-23T07:06:01.000Z",
+        "url": "https://weibo.com/3279710155/Rxh4eymo6",
+        "text": "黑爹赐名：幸福美满",
+        "text_truncated": false,
+        "pics": [
+          "https://wx2.sinaimg.cn/mw2000/c37c67cbly1ikatojoz2qj20bd0jz74w.jpg",
+          "https://wx3.sinaimg.cn/mw2000/c37c67cbly1ikatojpnbaj20e20iwjsi.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 10,
+      "comments": 7,
+      "attitudes": 93,
+      "pics": []
+    },
+    {
+      "id": "5379368893285335",
+      "created_at": "2026-12-23T11:22:31.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RxiKldMFh",
+      "text": "在家做家务容易，还是在外面赚钱容易，答案很明白得",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 6,
+      "comments": 51,
+      "attitudes": 322,
+      "pics": []
+    },
+    {
+      "id": "5379368734167299",
+      "created_at": "2026-12-23T11:21:53.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxiK5hu6v",
+      "text": "回复@夜里钱神:我知道//@夜里钱神:老舅，太阳光也是一级致癌物[笑cry]",
+      "text_truncated": false,
+      "retweeted_status_id": "5379259266763643",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5379259266763643",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-23T04:06:54.000Z",
+        "url": "https://weibo.com/3962719063/RxfTwsnx1",
+        "text": "一级致癌物------------确定致癌\n二级致癌物------------大概率可能会致癌\n三级致癌物------------可能致癌，也可能不致癌\n四级致癌物------------大概率不致癌，但是也说不定致癌 \n\n男性完全不暴露在二手烟环境，癌症比例3.2%   \n男性暴露在二手烟环境，            癌症比例4.1%\n\n女性完全不 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ikaoitoxydj20u01skwir.jpg",
+          "https://wx4.sinaimg.cn/mw2000/ec324b57gy1ikaoiuhqppj20u01skaet.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 2,
+      "attitudes": 68,
+      "pics": []
+    },
+    {
+      "id": "5379368541226306",
+      "created_at": "2026-12-23T11:21:07.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxiJM5918",
+      "text": "回复@用户5615538359:山西煤管理费用在4季度集中提取//@用户5615538359:老舅 为啥这样子山西煤还无动于衷[笑cry][允悲]想不明白",
+      "text_truncated": false,
+      "retweeted_status_id": "5379364914989698",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5379364914989698",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-23T11:06:42.000Z",
+        "url": "https://weibo.com/3962719063/RxiDVkW30",
+        "text": "今天港口煤炭又涨15元，很多指数停更",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 3,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5379364914989698",
+      "created_at": "2026-12-23T11:06:42.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RxiDVkW30",
+      "text": "今天港口煤炭又涨15元，很多指数停更",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 10,
+      "comments": 10,
+      "attitudes": 230,
+      "pics": []
+    },
+    {
+      "id": "5379348078788751",
+      "created_at": "2026-12-23T09:59:47.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxicLASm3",
+      "text": "回复@Silsilsilenceforever:女人可以在家，男人不行，必须在外面拼//@Silsilsilenceforever:是不是男的也适用？一个普通家庭，培养独生子硕士毕业，工作一年去创业，失败，然后回家考编，当然也没考进，人生低谷，沮丧，抑郁，的30岁的、迷茫的、不知道该怎么办的男的也应该好好学做菜，做家务，找个善良勤奋的大女人，早点结婚生孩子",
+      "text_truncated": false,
+      "retweeted_status_id": "5379028284347294",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5379028284347294",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-22T12:49:03.000Z",
+        "url": "https://weibo.com/3962719063/Rx9SYieVE",
+        "text": "一个普通家庭，培养独生女硕士毕业，工作一年去创业，失败，然后回家考编，当然也没考进，人生低谷，沮丧，抑郁，幸好父母还上班，家里吃口饭还是有的，但是30岁的女生就迷茫了，不知道接下去怎么办\n\n我个人看法，好好学做菜，做家务，找个善良勤奋的，早点结婚生孩子",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 1,
+      "comments": 13,
+      "attitudes": 100,
+      "pics": [],
+      "text_before_full": "回复@Silsilsilenceforever:女人可以在家，男人不行，必须在外面拼//@Silsilsilenceforever:是不是男的也适用？一个普通家庭，培养独生子硕士毕业，工作一年去创业，失败，然后回家考编，当然也没考进，人生低谷，沮丧，抑郁，的30岁的、迷茫的、不知道该怎么办的男的也应该好好学做菜，做家务，找个善",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-23T13:38:36.766Z"
+    },
+    {
+      "id": "5379303277856054",
+      "created_at": "2026-12-23T07:01:47.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Rxh2vwXIy",
+      "text": "今天赚了2个，还有50点血可以挨揍",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 62,
+      "attitudes": 596,
+      "pics": []
+    },
+    {
+      "id": "5379291959526513",
+      "created_at": "2026-12-23T06:16:47.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxgKfDYhr",
+      "text": "你的数学老师应该惭愧一下//@水抱山环:14亿人就算只多0.7个百分点，那也是多死了1000万人啊。",
+      "text_truncated": false,
+      "retweeted_status_id": "5379259266763643",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5379259266763643",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-23T04:06:54.000Z",
+        "url": "https://weibo.com/3962719063/RxfTwsnx1",
+        "text": "一级致癌物------------确定致癌\n二级致癌物------------大概率可能会致癌\n三级致癌物------------可能致癌，也可能不致癌\n四级致癌物------------大概率不致癌，但是也说不定致癌 \n\n男性完全不暴露在二手烟环境，癌症比例3.2%   \n男性暴露在二手烟环境，            癌症比例4.1%\n\n女性完全不 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ikaoitoxydj20u01skwir.jpg",
+          "https://wx4.sinaimg.cn/mw2000/ec324b57gy1ikaoiuhqppj20u01skaet.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 1,
+      "comments": 15,
+      "attitudes": 109,
+      "pics": []
+    },
+    {
+      "id": "5379291795426395",
+      "created_at": "2026-12-23T06:16:09.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxgJZmLEv",
+      "text": "这个当然同意//@价投新征程:公共环境就该禁烟",
+      "text_truncated": false,
+      "retweeted_status_id": "5379259266763643",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5379259266763643",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-23T04:06:54.000Z",
+        "url": "https://weibo.com/3962719063/RxfTwsnx1",
+        "text": "一级致癌物------------确定致癌\n二级致癌物------------大概率可能会致癌\n三级致癌物------------可能致癌，也可能不致癌\n四级致癌物------------大概率不致癌，但是也说不定致癌 \n\n男性完全不暴露在二手烟环境，癌症比例3.2%   \n男性暴露在二手烟环境，            癌症比例4.1%\n\n女性完全不 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ikaoitoxydj20u01skwir.jpg",
+          "https://wx4.sinaimg.cn/mw2000/ec324b57gy1ikaoiuhqppj20u01skaet.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 2,
+      "comments": 8,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5379290990646051",
+      "created_at": "2026-12-23T06:12:57.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RxgIH2I4b",
+      "text": "回复@用户7948465035:门窗多得多//@用户7948465035:公公现在门窗和绿铝谁多啊？//@挖地瓜的超级鹿鼎公:回复@用户7919337202:我20年不割，他就20年不涨？？//@用户7919337202:公公不割肉门窗，股票不会涨的，立贴为证",
+      "text_truncated": false,
+      "retweeted_status_id": "5374504396391864",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5374504396391864",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-10T01:12:44.000Z",
+        "url": "https://weibo.com/3962719063/RvgcnqOOA",
+        "text": "Mysteel库存速递：中国铝锭现货库存总量为37.2万吨，较上期数据减少2.2万吨。",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/ec324b57ly1ijvieys37ej20ho0jewn7.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 7,
+      "comments": 37,
+      "attitudes": 219,
+      "pics": []
+    },
+    {
+      "id": "5379290776732903",
+      "created_at": "2026-12-23T06:12:06.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RxgIlsfxd",
+      "text": "中投暂停带有美国资产敞口的私募基金\n\n目标2027",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 61,
+      "comments": 35,
+      "attitudes": 621,
+      "pics": []
+    },
     {
       "id": "5379259266763643",
       "created_at": "2026-12-23T04:06:54.000Z",
@@ -21,9 +371,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 17,
-      "comments": 33,
-      "attitudes": 172,
+      "reposts": 40,
+      "comments": 71,
+      "attitudes": 351,
       "pics": [
         "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ikaoitoxydj20u01skwir.jpg",
         "https://wx4.sinaimg.cn/mw2000/ec324b57gy1ikaoiuhqppj20u01skaet.jpg"
@@ -44,9 +394,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 6,
-      "comments": 103,
-      "attitudes": 489,
+      "reposts": 7,
+      "comments": 117,
+      "attitudes": 615,
       "pics": []
     },
     {
@@ -71,9 +421,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 15,
-      "comments": 28,
-      "attitudes": 166,
+      "reposts": 17,
+      "comments": 32,
+      "attitudes": 190,
       "pics": []
     },
     {
@@ -96,9 +446,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 10,
+      "reposts": 12,
       "comments": 5,
-      "attitudes": 184,
+      "attitudes": 216,
       "pics": []
     },
     {
@@ -121,9 +471,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 2,
-      "attitudes": 146,
+      "reposts": 11,
+      "comments": 3,
+      "attitudes": 174,
       "pics": []
     },
     {
@@ -149,9 +499,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 25,
-      "comments": 34,
-      "attitudes": 244,
+      "reposts": 27,
+      "comments": 43,
+      "attitudes": 298,
       "pics": []
     },
     {
@@ -176,9 +526,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 21,
-      "comments": 14,
-      "attitudes": 144,
+      "reposts": 24,
+      "comments": 15,
+      "attitudes": 169,
       "pics": []
     },
     {
@@ -201,9 +551,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 6,
-      "comments": 9,
-      "attitudes": 114,
+      "reposts": 7,
+      "comments": 10,
+      "attitudes": 137,
       "pics": [],
       "text_before_full": "回复@无敌飘然:海带这词不会凭空出现，只不过海龟家境好，可以长期不就业也衣食无忧//@无敌飘然:失业率那么高，正常现象，和海龟不海龟没关系了//@挖地瓜的超级鹿鼎公://@星煋starr://@EricTsui://@南归孤夷：是这样的，留学中介目标人群就是这帮家长//@大白牛奶:我有好几个同事的孩子，但凡考不上本科",
       "text_full": true,
@@ -230,9 +580,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 6,
+      "reposts": 7,
       "comments": 17,
-      "attitudes": 131,
+      "attitudes": 158,
       "pics": []
     },
     {
@@ -255,9 +605,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 2,
-      "comments": 10,
-      "attitudes": 137,
+      "reposts": 3,
+      "comments": 13,
+      "attitudes": 167,
       "pics": []
     },
     {
@@ -271,9 +621,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 33,
-      "comments": 117,
-      "attitudes": 1347,
+      "reposts": 36,
+      "comments": 133,
+      "attitudes": 1540,
       "pics": []
     },
     {
@@ -296,9 +646,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 27,
-      "comments": 14,
-      "attitudes": 134,
+      "reposts": 34,
+      "comments": 16,
+      "attitudes": 165,
       "pics": []
     },
     {
@@ -323,7 +673,7 @@
       "source": "微博网页版",
       "reposts": 3,
       "comments": 19,
-      "attitudes": 185,
+      "attitudes": 215,
       "pics": []
     },
     {
@@ -349,9 +699,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 23,
+      "reposts": 28,
       "comments": 8,
-      "attitudes": 202,
+      "attitudes": 247,
       "pics": []
     },
     {
@@ -374,9 +724,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 22,
+      "reposts": 24,
       "comments": 7,
-      "attitudes": 94,
+      "attitudes": 100,
       "pics": []
     },
     {
@@ -399,9 +749,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 17,
+      "reposts": 19,
       "comments": 9,
-      "attitudes": 109,
+      "attitudes": 123,
       "pics": []
     },
     {
@@ -415,9 +765,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 27,
-      "comments": 45,
-      "attitudes": 614,
+      "reposts": 31,
+      "comments": 50,
+      "attitudes": 736,
       "pics": []
     },
     {
@@ -441,8 +791,8 @@
       },
       "source": "微博网页版",
       "reposts": 3,
-      "comments": 2,
-      "attitudes": 101,
+      "comments": 3,
+      "attitudes": 120,
       "pics": [],
       "text_before_full": "回复@药之百味:这道理没错，但是要求有房有车有彩礼的大把大把，如过江之鲫//@药之百味:男孩子家境不错是加分没错但择偶最主要还是要看人别太看重家境，情绪稳定，底色善良，爱干净，踏实的人（男女同理）差不到哪去[doge]//@挖地瓜的超级鹿鼎公:说一句扎心的话，已婚男网友中，80%的妻子不到5分[嘻嘻]",
       "text_full": true,
@@ -461,8 +811,8 @@
       "retweeted_status": null,
       "source": "微博网页版",
       "reposts": 17,
-      "comments": 36,
-      "attitudes": 547,
+      "comments": 39,
+      "attitudes": 621,
       "pics": []
     },
     {
@@ -476,9 +826,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 12,
-      "comments": 52,
-      "attitudes": 473,
+      "reposts": 14,
+      "comments": 64,
+      "attitudes": 551,
       "pics": []
     },
     {
@@ -492,9 +842,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 5,
-      "comments": 21,
-      "attitudes": 368,
+      "reposts": 9,
+      "comments": 28,
+      "attitudes": 462,
       "pics": []
     },
     {
@@ -517,9 +867,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 9,
-      "comments": 16,
-      "attitudes": 191,
+      "reposts": 10,
+      "comments": 17,
+      "attitudes": 219,
       "pics": []
     },
     {
@@ -533,9 +883,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 27,
+      "reposts": 29,
       "comments": 17,
-      "attitudes": 357,
+      "attitudes": 399,
       "pics": [
         "https://wx3.sinaimg.cn/mw2000/ec324b57gy1ikaecs9smkj20u016ktao.jpg"
       ]
@@ -561,8 +911,8 @@
       },
       "source": "HUAWEI Mate 70 Pro",
       "reposts": 5,
-      "comments": 25,
-      "attitudes": 144,
+      "comments": 27,
+      "attitudes": 173,
       "pics": [],
       "text_before_full": "说一句扎心的话，已婚男网友中，80%的妻子不到5分[嘻嘻][嘻嘻]//@药之百味:找个家境过得去的男的且还喜欢你的并不是那么容易，特别是样貌只是5分的女的 //@挖地瓜的超级鹿鼎公:回复@myself曹运祥:我觉得认识到自己的无能很重要，人不难看，5分小姑娘，嫁人问题不大，找个家境过得去的，不要追求外貌，",
       "text_full": true,
@@ -570,7 +920,7 @@
       "text_filled_at": "2026-12-23T05:34:01.313Z"
     }
   ],
-  "pages": 3,
+  "pages": 4,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }
