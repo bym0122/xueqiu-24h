@@ -1,0 +1,64 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2026/12/23 13:31:50",
+  "crawled_date": "2026-12-23",
+  "harvested": 11,
+  "in24h": 2,
+  "login_wall": false,
+  "post_count": 2,
+  "posts": [
+    {
+      "id": "5379253378220695",
+      "created_at": "2026-12-23T03:43:29.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/4044309290/RxfK1yuzR",
+      "text": "回复@彬子滚雪球:我有一个朋友死在了19世纪的落日下，虽然我不常提起他，但我时常想念他。//@彬子滚雪球:[泪奔][泪奔]大表哥，泪目了",
+      "text_truncated": false,
+      "retweeted_status_id": "5379251596953585",
+      "retweet_from": "斯托伯的天空-雪球",
+      "retweeted_status": {
+        "id": "5379251596953585",
+        "author": "斯托伯的天空-雪球",
+        "author_id": "4044309290",
+        "created_at": "2026-12-23T03:36:25.000Z",
+        "url": "https://weibo.com/4044309290/RxfH9taWB",
+        "text": "#克林特·伊斯特伍德去世##克林特伊斯特伍德去世# #荒野大镖客# \n大家的亚瑟•摩根去世了，他走完了一个牛仔跌宕起伏波澜壮阔的一生。\n当人们提起美国西部牛仔，第一时间总是会想起那个拥有死亡之眼的神枪手。",
+        "text_truncated": false,
+        "pics": [
+          "https://wx2.sinaimg.cn/mw2000/f10f432agy1ikanl3c8o8j20wr1z0kc7.jpg",
+          "https://wx2.sinaimg.cn/mw2000/f10f432agy1ikanm1h1l0j20zk0f640o.jpg"
+        ]
+      },
+      "source": "iPhone 16",
+      "reposts": 1,
+      "comments": 0,
+      "attitudes": 3,
+      "pics": []
+    },
+    {
+      "id": "5379251596953585",
+      "created_at": "2026-12-23T03:36:25.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/4044309290/RxfH9taWB",
+      "text": "#克林特·伊斯特伍德去世##克林特伊斯特伍德去世# #荒野大镖客# \n大家的亚瑟•摩根去世了，他走完了一个牛仔跌宕起伏波澜壮阔的一生。\n当人们提起美国西部牛仔，第一时间总是会想起那个拥有死亡之眼的神枪手。",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "iPhone 16",
+      "reposts": 2,
+      "comments": 4,
+      "attitudes": 13,
+      "pics": [
+        "https://wx2.sinaimg.cn/mw2000/f10f432agy1ikanl3c8o8j20wr1z0kc7.jpg",
+        "https://wx2.sinaimg.cn/mw2000/f10f432agy1ikanm1h1l0j20zk0f640o.jpg"
+      ]
+    }
+  ],
+  "pages": 1,
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary"
+}

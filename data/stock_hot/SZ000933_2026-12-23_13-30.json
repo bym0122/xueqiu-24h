@@ -1,0 +1,69 @@
+{
+  "ticker": "SZ000933",
+  "name": "神火股份",
+  "date": "2026-12-23",
+  "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "page_stats": [
+    {
+      "page": 1,
+      "count": 20
+    }
+  ],
+  "today_total": 4,
+  "posts": [
+    {
+      "id": "421998251",
+      "created_at": "2026-12-23T05:06:22.000Z",
+      "user": "机会永远有2026",
+      "user_id": 3409470858,
+      "like": 0,
+      "comment": 0,
+      "retweet": 0,
+      "text": "$神火股份(SZ000933)$ 新的共识（过剩）正在达成，关注",
+      "text_truncated": false,
+      "link": "https://xueqiu.com/3409470858/421998251"
+    },
+    {
+      "id": "421973139",
+      "created_at": "2026-12-23T02:33:19.000Z",
+      "user": "买股票的林老师",
+      "user_id": 7621753464,
+      "like": 1,
+      "comment": 0,
+      "retweet": 0,
+      "text": "$神火股份(SZ000933)$ 伦铝太弱 能红都不错了 今天",
+      "text_truncated": false,
+      "link": "https://xueqiu.com/7621753464/421973139"
+    },
+    {
+      "id": "421960782",
+      "created_at": "2026-12-23T01:47:55.000Z",
+      "user": "胖东来深度体验半年",
+      "user_id": 1955801759,
+      "like": 0,
+      "comment": 0,
+      "retweet": 0,
+      "text": "$神火股份(SZ000933)$ 涨停跨年翻倍开启",
+      "text_truncated": false,
+      "link": "https://xueqiu.com/1955801759/421960782"
+    },
+    {
+      "id": "421960162",
+      "created_at": "2026-12-23T01:45:34.000Z",
+      "user": "AetherS",
+      "user_id": 2915464223,
+      "like": 2,
+      "comment": 0,
+      "retweet": 0,
+      "text": "$神火股份(SZ000933)$ 鬼火感觉好起来了",
+      "text_truncated": false,
+      "link": "https://xueqiu.com/2915464223/421960162"
+    }
+  ],
+  "hot_count": 0,
+  "min_like": 10,
+  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "hot": []
+}
