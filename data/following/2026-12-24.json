@@ -1,15 +1,15 @@
 {
   "date": "2026-12-24",
   "window": "today",
-  "source": "xueqiu-home-timeline-cdp",
+  "source": "xueqiu-home-timeline-dom",
   "min_like": 10,
-  "crawled_at_beijing": "2026/12/24 13:34:03",
-  "pages": 27,
-  "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary",
+  "crawled_at_beijing": "2026/12/24 22:03:53",
+  "rounds": 4,
+  "stop_reason": "dom-stable",
+  "coverage": "unverified",
   "fetched_total": 426,
   "today_total": 416,
-  "hot_total": 149,
+  "hot_total": 150,
   "posts": [
     {
       "id": "422090204",
@@ -1650,6 +1650,17 @@
       "text": "8小时工作制+取消调休这两点做到后，我感觉人均身体年龄下降10岁",
       "text_truncated": false,
       "time_before": "今天 09:22"
+    },
+    {
+      "id": "422223829",
+      "url": "https://xueqiu.com/4220494951/422223829",
+      "author": "一起25",
+      "author_id": 4220494951,
+      "created_ms": 1798119473723,
+      "time_text": "修改于26分钟前· 来自Android",
+      "like_count": 21,
+      "text": "目前现货很快破19000，期货再跌靠近18000。再加上大盘水位，流动性，有色板块整体都不行，让很多人信心动摇了。 这次的下跌和6月下跌区别很大，6月现货一直稳定在23000附近，现实业绩预期不差，当时很多人信心十足。 这次不一样，是业绩预期都要大幅下来，这就是很多人说的越跌估值越贵了...展开",
+      "created_at": "2026-12-24T13:37:53.723Z"
     },
     {
       "id": "422157915",
