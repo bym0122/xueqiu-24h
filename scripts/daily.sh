@@ -13,8 +13,9 @@ node scripts/test_crawl_regressions.js || exit 1
 trap 'node scripts/audit_crawl.js "$DATE" >/dev/null 2>&1 || true' EXIT
 
 echo "=== 1/5 三作者雪球（$DATE）==="
-# 默认走作者主页 DOM，像普通阅读一样逐屏滚动；不调用时间线 API。
-node scripts/crawl_xueqiu_author_dom.js 9493911686 1910783512 8790885129 || exit 1
+# 用登录页内分页器：像真人翻页一样按页取（带 1.5–3.2s 节奏），遇风控立即停并冷却。
+# 2026-12-24 实测纯 DOM 滚动只加载约 21 条、会漏当天第2页帖子；分页器能翻过置顶老帖取全。
+node scripts/crawl_xueqiu_author.js 9493911686 1910783512 8790885129 || exit 1
 # 组合历史接口不再放进每日默认流程；它会额外制造接口请求，需单独按需核对。
 sleep 2
 

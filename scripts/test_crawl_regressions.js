@@ -63,6 +63,15 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(author.result.stop, 'reached-yesterday');
   assert.equal((await authorRun([[post(1)], [post(1)]])).result.stop, 'no-progress');
   assert.equal((await authorRun([[post(1)], []])).result.stop, 'empty');
+  // 置顶老帖排在第一页最前：不能因此误判“已翻到昨天”，必须继续翻到第2页把今天的帖子取全。
+  const pinned = await authorRun([
+    [{ id: 900, created_at: dayStart - 200 * 86400000, user_id: 1 }, post(1)],
+    [post(2)],
+    [post(3, dayStart - 1)],
+  ]);
+  assert.equal(pinned.calls, 3, 'pinned old post must not stop pagination early');
+  assert.equal(pinned.result.today.length, 2, 'today posts from page2 must be included past a pinned post');
+  assert.equal(pinned.result.stop, 'reached-yesterday');
   const quoted = await authorRun([[
     {
       id: 10, created_at: dayStart + 1000, user_id: 8790885129, retweet_status_id: 99,
@@ -161,10 +170,11 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert(new Set(waits).size > 1, 'pacing must be randomized, not a fixed delay');
   const { needsFull, mergePost, entries, dayFiles } = require('./crawl_integrity');
   const dailySource = fs.readFileSync(path.join(__dirname, 'daily.sh'), 'utf8');
-  assert(dailySource.includes('crawl_xueqiu_author_dom.js'), 'daily author crawl must use DOM mode');
+  assert(dailySource.includes('crawl_xueqiu_author.js'), 'daily author crawl must use paginated crawler');
+  assert(!dailySource.includes('crawl_xueqiu_author_dom.js'), 'daily should not use DOM-only author crawler (undercounts past one page)');
   assert(dailySource.includes('crawl_stock_hot_dom.js'), 'daily stock crawl must use DOM mode');
   assert(dailySource.includes('crawl_xueqiu_following_dom.js'), 'daily following crawl must use DOM mode');
-  assert(!/^node scripts\/crawl_xueqiu_author\.js/m.test(dailySource), 'daily must not call author timeline API crawler');
+  assert(!/^node scripts\/crawl_stock_hot\.js/m.test(dailySource), 'daily must not call stock search/comments API crawler');
   assert(!/^node scripts\/crawl_stock_hot\.js/m.test(dailySource), 'daily must not call stock search/comments API crawler');
   assert(!/^node scripts\/crawl_xueqiu_following\.js/m.test(dailySource), 'daily must not call following API crawler');
   for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
