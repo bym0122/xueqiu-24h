@@ -172,11 +172,10 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   const dailySource = fs.readFileSync(path.join(__dirname, 'daily.sh'), 'utf8');
   assert(dailySource.includes('crawl_xueqiu_author.js'), 'daily author crawl must use paginated crawler');
   assert(!dailySource.includes('crawl_xueqiu_author_dom.js'), 'daily should not use DOM-only author crawler (undercounts past one page)');
-  assert(dailySource.includes('crawl_stock_hot_dom.js'), 'daily stock crawl must use DOM mode');
-  assert(dailySource.includes('crawl_xueqiu_following_dom.js'), 'daily following crawl must use DOM mode');
-  assert(!/^node scripts\/crawl_stock_hot\.js/m.test(dailySource), 'daily must not call stock search/comments API crawler');
-  assert(!/^node scripts\/crawl_stock_hot\.js/m.test(dailySource), 'daily must not call stock search/comments API crawler');
-  assert(!/^node scripts\/crawl_xueqiu_following\.js/m.test(dailySource), 'daily must not call following API crawler');
+  assert(/node scripts\/crawl_stock_hot\.js/.test(dailySource), 'daily stock crawl must use paginated API crawler');
+  assert(!dailySource.includes('crawl_stock_hot_dom.js'), 'daily should not use DOM-only stock crawler (undercounts heavily)');
+  assert(dailySource.includes('crawl_xueqiu_following.js'), 'daily following crawl must use paginated API crawler');
+  assert(!dailySource.includes('crawl_xueqiu_following_dom.js'), 'daily should not use DOM-only following crawler (undercounts heavily)');
   for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
   assert(needsFull({ text: 'no suffix but flagged', text_truncated: true }));
   assert(!needsFull({ text: '完整正文。' }));

@@ -20,7 +20,9 @@ node scripts/crawl_xueqiu_author.js 9493911686 1910783512 8790885129 || exit 1
 sleep 2
 
 echo "=== 2/5 个股讨论 ==="
-node scripts/crawl_stock_hot_dom.js $STOCKS || exit 1
+# 接口版 page 翻页到出现昨天才停（2026-12-24 实测：DOM 各仅 10 条，接口版 94/111 条）。
+# 默认只抓讨论列表、不逐帖扫回复（逐帖扫回复请求太多，需要时单独按帖扫）。
+SKIP_REPLIES=1 node scripts/crawl_stock_hot.js $STOCKS || exit 1
 node scripts/recover_stock_hot_snapshots.js "$DATE" || fail=1
 sleep 2
 
@@ -31,8 +33,8 @@ sleep 2
 echo "=== 4/5 关注流高赞 ==="
 # A non-boundary stop still leaves usable observations. Do not abort before
 # reconciliation/full-text repair: that used to turn one warning into three gaps.
-# 只走关注页 DOM：滚动并读取页面已渲染帖子，不调用关注流接口。
-node scripts/crawl_xueqiu_following_dom.js --rounds=20 || fail=1
+# 接口版用 max_id 游标一路翻到昨天才停（2026-12-24 实测：DOM 只拿 10 条，接口版当天 855 条/高赞 300 条）。
+node scripts/crawl_xueqiu_following.js || fail=1
 node scripts/reconcile_authors.js "$DATE" || fail=1
 sleep 2
 
