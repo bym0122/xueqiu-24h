@@ -35,9 +35,10 @@ node scripts/crawl_xueqiu_following_dom.js --rounds=20 || fail=1
 node scripts/reconcile_authors.js "$DATE" || fail=1
 sleep 2
 
-echo "=== 5/5 补全微博长文 ==="
-# 雪球作者DOM脚本已在列表页原地展开全文。这里只补微博长文，避免逐帖跳转雪球详情页。
-node scripts/fill_full_text.js --date="$DATE" --platform=weibo || fail=1
+echo "=== 5/5 补全被截断长文 ==="
+# DOM 脚本已在列表页原地展开；仍被判为截断的少数长帖，用浏览器逐条打开详情页补全文，
+# 这是“像人一样开页面”，不是接口翻页；遇到风控会立即记录冷却并停止。
+node scripts/fill_full_text.js --date="$DATE" || fail=1
 
 echo "=== 6/6 Tankers International VLCC fixtures（可选公开源）==="
 # Optional industry source: record its failure explicitly without causing a
