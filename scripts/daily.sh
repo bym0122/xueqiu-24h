@@ -21,8 +21,9 @@ sleep 2
 
 echo "=== 2/5 个股讨论 ==="
 # 接口版 page 翻页到出现昨天才停（2026-12-24 实测：DOM 各仅 10 条，接口版 94/111 条）。
-# 默认只抓讨论列表、不逐帖扫回复（逐帖扫回复请求太多，需要时单独按帖扫）。
-SKIP_REPLIES=1 node scripts/crawl_stock_hot.js $STOCKS || exit 1
+# 回复折中口径：只对 hot[]（点赞>10）的高赞帖扫回复（含楼中楼、只留点赞>10），不逐帖扫普通帖，
+# 兼顾覆盖与请求量（2026-12-24 用户选择）。不做全量帖回复扫描。
+node scripts/crawl_stock_hot.js $STOCKS || exit 1
 node scripts/recover_stock_hot_snapshots.js "$DATE" || fail=1
 sleep 2
 

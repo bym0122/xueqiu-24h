@@ -174,6 +174,7 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert(!dailySource.includes('crawl_xueqiu_author_dom.js'), 'daily should not use DOM-only author crawler (undercounts past one page)');
   assert(/node scripts\/crawl_stock_hot\.js/.test(dailySource), 'daily stock crawl must use paginated API crawler');
   assert(!dailySource.includes('crawl_stock_hot_dom.js'), 'daily should not use DOM-only stock crawler (undercounts heavily)');
+  assert(!dailySource.includes('SKIP_REPLIES=1'), 'daily must scan replies of hot posts (only hot[], compromise)');
   assert(dailySource.includes('crawl_xueqiu_following.js'), 'daily following crawl must use paginated API crawler');
   assert(!dailySource.includes('crawl_xueqiu_following_dom.js'), 'daily should not use DOM-only following crawler (undercounts heavily)');
   for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
