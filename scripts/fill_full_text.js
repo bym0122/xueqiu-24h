@@ -126,7 +126,7 @@ const CDP = process.env.XQ_CDP || 'http://127.0.0.1:9222';
         const id = url.split('/').filter(Boolean).pop();
         info = await evaluate(`(()=>{
           const pageText = document.body.innerText || '';
-          const blocked = /interceptOrigin|aliyun_waf/.test(document.documentElement.innerHTML) || /滑动验证|访问异常|安全验证/.test(pageText.slice(0,800));
+          const blocked = /interceptOrigin|aliyun_waf/.test(document.documentElement.innerHTML) || /滑动验证|访问异常|安全验证|访问提示|请求异常已被安全策略拦截/.test(pageText.slice(0,1200));
           if (blocked) return { blocked: true, reason: 'WAF' };
           if (!location.pathname.endsWith('/' + ${JSON.stringify(id)})) return { error: 'redirect' };
           const el = document.querySelector('.article__bd__detail') || document.querySelector('.article__bd');

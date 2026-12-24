@@ -24,10 +24,14 @@ const os = require("os");
 const path = require("path");
 const fs = require("fs");
 const CRI = require("/data/data/com.termux/files/usr/lib/node_modules/bwb-browser/node_modules/chrome-remote-interface");
+const { assertReady } = require('./access_cooldown');
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+const { execFileSync } = require("child_process");
+let chromeMajor = "155";
+try { chromeMajor = execFileSync("chromium-browser", ["--version"], { encoding: "utf8" }).match(/(\d+)\./)?.[1] || chromeMajor; } catch {}
 const UA =
-  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${chromeMajor}.0.0.0 Safari/537.36`;
 
 const argv = process.argv.slice(2);
 const QUIET = argv.includes("--quiet");
@@ -54,6 +58,8 @@ function finish(code, verdict, detail) {
 }
 
 (async () => {
+  try { assertReady('xueqiu'); }
+  catch (error) { finish(4, 'COOLDOWN', error.message); }
   fs.mkdirSync(PROFILE, { recursive: true });
   for (const f of ["SingletonLock", "SingletonSocket", "SingletonCookie"]) {
     try {

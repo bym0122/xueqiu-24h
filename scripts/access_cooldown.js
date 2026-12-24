@@ -8,7 +8,10 @@ function checkAccess(response, body) {
   // 风控页是 HTML；正常业务响应是 JSON。帖子正文里可能出现「安全验证」这类词，
   // 若对 JSON 也做关键词匹配会误判成 WAF（2026-12-09 实测踩过：130KB 合法 JSON 被当风控）。
   const looksJson = /^\s*[\{\[]/.test(text);
-  const waf = !looksJson && /interceptOrigin|aliyun_waf|滑动验证|安全验证/.test(text);
+  // 雪球 2026-12-24 新版拦截页不再总是出现「安全验证」，而是显示
+  // 「访问提示 / 请求异常已被安全策略拦截」。漏掉它会让外层把 WAF
+  // 当普通抓取缺口，并在 2 秒后重跑整轮。
+  const waf = !looksJson && /interceptOrigin|aliyun_waf|滑动验证|安全验证|访问提示|请求异常已被安全策略拦截/.test(text);
   if (!waf && response.status !== 403 && response.status !== 429) return;
   throw new Error('CRAWL_ACCESS ' + JSON.stringify({
     status: response.status, kind: waf ? 'waf' : response.status === 429 ? 'rate-limit' : 'forbidden',
@@ -38,12 +41,14 @@ function decision(failure, now = Date.now()) {
     }
   }
   if (typeof failure === 'string') {
-    if (/WAF|验证/.test(failure)) failure = { kind: 'waf' };
+    if (/WAF|验证|访问提示|安全策略拦截/.test(failure)) failure = { kind: 'waf' };
     else if (/429/.test(failure)) failure = { status: 429 };
     else return null; // Includes plain 403: do not freeze the platform.
   }
   if (!failure || typeof failure !== 'object') return null;
-  if (failure.kind === 'waf') return { kind: 'waf', until: now + 1800000, source: 'verified-challenge-policy' };
+  // 雪球拦截页明确提示可能需要数小时自动解封。2026-12-24 实测 20 分钟后
+  // 仍被拦，因此使用 2 小时保护窗，宁可漏一轮也不连续撞站点。
+  if (failure.kind === 'waf') return { kind: 'waf', until: now + 7200000, source: 'verified-challenge-2h-policy' };
   if (Number(failure.status) !== 429) return null;
   const base = Number.isFinite(failure.observedAt) ? failure.observedAt : now;
   const specified = retryAfterUntil(failure.retryAfter, base);

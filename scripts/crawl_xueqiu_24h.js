@@ -1,6 +1,8 @@
 const { chromium } = require("playwright");
 const fs = require("fs");
 const path = require("path");
+const { execFileSync } = require("child_process");
+const { assertReady } = require('./access_cooldown');
 
 // Xueqiu 24h crawler — v6 (harvest, don't fight the WAF).
 //
@@ -24,9 +26,11 @@ const path = require("path");
 // still-blocked run reveals the exact structure to target next.
 const USER_ID = process.env.XUEQIU_USER_ID || "9493911686";
 const PROFILE_URL = `https://xueqiu.com/u/${USER_ID}`;
+let chromeMajor = "155";
+try { chromeMajor = execFileSync("chromium-browser", ["--version"], { encoding: "utf8" }).match(/(\d+)\./)?.[1] || chromeMajor; } catch {}
 const UA =
   "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 " +
-  "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  `(KHTML, like Gecko) Chrome/${chromeMajor}.0.0.0 Safari/537.36`;
 const WINDOW_MS = 24 * 3600 * 1000;
 
 function isWithin24hLabel(label) {
@@ -114,6 +118,7 @@ function domScrape(uid) {
 }
 
 (async () => {
+  assertReady('xueqiu');
   const browser = await chromium.launch({
     headless: true,
     args: ["--disable-blink-features=AutomationControlled", "--no-sandbox", "--disable-dev-shm-usage"]

@@ -18,15 +18,18 @@
  *   node scripts/backfill_xueqiu.js --dry                    # 只看能补到什么，不写文件
  */
 "use strict";
-const { spawn } = require("child_process");
+const { spawn, execFileSync } = require("child_process");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const CRI = require("/data/data/com.termux/files/usr/lib/node_modules/bwb-browser/node_modules/chrome-remote-interface");
+const { assertReady } = require('./access_cooldown');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+let chromeMajor = "155";
+try { chromeMajor = execFileSync("chromium-browser", ["--version"], { encoding: "utf8" }).match(/(\d+)\./)?.[1] || chromeMajor; } catch {}
 const UA =
-  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${chromeMajor}.0.0.0 Safari/537.36`;
 const PROFILE = path.join(os.tmpdir(), "xq-profile-" + process.pid);
 const PORT = 9600 + (process.pid % 300);
 
@@ -75,6 +78,7 @@ function normalize(it, uid) {
 }
 
 (async () => {
+  assertReady('xueqiu');
   if (!UIDS.length) {
     console.error("用法: node scripts/backfill_xueqiu.js <uid> [uid…] [--pages N] [--dry]");
     process.exit(1);

@@ -34,6 +34,23 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
       await new Promise((r) => setTimeout(r, 3000));
       console.log("[nav] 页签不在雪球域，已跳回 https://xueqiu.com/");
     }
+    // 先看当前页面本身是否已是雪球拦截页。此前脚本直接继续请求接口，
+    // 接口只返回业务错误 JSON，导致真正的 WAF 没有被写入冷却文件。
+    const accessPage = await send("Runtime.evaluate", {
+      expression: `(() => {
+        const title = document.title || '';
+        const text = (document.body && document.body.innerText || '').slice(0, 2000);
+        return { title, text };
+      })()`,
+      returnByValue: true,
+    });
+    const pageState = accessPage && accessPage.result ? accessPage.result.value : null;
+    if (pageState && /访问提示|请求异常已被安全策略拦截|滑动验证|安全验证/.test(`${pageState.title || ''}\n${pageState.text || ''}`)) {
+      throw new Error('CRAWL_ACCESS ' + JSON.stringify({
+        status: 200, kind: 'waf', retryAfter: null, observedAt: Date.now(),
+        pageTitle: pageState.title || null,
+      }));
+    }
     for (const uid of uids) {
       const expression = `(async () => {
         ${browserPace}

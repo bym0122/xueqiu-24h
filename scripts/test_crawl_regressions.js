@@ -125,7 +125,7 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(decision({ status: 429 }, base).source, 'local-fallback-120s-no-valid-header');
   assert.equal(decision({ status: 429, retryAfter: 'invalid' }, base).until, base + 120000);
   assert.equal(retryAfterUntil('1.5', base), null);
-  assert.equal(decision({ status: 403, kind: 'waf' }, base).until, base + 1800000);
+  assert.equal(decision({ status: 403, kind: 'waf' }, base).until, base + 7200000);
   let rateCalls = 0, rateError;
   try {
     await vm.runInNewContext(at.expression, {
@@ -146,6 +146,7 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
     ok('{"home_timeline":[{"text":"客服说要安全验证"}]}');
     ok('{"posts":[{"text":"滑动验证码怎么过"}]}');
     assert.throws(() => ok('<html><script>function interceptOrigin(){}<\/script></html>'), /CRAWL_ACCESS/);
+    assert.throws(() => ok('<html><title>访问提示 - 雪球</title><body>请求异常已被安全策略拦截</body></html>'), /CRAWL_ACCESS/);
     assert.throws(() => ok('{"a":1}', 403), /CRAWL_ACCESS/);
   }
   const waits = [];
@@ -159,6 +160,13 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   }
   assert(new Set(waits).size > 1, 'pacing must be randomized, not a fixed delay');
   const { needsFull, mergePost, entries, dayFiles } = require('./crawl_integrity');
+  const dailySource = fs.readFileSync(path.join(__dirname, 'daily.sh'), 'utf8');
+  assert(dailySource.includes('crawl_xueqiu_author_dom.js'), 'daily author crawl must use DOM mode');
+  assert(dailySource.includes('crawl_stock_hot_dom.js'), 'daily stock crawl must use DOM mode');
+  assert(dailySource.includes('crawl_xueqiu_following_dom.js'), 'daily following crawl must use DOM mode');
+  assert(!/^node scripts\/crawl_xueqiu_author\.js/m.test(dailySource), 'daily must not call author timeline API crawler');
+  assert(!/^node scripts\/crawl_stock_hot\.js/m.test(dailySource), 'daily must not call stock search/comments API crawler');
+  assert(!/^node scripts\/crawl_xueqiu_following\.js/m.test(dailySource), 'daily must not call following API crawler');
   for (const text of ['摘要…', '摘要...', '摘要...全文', '摘要 展开全文', '']) assert(needsFull({ text }));
   assert(needsFull({ text: 'no suffix but flagged', text_truncated: true }));
   assert(!needsFull({ text: '完整正文。' }));

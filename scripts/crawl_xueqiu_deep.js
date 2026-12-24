@@ -15,15 +15,18 @@
  *   node crawl_xueqiu_deep.js [--repo <path>] [uid...]
  */
 "use strict";
-const { spawn } = require("child_process");
+const { spawn, execFileSync } = require("child_process");
 const fs = require("fs");
 const os = require("os");
 const path = require("path");
 const CRI = require("/data/data/com.termux/files/usr/lib/node_modules/bwb-browser/node_modules/chrome-remote-interface");
+const { assertReady } = require('./access_cooldown');
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+let chromeMajor = "155";
+try { chromeMajor = execFileSync("chromium-browser", ["--version"], { encoding: "utf8" }).match(/(\d+)\./)?.[1] || chromeMajor; } catch {}
 const UA =
-  "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
+  `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${chromeMajor}.0.0.0 Safari/537.36`;
 // 每次跑用独立的 profile：复用同一个目录会把上一轮的 WAF 挑战 cookie 带过来，
 // 结果就是「一直撞验证页」。preflight 用独立 profile 就次次 OK，问题就出在这。
 const PROFILE = path.join(os.tmpdir(), "xq-profile-" + process.pid);
@@ -70,6 +73,7 @@ function normalize(it, uid) {
 }
 
 (async () => {
+  assertReady('xueqiu');
   fs.mkdirSync(PROFILE, { recursive: true });
   for (const f of ["SingletonLock", "SingletonSocket", "SingletonCookie"]) {
     try { fs.unlinkSync(path.join(PROFILE, f)); } catch {}

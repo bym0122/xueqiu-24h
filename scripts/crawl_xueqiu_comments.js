@@ -1,6 +1,10 @@
 const { chromium } = require("playwright");
 const fs = require("fs");
 const path = require("path");
+const { execFileSync } = require("child_process");
+const { assertReady } = require('./access_cooldown');
+let chromeMajor = "155";
+try { chromeMajor = execFileSync("chromium-browser", ["--version"], { encoding: "utf8" }).match(/(\d+)\./)?.[1] || chromeMajor; } catch {}
 
 const POST_URL = (process.env.XUEQIU_POST_URL || "").trim();
 const PAGE_SIZE = 20;
@@ -130,6 +134,7 @@ function mergeById(...arrays) {
 }
 
 (async () => {
+  assertReady('xueqiu');
   let browser = null;
   let outputFile = null;
   let postId = null;
@@ -158,7 +163,7 @@ function mergeById(...arrays) {
 
     browser = await chromium.launch({ headless: true, args: ["--no-sandbox", "--disable-dev-shm-usage", "--disable-blink-features=AutomationControlled"] });
     const context = await browser.newContext({
-      userAgent: "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+      userAgent: `Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/${chromeMajor}.0.0.0 Safari/537.36`,
       locale: "zh-CN", timezoneId: "Asia/Shanghai", viewport: { width: 1440, height: 1000 }
     });
     await context.addInitScript(() => {

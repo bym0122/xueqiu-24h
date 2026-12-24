@@ -17,6 +17,7 @@
 const fs = require("fs");
 const path = require("path");
 const { mergePost } = require('./crawl_integrity');
+const { assertReady, recordBlock, throwIfException } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
 
@@ -39,6 +40,7 @@ const DRY = argv.includes("--dry");
 const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
 
 (async () => {
+  assertReady('xueqiu');
   const list = await (await fetch(`${CDP}/json/list`)).json();
   const page = list.find((t) => t.type === "page");
   if (!page) throw new Error("没有可用的页面，先 xq-browser start");
@@ -74,6 +76,8 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
       const DAY_START = ${dayStartMs};
       const ROUNDS = ${ROUNDS};
       const sleep = (ms) => new Promise((s) => setTimeout(s, ms));
+      const blocked = () => /访问提示|请求异常已被安全策略拦截|滑动验证|安全验证/.test((document.title || '') + '\\n' + (document.body && document.body.innerText || '').slice(0, 2500));
+      if (blocked()) return { ok: false, blocked: true, title: document.title || '' };
 
       // 把「20秒前 / 53分钟前 / 3小时前 / 昨天」换算成毫秒
       const relToMs = (t) => {
@@ -124,6 +128,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
       for (let i = 0; i < ROUNDS; i++) {
         window.scrollTo(0, document.body.scrollHeight);
         await sleep(1800);
+        if (blocked()) return { ok: false, blocked: true, title: document.title || '' };
         rounds++;
         const got = pick();
         if (got.length === prevCount) {
@@ -139,10 +144,9 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     })()`;
 
     const res = await send("Runtime.evaluate", { expression: expr, returnByValue: true, awaitPromise: true });
-    if (res && res.exceptionDetails) {
-      throw new Error(res.exceptionDetails.exception?.description || res.exceptionDetails.text);
-    }
+    throwIfException(res);
     const v = res && res.result ? res.result.value : null;
+    if (v?.blocked) throw new Error('CRAWL_ACCESS ' + JSON.stringify({ status: 200, kind: 'waf', retryAfter: null, observedAt: Date.now(), pageTitle: v.title || null }));
     if (!v || v.ok !== true) throw new Error("抓取失败: " + JSON.stringify(res).slice(0, 400));
 
     const all = v.items || [];
@@ -201,6 +205,7 @@ const dayStartMs = Date.parse(`${today}T00:00:00+08:00`);
     ws.close();
   }
 })().catch((e) => {
+  recordBlock('xueqiu', e.message);
   console.error("ERR: " + e.message);
   process.exit(1);
 });
