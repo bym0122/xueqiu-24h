@@ -85,9 +85,12 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
           const arr = j.statuses || [];
           if (!arr.length) { stop = 'empty'; break; }
           const before = all.size;
-          let minMs = Infinity;
+          // 置顶帖会被放在第一页最前面，created_at 可能是很久以前；若用「本页最小时间」
+          // 判断是否翻到昨天，会被置顶帖骗停、漏掉本页后面今天的帖子（2026-12-24 踩过）。
+          // 改为：本页只要还有今天的帖子就继续翻，整页都没有今天的帖子才算到达边界。
+          let todayInPage = 0;
           for (const s of arr) {
-            if (s.created_at < minMs) minMs = s.created_at;
+            if (Number(s.created_at) >= DAY_START) todayInPage++;
             if (!all.has(String(s.id))) {
               const rt = s.retweeted_status || null;
               const rtPics = rt ? (Array.isArray(rt.pics) ? rt.pics.map((p) => (p && p.url) || p).filter(Boolean) : String(rt.pic || '').split(',').map((x) => x.trim()).filter(Boolean)) : [];
@@ -116,7 +119,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_xueqiu_author.js <ui
               });
             }
           }
-          if (minMs < DAY_START) { stop = 'reached-yesterday'; break; }
+          if (todayInPage === 0) { stop = 'reached-yesterday'; break; }
           // A filtered/short page is NOT an end marker.
           if (all.size === before) { stop = 'no-progress'; break; }
         }

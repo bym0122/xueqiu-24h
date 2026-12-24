@@ -124,10 +124,18 @@ const pause = (min = 2200, max = 4200) => sleep(min + Math.floor(Math.random() *
             await sleep(500 + Math.floor(Math.random() * 700));
           }
         }
-        let rows = collect(), stable = 0, reachedOld = rows.some(x => x.created_ms && x.created_ms < DAY_START);
-        for (let round = 0; round < 40 && !reachedOld; round++) {
-          window.scrollBy({ top: Math.max(500, Math.floor(innerHeight * (0.70 + Math.random() * 0.25))), behavior: 'smooth' });
-          await sleep(2200 + Math.floor(Math.random() * 2200));
+        let rows = collect(), stable = 0;
+        // 边界只看“页面最底部那条”：DOM 顺序是新→旧，正常滚到底时最后一条才代表已翻过当天。
+        // 顶部置顶的昨天老帖不再误触发“已翻到昨天”（2026-12-24 踩过：新人/斯托伯被置顶帖骗停在一屏内）。
+        const bottomOld = (arr) => {
+          if (!arr.length) return false;
+          const last = arr[arr.length - 1];
+          return !!(last.created_ms && last.created_ms < DAY_START);
+        };
+        let reachedOld = bottomOld(rows);
+        for (let round = 0; round < 60 && !reachedOld; round++) {
+          window.scrollBy({ top: Math.max(600, Math.floor(innerHeight * (0.80 + Math.random() * 0.20))), behavior: 'smooth' });
+          await sleep(2400 + Math.floor(Math.random() * 2000));
           if (blocked()) return { ok: false, blocked: true, title: document.title || '' };
           for (const control of [...document.querySelectorAll('article.timeline__item a, article.timeline__item button')]) {
             if (/^(展开|查看)?全文$/.test((control.innerText || '').trim())) {
@@ -138,8 +146,8 @@ const pause = (min = 2200, max = 4200) => sleep(min + Math.floor(Math.random() *
           const next = collect();
           stable = next.length === rows.length ? stable + 1 : 0;
           rows = next;
-          reachedOld = rows.some(x => x.created_ms && x.created_ms < DAY_START);
-          if (stable >= 5) break;
+          reachedOld = bottomOld(rows);
+          if (stable >= 6) break;
         }
         const todayRows = rows.filter(x => x.created_ms >= DAY_START && x.created_ms < DAY_START + 86400000);
         return { ok: true, title: document.title || '', reachedOld, total: rows.length, today: todayRows };
