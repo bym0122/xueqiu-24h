@@ -8,15 +8,24 @@
       "created_at": "2026-12-25T13:13:15.000Z",
       "kind": "status",
       "url": "https://xueqiu.com/1910783512/422374215",
-      "text": "猛禽发动机的难度，需要拆成两个层面来看：研发的“原理突破之难”，和制造的“工程体系之难”。马斯克本人曾估算，为猛禽建立制造体系投入的精力，可能是发动机设计本身的10到100倍。这揭示了猛禽的真正壁垒：它不只是一台设计出来的发动机，更是一个需要从底层冶金、特种合金、增材制造工艺到量...",
+      "text": "猛禽发动机的难度，需要拆成两个层面来看：研发的“原理突破之难”，和制造的“工程体系之难”。马斯克本人曾估算，为猛禽建立制造体系投入的精力，可能是发动机设计本身的10到100倍。这揭示了猛禽的真正壁垒：它不只是一台设计出来的发动机，更是一个需要从底层冶金、特种合金、增材制造工艺到量产质控全部自建的制造系统。 猛禽的难度究竟“难”在哪里？研发之难：站在循环架构的“难度顶点”猛禽是全流量分级燃烧循环的全球首款实用化型号。这个循环的难点在于，它把发动机变成了一个极度耦合的复杂系统：富燃和富氧两个预燃室、两套涡轮泵、以及最终的主燃烧室，必须在极端参数下精确协同。更棘手的是，富氧预燃室中的高温高压氧气会直接冲刷涡轮叶片，任何微小颗粒的撞击都可能点燃金属部件。这迫使工程师必须在“牺牲性能放大间隙”和“从底层发明抗氧燃爆特种合金”之间做出抉择，而SpaceX选择了后者，这意味着材料科学层面的从零突破。制造之难：从“实验室可行”到“工厂可造”的鸿沟猛禽3的外观看起来比前代简洁得多，但内部制造反而更复杂，大量结构依赖高度定制的金属增材制造（3D打印）工艺。其核心部件，如涡轮泵和燃烧室，大量采用3D打印的单晶超合金，需要承受1650°C至1980°C的极端高温。燃烧室压力已推到350 bar，而国内同期水平约100 bar，差距的根源被归结为工业体系底层冶金能力，而非单纯的产能。SpaceX甚至为此自建涡轮叶片铸造厂，以掌控单晶镍基超合金的铸造环节。最终，这种制造体系实现了单月产能突破100台、单台发动机可在单个工作日内完成制造的量产节奏。人类工业制造品的“难度对标”如果把“难度”定义为在极端物理条件下，以可重复的精度制造出可靠产品，那么猛禽的对手不在火箭领域，而在几个同样触及人类工程极限的行业。航空发动机（涡扇发动机）：时间维度上的极限，比猛禽更苛刻在材料与工艺层面，两者高度相似：都涉及镍基高温合金、单晶叶片、复杂内腔铸件和极端热机械应力。但核心差异在于时间维度。火箭发动机只需在几分钟内保持极限性能，而一台商用涡扇发动机需要连续工作数万小时不出大修。这意味着航空发动机的难点在于疲劳、蠕变和长期可靠性的验证，其制造精度和全流程质控体系（每道工序误差控制在0.1微米以内，并需全流程误差补偿）的严苛程度，在“持久”这个维度上超越了猛禽的“爆发”。EUV光刻机：精度维度上的极限，是另一种“极端制造”猛禽的难在于“承受极端”，EUV光刻机的难在于“创造极端精度”。其反射镜的表面精度需要达到原子级别，光源系统需要以每秒10万个激光脉冲轰击以每秒5万滴速度喷出的锡液滴，且整个光路必须在超高真空中运行。ASML为攻克EUV耗时16年、投入约100亿美元，其研发的系统集成复杂度（将来自Zeiss的原子级精度光学系统、激光等离子体光源、超精密机械与控制整合为一台可量产设备）与猛禽的制造体系搭建在量级上相当。但两者的“难”的性质不同：光刻机是精度与集成的极限，猛禽是材料与工艺的极限。粒子加速器 / 核聚变装置（如LHC、ITER）：系统规模与集成上的极限大型粒子加速器（如LHC）和核聚变实验堆（如ITER）代表了超大规模、超多部件、超高定制化的系统集成极限。LHC的建造涉及全球200多家制造商，ITER的真空室内壁需要安装至少六层相互叠加的“系统层”，每层由数千个定制化零部件构成，作业空间狭小，对装配精度要求极高。它们的难度更多体现在项目管理、供应链协调和极端复杂系统的装配集成上，而非像猛禽那样，将难度压缩在单台机器内部，并追求批量化的可制造性。总结：猛禽的独特性在于“极限的叠加”如果只比单一维度的极限，航空发动机在“持久可靠性”上更难，EUV光刻机在“精度与集成”上更难，大型科学装置在“系统规模”上更难。但猛禽的独特之处在于，它在一个单台机器的尺度内，同时叠加了几种通常分散在不同行业的极限：全流量分级燃烧的架构复杂度（类似核聚变装置的耦合系统）、富氧环境下的特种冶金与3D打印工艺（类似航空发动机的材料挑战）、350 bar的极端室压（超越绝大多数现役火箭发动机），以及单日一台的批量化制造目标（这是大型科学装置和光刻机不具备的）。它真正的“难”，是把这些原本属于“极端制造”不同分支的挑战，压缩进了一个需要被高频次、低成本、规模化生产的工业产品里。从这个意义上说，猛禽在人类工业制造品中占据的是一个复合极限的位置，很难用某一个单一产品来完全对标。",
       "text_truncated": false,
-      "likes": 5,
+      "likes": 9,
       "comments": 0,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
       "retweeted_status": null,
-      "text_full": false
+      "text_full": false,
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 21:13:15",
+      "like_count": 9,
+      "reply_count": 0,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "45分钟前",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422373939",
@@ -25,7 +34,7 @@
       "url": "https://xueqiu.com/1910783512/422373939",
       "text": "回复@驹哥哥: 了解一下马斯克的spacex的猛禽发动机的研发过程和技术难度。//@驹哥哥:回复@看好股市的新人:发电设备，电网都没有怎么让制造业重回巅峰？然后下游摊薄人群就4亿人口？ai能够生产出制造业的什么东西？直接ai突破以后1生2，2生3，3生万物的时间需要几年？基础设施投入可以直接跳过？",
       "text_truncated": false,
-      "likes": 3,
+      "likes": 4,
       "comments": 2,
       "retweets": 0,
       "symbol": null,
@@ -39,7 +48,16 @@
         "text": "中国搞AI，本质还是想着，用AI，更低的成本，更快的生产更多的商品，然后卖到全世界赚钱。美国搞AI，本质就是卖AI赚钱。",
         "text_truncated": false,
         "pics": []
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 21:10:13",
+      "like_count": 4,
+      "reply_count": 2,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "48分钟前",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422369247",
@@ -48,7 +66,7 @@
       "url": "https://xueqiu.com/1910783512/422369247",
       "text": "美国搞AI目的是重回制造业巅峰。",
       "text_truncated": false,
-      "likes": 13,
+      "likes": 14,
       "comments": 8,
       "retweets": 0,
       "symbol": null,
@@ -62,7 +80,16 @@
         "text": "中国搞AI，本质还是想着，用AI，更低的成本，更快的生产更多的商品，然后卖到全世界赚钱。美国搞AI，本质就是卖AI赚钱。",
         "text_truncated": false,
         "pics": []
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 20:08:48",
+      "like_count": 14,
+      "reply_count": 8,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 20:08",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422367903",
@@ -76,7 +103,16 @@
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
-      "retweeted_status": null
+      "retweeted_status": null,
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 19:53:30",
+      "like_count": 27,
+      "reply_count": 0,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "今天 19:53",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422349527",
@@ -101,7 +137,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 17:04:29",
+      "like_count": 6,
+      "reply_count": 2,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 17:04",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422349187",
@@ -124,7 +169,16 @@
         "text": "拿着基本面好的股票下跌，大家要多担待。你们的股票即使跌了，还有基本面，其它股票，如果再跌，啥都没有了。多理解。",
         "text_truncated": false,
         "pics": []
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 17:01:05",
+      "like_count": 10,
+      "reply_count": 8,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 17:01",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422348881",
@@ -149,7 +203,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 16:59:05",
+      "like_count": 4,
+      "reply_count": 0,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 16:59",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422348743",
@@ -158,12 +221,21 @@
       "url": "https://xueqiu.com/1910783512/422348743",
       "text": "拿着基本面好的股票下跌，大家要多担待。你们的股票即使跌了，还有基本面，其它股票，如果再跌，啥都没有了。多理解。",
       "text_truncated": false,
-      "likes": 31,
+      "likes": 32,
       "comments": 13,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
-      "retweeted_status": null
+      "retweeted_status": null,
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 16:57:57",
+      "like_count": 32,
+      "reply_count": 13,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "今天 16:57",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422347737",
@@ -177,7 +249,16 @@
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
-      "retweeted_status": null
+      "retweeted_status": null,
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 16:50:14",
+      "like_count": 27,
+      "reply_count": 1,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "今天 16:50",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422346721",
@@ -227,7 +308,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 16:34:52",
+      "like_count": 12,
+      "reply_count": 18,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 16:34",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422323158",
@@ -241,7 +331,16 @@
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
-      "retweeted_status": null
+      "retweeted_status": null,
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 14:31:52",
+      "like_count": 61,
+      "reply_count": 6,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "今天 14:31",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422320201",
@@ -266,7 +365,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2abd7736cb65b3fda2003c.jpg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 14:19:00",
+      "like_count": 28,
+      "reply_count": 2,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 14:19",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422319585",
@@ -291,7 +399,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2ab7dace6b4373fdb83f69.jpeg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 14:16:22",
+      "like_count": 18,
+      "reply_count": 2,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 14:16",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422318362",
@@ -316,7 +433,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2ab7dace6b4373fdb83f69.jpeg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 14:11:03",
+      "like_count": 12,
+      "reply_count": 1,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 14:11",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422316894",
@@ -341,7 +467,16 @@
         "pics": [
           "https://xqimg.imedao.com/1a2ab7dace6b4373fdb83f69.jpeg"
         ]
-      }
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/25 14:04:43",
+      "like_count": 11,
+      "reply_count": 5,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 14:04",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422300413",
@@ -370,11 +505,11 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 12:43:07",
-      "like_count": 15,
-      "reply_count": 2,
+      "like_count": 21,
+      "reply_count": 12,
       "retweet_count": 0,
       "is_retweet": true,
-      "time_before": "58分钟前",
+      "time_before": "今天 12:43",
       "recovered_from": "following-cross-check"
     },
     {
@@ -385,7 +520,7 @@
       "text": "回复@羚羊快跑: 老头干它，是因为要把油价搞下来吗？ 而国会要阻止老头干它，由头只能是把油价搞下来。//@羚羊快跑:回复@看好股市的新人:不是很理解 那小波这段时间不应该配合把油价降下来，然后明年美军就没经费干他了",
       "text_truncated": false,
       "likes": 11,
-      "comments": 4,
+      "comments": 5,
       "retweets": 0,
       "symbol": null,
       "retweet_from": "看好股市的新人",
@@ -402,8 +537,8 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 11:18:00",
-      "like_count": 10,
-      "reply_count": 4,
+      "like_count": 11,
+      "reply_count": 5,
       "retweet_count": 0,
       "is_retweet": true,
       "time_before": "今天 11:18",
@@ -416,8 +551,8 @@
       "url": "https://xueqiu.com/1910783512/422256734",
       "text": "油价如果在明年3月之前不创新高，民主党把控的国会就没有足够的由头推动，新一年度临时拨款法案把限制对伊朗动手相关条款加进去。留给小波的时间，并不多了。",
       "text_truncated": false,
-      "likes": 27,
-      "comments": 10,
+      "likes": 28,
+      "comments": 11,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
@@ -425,8 +560,8 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 09:41:30",
-      "like_count": 26,
-      "reply_count": 10,
+      "like_count": 28,
+      "reply_count": 11,
       "retweet_count": 0,
       "is_retweet": false,
       "time_before": "今天 09:41",
@@ -439,7 +574,7 @@
       "url": "https://xueqiu.com/1910783512/422249336",
       "text": "回复@原油快递师: 从mate40PRO，到X5，用了十几年了。//@原油快递师:回复@看好股市的新人:新人总换华为啦？",
       "text_truncated": false,
-      "likes": 9,
+      "likes": 10,
       "comments": 0,
       "retweets": 0,
       "symbol": null,
@@ -459,7 +594,7 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 09:04:32",
-      "like_count": 8,
+      "like_count": 10,
       "reply_count": 0,
       "retweet_count": 0,
       "is_retweet": true,
@@ -473,7 +608,7 @@
       "url": "https://xueqiu.com/1910783512/422249230",
       "text": "回复@药妈无形我有型: 美国经济基本面这么强劲，可以炒的标的这么多，美股油运股今年以来的表现，也几乎是独一档的存在。大A经济基本面这么差，油运基本面可以说独领风骚，全球唯二的现货比例超过80%，运力全球前三的标的，走成这样，实在是心有不服。//@药妈无形我有型:回复@看好股市的新人:fro悄咪咪都要新高了",
       "text_truncated": false,
-      "likes": 23,
+      "likes": 24,
       "comments": 1,
       "retweets": 0,
       "symbol": null,
@@ -493,7 +628,7 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 09:03:29",
-      "like_count": 23,
+      "like_count": 24,
       "reply_count": 1,
       "retweet_count": 0,
       "is_retweet": true,
@@ -507,7 +642,7 @@
       "url": "https://xueqiu.com/1910783512/422248275",
       "text": "回复@永远都在高切低: 接受批评//@永远都在高切低:回复@看好股市的新人:少一点好，新人兄有的时候确实话太多了。",
       "text_truncated": false,
-      "likes": 6,
+      "likes": 7,
       "comments": 4,
       "retweets": 0,
       "symbol": null,
@@ -527,7 +662,7 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 08:53:49",
-      "like_count": 6,
+      "like_count": 7,
       "reply_count": 4,
       "retweet_count": 0,
       "is_retweet": true,
@@ -541,7 +676,7 @@
       "url": "https://xueqiu.com/1910783512/422246736",
       "text": "回复@平安是福2019: 说的少，股价涨，说的多，股价跌，你们希望我说的多，还是少？//@平安是福2019:回复@看好股市的新人:总比闷在心里好.",
       "text_truncated": false,
-      "likes": 16,
+      "likes": 17,
       "comments": 15,
       "retweets": 0,
       "symbol": null,
@@ -561,7 +696,7 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 08:35:07",
-      "like_count": 16,
+      "like_count": 17,
       "reply_count": 15,
       "retweet_count": 0,
       "is_retweet": true,
@@ -575,7 +710,7 @@
       "url": "https://xueqiu.com/1910783512/422246372",
       "text": "回复@平安是福2019: 我主要是总忍不住话痨。//@平安是福2019:回复@钱立兵:如果股价涨了很多,他乐观.就要注意短线回调.. 现在股价回调了这么多,他乐观,我也乐观.",
       "text_truncated": false,
-      "likes": 6,
+      "likes": 7,
       "comments": 19,
       "retweets": 0,
       "symbol": null,
@@ -595,7 +730,7 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 08:29:53",
-      "like_count": 6,
+      "like_count": 7,
       "reply_count": 19,
       "retweet_count": 0,
       "is_retweet": true,
@@ -609,7 +744,7 @@
       "url": "https://xueqiu.com/1910783512/422244556",
       "text": "会实现吗？我发觉，每次我变得乐观，股价就见顶，这一次，依旧如此吗？现在，我到底是悲观，还是乐观呢？",
       "text_truncated": false,
-      "likes": 41,
+      "likes": 42,
       "comments": 47,
       "retweets": 0,
       "symbol": null,
@@ -618,7 +753,7 @@
       "author": "看好股市的新人",
       "author_id": 1910783512,
       "created_at_bj": "2026/12/25 08:00:49",
-      "like_count": 39,
+      "like_count": 42,
       "reply_count": 47,
       "retweet_count": 0,
       "is_retweet": false,
@@ -632,5 +767,10 @@
   "post_count": 25,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary"
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-25T14:02:55.418Z",
+    "observed": 1086,
+    "added": 0
+  }
 }

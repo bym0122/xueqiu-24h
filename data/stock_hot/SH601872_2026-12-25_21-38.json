@@ -285,13 +285,30 @@
       "like": 18,
       "comment": 6,
       "retweet": 0,
-      "text": "$招商轮船(SH601872)$ 收盘结算，今天所有帐户合计的T收益超过1.2W，总持仓量和昨天一样，一股不多，一股未少，再发一次交易Ps图吧，让主力看到就该把他气死了…",
+      "text": "$招商轮船(SH601872)$ 收盘结算\n，\n今天所有帐户合计的T收益超过1.2W\n，\n总持仓量和昨天一样\n，\n一股不多\n，\n一股未少\n，\n再发一次交易Ps图吧\n，\n让主力看到就该把他气死了…",
       "text_truncated": false,
       "link": "https://xueqiu.com/9715855819/422330575",
       "replies_scanned": 6,
       "replies_total": 3,
       "replies_stop": "below-threshold",
-      "replies_hot": []
+      "replies_hot": [],
+      "text_before_full": "$招商轮船(SH601872)$ 收盘结算，今天所有帐户合计的T收益超过1.2W，总持仓量和昨天一样，一股不多，一股未少，再发一次交易Ps图吧，让主力看到就该把他气死了…",
+      "text_full": true,
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-25T14:03:11.961Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [
+        {
+          "url": "https://xqimg.imedao.com/1a2ac03abd7be4a3fe7e61aa.jpeg!800.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xqimg.imedao.com/1a2ac03c623be4c3fe685c12.jpeg!800.jpg",
+          "alt": ""
+        }
+      ],
+      "image_only": false
     },
     {
       "id": "422326931",
@@ -929,9 +946,17 @@
       "like": 1,
       "comment": 0,
       "retweet": 0,
-      "text": "$招商轮船(SH601872)$ 我觉得今天能红就不错，就怕美股跌的时候咱们double…",
+      "text": "$招商轮船(SH601872)$ 我觉得今天能红就不错\n，\n就怕美股跌的时候咱们double…",
       "text_truncated": false,
-      "link": "https://xueqiu.com/9041562686/422271682"
+      "link": "https://xueqiu.com/9041562686/422271682",
+      "text_before_full": "$招商轮船(SH601872)$ 我觉得今天能红就不错，就怕美股跌的时候咱们double…",
+      "text_full": true,
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-25T05:34:42.449Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [],
+      "image_only": false
     },
     {
       "id": "422270787",
@@ -1640,13 +1665,30 @@
       "user": "me不是T神",
       "created_at": "2026-12-25T07:04:37.000Z",
       "date": "2026/12/25 15:04:37",
-      "text": "$招商轮船(SH601872)$ 收盘结算，今天所有帐户合计的T收益超过1.2W，总持仓量和昨天一样，一股不多，一股未少，再发一次交易Ps图吧，让主力看到就该把他气死了…",
+      "text": "$招商轮船(SH601872)$ 收盘结算\n，\n今天所有帐户合计的T收益超过1.2W\n，\n总持仓量和昨天一样\n，\n一股不多\n，\n一股未少\n，\n再发一次交易Ps图吧\n，\n让主力看到就该把他气死了…",
       "text_truncated": false,
       "link": "https://xueqiu.com/9715855819/422330575",
       "replies_scanned": 6,
       "replies_total": 3,
       "replies_stop": "below-threshold",
-      "replies_hot": []
+      "replies_hot": [],
+      "text_before_full": "$招商轮船(SH601872)$ 收盘结算，今天所有帐户合计的T收益超过1.2W，总持仓量和昨天一样，一股不多，一股未少，再发一次交易Ps图吧，让主力看到就该把他气死了…",
+      "text_full": true,
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-25T14:03:11.961Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [
+        {
+          "url": "https://xqimg.imedao.com/1a2ac03abd7be4a3fe7e61aa.jpeg!800.jpg",
+          "alt": ""
+        },
+        {
+          "url": "https://xqimg.imedao.com/1a2ac03c623be4c3fe685c12.jpeg!800.jpg",
+          "alt": ""
+        }
+      ],
+      "image_only": false
     },
     {
       "like": 17,

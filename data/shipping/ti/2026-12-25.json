@@ -299,6 +299,78 @@
         "updated": [],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-25T22:03:15+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 62,
+      "status_counts": {
+        "On Subs": 11,
+        "Fixed": 44,
+        "Failed": 7
+      },
+      "latest_publication_timestamp": "2026-12-23T15:13:13",
+      "comparison_file": "2026-12-25.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [
+          {
+            "id": "7e85ef60-a8c9-4c2a-911e-293e2e048a1e",
+            "vessel": "DHT Bronco (2018)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 316,734",
+                "to": "USD 316,367"
+              }
+            }
+          },
+          {
+            "id": "22d9b36f-78c6-4255-85cb-0d847dc53545",
+            "vessel": "Kalamos I (2026)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 362,174",
+                "to": "USD 361,539"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "362K/Day",
+                "to": "361K/Day"
+              }
+            }
+          },
+          {
+            "id": "99848e34-826d-4030-bf17-901f4282a1cb",
+            "vessel": "Eagle Veracruz (2024)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 233,695",
+                "to": "USD 233,614"
+              }
+            }
+          },
+          {
+            "id": "9ad26805-30a6-4aec-9e7c-a417d49ab14e",
+            "vessel": "Kallista (2010)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 207,994",
+                "to": "USD 217,637"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "207K/Day",
+                "to": "217K/Day"
+              },
+              "total_days": {
+                "from": "44.44 days",
+                "to": "42.32 days"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
     }
   ],
   "records": [
@@ -601,9 +673,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 316,734",
+      "actual_tce_per_day": "USD 316,367",
       "tce_per_day_inc_idle": "316K/Day",
-      "tce_per_day_ex_idle": "USD 334,296",
+      "tce_per_day_ex_idle": "USD 333,913",
       "total_days": "53.86 days",
       "rv_days": "51.07 days",
       "idle_days": null,
@@ -706,11 +778,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 362,174",
-      "tce_per_day_inc_idle": "362K/Day",
-      "tce_per_day_ex_idle": "USD 313,380",
+      "actual_tce_per_day": "USD 361,539",
+      "tce_per_day_inc_idle": "361K/Day",
+      "tce_per_day_ex_idle": "USD 324,622",
       "total_days": "47.03 days",
-      "rv_days": "53.89 days",
+      "rv_days": "51.92 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -881,11 +953,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 233,695",
+      "actual_tce_per_day": "USD 233,614",
       "tce_per_day_inc_idle": "233K/Day",
-      "tce_per_day_ex_idle": "USD 273,188",
+      "tce_per_day_ex_idle": "USD 275,240",
       "total_days": "77.51 days",
-      "rv_days": " days",
+      "rv_days": "66.64 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1966,11 +2038,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 207,994",
-      "tce_per_day_inc_idle": "207K/Day",
-      "tce_per_day_ex_idle": "USD 233,230",
-      "total_days": "44.44 days",
-      "rv_days": "39.73 days",
+      "actual_tce_per_day": "USD 217,637",
+      "tce_per_day_inc_idle": "217K/Day",
+      "tce_per_day_ex_idle": "USD 245,502",
+      "total_days": "42.32 days",
+      "rv_days": "37.61 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
