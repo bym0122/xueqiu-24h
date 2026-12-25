@@ -4,14 +4,354 @@
   "window": "today",
   "posts": [
     {
+      "id": "422374215",
+      "created_at": "2026-12-25T13:13:15.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/422374215",
+      "text": "猛禽发动机的难度，需要拆成两个层面来看：研发的“原理突破之难”，和制造的“工程体系之难”。马斯克本人曾估算，为猛禽建立制造体系投入的精力，可能是发动机设计本身的10到100倍。这揭示了猛禽的真正壁垒：它不只是一台设计出来的发动机，更是一个需要从底层冶金、特种合金、增材制造工艺到量...",
+      "text_truncated": false,
+      "likes": 5,
+      "comments": 0,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "text_full": false
+    },
+    {
+      "id": "422373939",
+      "created_at": "2026-12-25T13:10:13.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422373939",
+      "text": "回复@驹哥哥: 了解一下马斯克的spacex的猛禽发动机的研发过程和技术难度。//@驹哥哥:回复@看好股市的新人:发电设备，电网都没有怎么让制造业重回巅峰？然后下游摊薄人群就4亿人口？ai能够生产出制造业的什么东西？直接ai突破以后1生2，2生3，3生万物的时间需要几年？基础设施投入可以直接跳过？",
+      "text_truncated": false,
+      "likes": 3,
+      "comments": 2,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "钓鱼蜜-布莱恩特",
+      "retweeted_status": {
+        "id": "422369113",
+        "author": "钓鱼蜜-布莱恩特",
+        "author_id": "2144421443",
+        "created_at": "2026-12-25T12:06:52.000Z",
+        "url": "https://xueqiu.com/2144421443/422369113",
+        "text": "中国搞AI，本质还是想着，用AI，更低的成本，更快的生产更多的商品，然后卖到全世界赚钱。美国搞AI，本质就是卖AI赚钱。",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422369247",
+      "created_at": "2026-12-25T12:08:48.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422369247",
+      "text": "美国搞AI目的是重回制造业巅峰。",
+      "text_truncated": false,
+      "likes": 13,
+      "comments": 8,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "钓鱼蜜-布莱恩特",
+      "retweeted_status": {
+        "id": "422369113",
+        "author": "钓鱼蜜-布莱恩特",
+        "author_id": "2144421443",
+        "created_at": "2026-12-25T12:06:52.000Z",
+        "url": "https://xueqiu.com/2144421443/422369113",
+        "text": "中国搞AI，本质还是想着，用AI，更低的成本，更快的生产更多的商品，然后卖到全世界赚钱。美国搞AI，本质就是卖AI赚钱。",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422367903",
+      "created_at": "2026-12-25T11:53:30.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/422367903",
+      "text": "未来，所有的行业都要用周期的视角看待，能够豁免的，少之又少。因为AI将重构人类社会。同时有的地区，经济将整体进入一个新的周期。",
+      "text_truncated": false,
+      "likes": 27,
+      "comments": 0,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null
+    },
+    {
+      "id": "422349527",
+      "created_at": "2026-12-25T09:04:29.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422349527",
+      "text": "回复@剑王子123: 废柴如果还能产生燃料价值，赶紧烧了。//@剑王子123:回复@看好股市的新人:如果这样，大家死的更惨",
+      "text_truncated": false,
+      "likes": 6,
+      "comments": 2,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "剑王子123",
+      "retweeted_status": {
+        "id": "422340398",
+        "author": "剑王子123",
+        "author_id": "2241249492",
+        "created_at": "2026-12-25T07:57:58.000Z",
+        "url": "https://xueqiu.com/2241249492/422340398",
+        "text": "7000多万居然把一个大央企砸跌停，天山股份以前也是超级牛股啊，也是成交热门啊。可见现在的流动性多么可怕了。真正流动性都被套死在TMT里面了，太可怕了。",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "422349187",
+      "created_at": "2026-12-25T09:01:05.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422349187",
+      "text": "回复@奈文摩尔的微笑: 没了//@奈文摩尔的微笑:回复@看好股市的新人:油运多少仓位呀",
+      "text_truncated": false,
+      "likes": 10,
+      "comments": 8,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "看好股市的新人",
+      "retweeted_status": {
+        "id": "422348743",
+        "author": "看好股市的新人",
+        "author_id": "1910783512",
+        "created_at": "2026-12-25T08:57:57.000Z",
+        "url": "https://xueqiu.com/1910783512/422348743",
+        "text": "拿着基本面好的股票下跌，大家要多担待。你们的股票即使跌了，还有基本面，其它股票，如果再跌，啥都没有了。多理解。",
+        "text_truncated": false,
+        "pics": []
+      }
+    },
+    {
+      "id": "422348881",
+      "created_at": "2026-12-25T08:59:05.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422348881",
+      "text": "回复@大道至简快跑: 面退取消，还怕没人接盘？//@大道至简快跑:回复@看好股市的新人:现在卖股化债都没有接盘的，能卖的早就“砸锅卖铁”卖了三年了，兜里比脸还干净。左手倒右手那种伎俩，现在也不好用了。",
+      "text_truncated": false,
+      "likes": 4,
+      "comments": 0,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "剑王子123",
+      "retweeted_status": {
+        "id": "422340398",
+        "author": "剑王子123",
+        "author_id": "2241249492",
+        "created_at": "2026-12-25T07:57:58.000Z",
+        "url": "https://xueqiu.com/2241249492/422340398",
+        "text": "7000多万居然把一个大央企砸跌停，天山股份以前也是超级牛股啊，也是成交热门啊。可见现在的流动性多么可怕了。真正流动性都被套死在TMT里面了，太可怕了。",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "422348743",
+      "created_at": "2026-12-25T08:57:57.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/422348743",
+      "text": "拿着基本面好的股票下跌，大家要多担待。你们的股票即使跌了，还有基本面，其它股票，如果再跌，啥都没有了。多理解。",
+      "text_truncated": false,
+      "likes": 31,
+      "comments": 13,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null
+    },
+    {
+      "id": "422347737",
+      "created_at": "2026-12-25T08:50:14.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/422347737",
+      "text": "可以正面聊的行业，越来越少，而聊行业的负面，吃力不讨好，尽得罪人。好尴尬。",
+      "text_truncated": false,
+      "likes": 27,
+      "comments": 1,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null
+    },
+    {
+      "id": "422346721",
+      "created_at": "2026-12-25T08:42:30.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422346721",
+      "text": "回复@剑王子123: 咋出清啊，地方还指望卖股化债呢，都出清了，拿啥化债呢？ 规则一改，面退股全面大幅反弹，牛市可期//@剑王子123:回复@看好股市的新人:应该不会，其实这次我个人认为是出清的好时机，希望国家队不要再捣乱了。这个时候不出清。未来会更加惨。",
+      "text_truncated": false,
+      "likes": 12,
+      "comments": 8,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "剑王子123",
+      "retweeted_status": {
+        "id": "422340398",
+        "author": "剑王子123",
+        "author_id": "2241249492",
+        "created_at": "2026-12-25T07:57:58.000Z",
+        "url": "https://xueqiu.com/2241249492/422340398",
+        "text": "7000多万居然把一个大央企砸跌停，天山股份以前也是超级牛股啊，也是成交热门啊。可见现在的流动性多么可怕了。真正流动性都被套死在TMT里面了，太可怕了。",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "422345657",
+      "created_at": "2026-12-25T08:34:52.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422345657",
+      "text": "大家觉得面退会改吗？",
+      "text_truncated": false,
+      "likes": 12,
+      "comments": 18,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "剑王子123",
+      "retweeted_status": {
+        "id": "422340398",
+        "author": "剑王子123",
+        "author_id": "2241249492",
+        "created_at": "2026-12-25T07:57:58.000Z",
+        "url": "https://xueqiu.com/2241249492/422340398",
+        "text": "7000多万居然把一个大央企砸跌停，天山股份以前也是超级牛股啊，也是成交热门啊。可见现在的流动性多么可怕了。真正流动性都被套死在TMT里面了，太可怕了。",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ac34dd84b3fe3fd73a24c.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "422323158",
+      "created_at": "2026-12-25T06:31:52.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/1910783512/422323158",
+      "text": "AI时代，需要的能力是不一样的。周围的一位年轻人，本科上交，大三的时候，自己联系，去伯克利交流了一年，回来的时候，系里的老师说，你必须把本校欠的学分补齐，否则要晚毕业。这位同学就和老师各种交涉，最后按时毕业，也没补学分。研究生去了卡耐基梅隆，最牛的专业之一，利用本科假期打工挣的钱，交研究生的学费，一年10万刀不止。刚去卡耐，觉得跟的导师不行，自己换了一导师，新的导师有钱，芯片多。研究生的必修课，他觉得没用的，就用claude自己去跑，去完成作业，空下来的时间，一门心思去搞他觉得有用的科研。",
+      "text_truncated": false,
+      "likes": 61,
+      "comments": 6,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null
+    },
+    {
+      "id": "422320201",
+      "created_at": "2026-12-25T06:19:00.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422320201",
+      "text": "果然是A",
+      "text_truncated": false,
+      "likes": 28,
+      "comments": 2,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "西峯",
+      "retweeted_status": {
+        "id": "422319696",
+        "author": "西峯",
+        "author_id": "1025819408",
+        "created_at": "2026-12-25T06:16:52.000Z",
+        "url": "https://xueqiu.com/1025819408/422319696",
+        "text": "每年我们都有点记忆，有些年的记忆更加深刻。",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2abd7736cb65b3fda2003c.jpg"
+        ]
+      }
+    },
+    {
+      "id": "422319585",
+      "created_at": "2026-12-25T06:16:22.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422319585",
+      "text": "回复@ventuno: 当主力习惯于看底牌，改规则，它还会有预判能力吗？//@ventuno:回复@看好股市的新人:为什么我们的主力和美股比这么拧巴",
+      "text_truncated": false,
+      "likes": 18,
+      "comments": 2,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "非飞飞_ng",
+      "retweeted_status": {
+        "id": "422299887",
+        "author": "非飞飞_ng",
+        "author_id": "9162168391",
+        "created_at": "2026-12-25T04:37:56.000Z",
+        "url": "https://xueqiu.com/9162168391/422299887",
+        "text": "还差什么 ？",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ab7dace6b4373fdb83f69.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "422318362",
+      "created_at": "2026-12-25T06:11:03.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422318362",
+      "text": "回复@吴彦袓: 拿未来10年的可预期股息率贴现嘛。 说得好像大A真有可持续业绩的行业和公司。//@吴彦袓:回复@看好股市的新人:股息得可持续，不可持续的高股息没有意义，当年海狗就是这么被歧视的。",
+      "text_truncated": false,
+      "likes": 12,
+      "comments": 1,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "非飞飞_ng",
+      "retweeted_status": {
+        "id": "422299887",
+        "author": "非飞飞_ng",
+        "author_id": "9162168391",
+        "created_at": "2026-12-25T04:37:56.000Z",
+        "url": "https://xueqiu.com/9162168391/422299887",
+        "text": "还差什么 ？",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ab7dace6b4373fdb83f69.jpeg"
+        ]
+      }
+    },
+    {
+      "id": "422316894",
+      "created_at": "2026-12-25T06:04:43.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/422316894",
+      "text": "回复@绿茵奔放: A股有比油运股息率还高的？//@绿茵奔放:回复@看好股市的新人:主力怎么感觉让你说的像冤大头。希望公司积极回购注销，多分红",
+      "text_truncated": false,
+      "likes": 11,
+      "comments": 5,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "非飞飞_ng",
+      "retweeted_status": {
+        "id": "422299887",
+        "author": "非飞飞_ng",
+        "author_id": "9162168391",
+        "created_at": "2026-12-25T04:37:56.000Z",
+        "url": "https://xueqiu.com/9162168391/422299887",
+        "text": "还差什么 ？",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2ab7dace6b4373fdb83f69.jpeg"
+        ]
+      }
+    },
+    {
       "id": "422300413",
       "created_at": "2026-12-25T04:43:07.000Z",
       "kind": "retweet",
       "url": "https://xueqiu.com/1910783512/422300413",
       "text": "主力",
       "text_truncated": false,
-      "likes": 15,
-      "comments": 2,
+      "likes": 21,
+      "comments": 12,
       "retweets": 0,
       "symbol": null,
       "retweet_from": "非飞飞_ng",
@@ -44,7 +384,7 @@
       "url": "https://xueqiu.com/1910783512/422286813",
       "text": "回复@羚羊快跑: 老头干它，是因为要把油价搞下来吗？ 而国会要阻止老头干它，由头只能是把油价搞下来。//@羚羊快跑:回复@看好股市的新人:不是很理解 那小波这段时间不应该配合把油价降下来，然后明年美军就没经费干他了",
       "text_truncated": false,
-      "likes": 10,
+      "likes": 11,
       "comments": 4,
       "retweets": 0,
       "symbol": null,
@@ -76,7 +416,7 @@
       "url": "https://xueqiu.com/1910783512/422256734",
       "text": "油价如果在明年3月之前不创新高，民主党把控的国会就没有足够的由头推动，新一年度临时拨款法案把限制对伊朗动手相关条款加进去。留给小波的时间，并不多了。",
       "text_truncated": false,
-      "likes": 26,
+      "likes": 27,
       "comments": 10,
       "retweets": 0,
       "symbol": null,
@@ -99,7 +439,7 @@
       "url": "https://xueqiu.com/1910783512/422249336",
       "text": "回复@原油快递师: 从mate40PRO，到X5，用了十几年了。//@原油快递师:回复@看好股市的新人:新人总换华为啦？",
       "text_truncated": false,
-      "likes": 8,
+      "likes": 9,
       "comments": 0,
       "retweets": 0,
       "symbol": null,
@@ -269,7 +609,7 @@
       "url": "https://xueqiu.com/1910783512/422244556",
       "text": "会实现吗？我发觉，每次我变得乐观，股价就见顶，这一次，依旧如此吗？现在，我到底是悲观，还是乐观呢？",
       "text_truncated": false,
-      "likes": 39,
+      "likes": 41,
       "comments": 47,
       "retweets": 0,
       "symbol": null,
@@ -286,16 +626,11 @@
       "recovered_from": "following-cross-check"
     }
   ],
-  "crawled_at_beijing": "2026-12-25T05:39:58.406Z",
+  "crawled_at_beijing": "2026-12-25T13:38:27.970Z",
   "crawled_date": "2026-12-25",
   "deep": false,
-  "post_count": 9,
+  "post_count": 25,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary",
-  "cross_check": {
-    "at": "2026-12-25T05:43:36.838Z",
-    "observed": 481,
-    "added": 0
-  }
+  "coverage": "reached-day-boundary"
 }
