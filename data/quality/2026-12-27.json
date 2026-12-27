@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "checked_at": "2026-12-27T13:44:12.214Z",
+  "ok": false,
+  "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
+  "optional_sources": {
+    "tankers_international": {
+      "ok": true,
+      "record_count": 57,
+      "checked_at_bj": "2026-12-27T21:34:36+08:00",
+      "source": "Tankers International VLCC Fixture App — public/basic feed"
+    }
+  },
+  "files": [
+    {
+      "file": "data/xueqiu/9493911686/2026-12-27.json",
+      "saved_copies": 22,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/1910783512/2026-12-27.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/8790885129/2026-12-27.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/3962719063/2026-12-27.json",
+      "saved_copies": 16,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/4044309290/2026-12-27.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/following/2026-12-27.json",
+      "saved_copies": 109,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2026-12-27_21-31.json",
+      "saved_copies": 22,
+      "unresolved": 2,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2026-12-27_21-39.json",
+      "saved_copies": 22,
+      "unresolved": 2,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-27_21-31.json",
+      "saved_copies": 49,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-27_21-39.json",
+      "saved_copies": 49,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    }
+  ],
+  "issues": [
+    "text:data/stock_hot/SH601872_2026-12-27_21-31.json:2",
+    "text:data/stock_hot/SH601872_2026-12-27_21-39.json:2"
+  ]
+}
