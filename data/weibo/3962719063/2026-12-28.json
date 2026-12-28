@@ -3,13 +3,299 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/28 13:31:51",
+  "crawled_at_beijing": "2026/12/28 21:32:09",
   "crawled_date": "2026-12-28",
-  "harvested": 8,
-  "in24h": 7,
+  "harvested": 28,
+  "in24h": 19,
   "login_wall": false,
-  "post_count": 7,
+  "post_count": 19,
   "posts": [
+    {
+      "id": "5381211465974090",
+      "created_at": "2026-12-28T13:24:13.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ry4Gep48i",
+      "text": "把台湾统了，美帝是不是也没芯片用了\n\n估计韩国会替他们代工吧",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 10,
+      "attitudes": 63,
+      "pics": []
+    },
+    {
+      "id": "5381207995193108",
+      "created_at": "2026-12-28T13:10:27.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry4ADlMXO",
+      "text": "//@驰名双标菌://@史老柒:一边是穿成这样深夜跑步很安全，另一边是强奸犯比印度还多，强奸案也比印度多[不愧是你]这两个现象不觉得很撕裂吗[摊手]一边说中国治安怎么怎么好，另一边咱们强奸案件屡创新高，八大恶性刑事案件除了强奸案都在降低，就强奸案逆势增长，这是为什么呢[doge]",
+      "text_truncated": false,
+      "retweeted_status_id": "5380665526454062",
+      "retweet_from": "斯图卡98",
+      "retweeted_status": {
+        "id": "5380665526454062",
+        "author": "斯图卡98",
+        "author_id": "3279710155",
+        "created_at": "2026-12-27T01:14:52.000Z",
+        "url": "https://weibo.com/3279710155/RxQtGr4ZM",
+        "text": "中国很安全，深夜穿着这样的衣服跑步没有任何安全问题",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/c37c67cbly1ikeozp46kej20h00ktdh5.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 6,
+      "comments": 7,
+      "attitudes": 37,
+      "pics": []
+    },
+    {
+      "id": "5381207811948713",
+      "created_at": "2026-12-28T13:09:42.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry4Al8aWR",
+      "text": "伪军最恨国",
+      "text_truncated": false,
+      "retweeted_status_id": "5381207001929325",
+      "retweet_from": "深海小天",
+      "retweeted_status": {
+        "id": "5381207001929325",
+        "author": "深海小天",
+        "author_id": "1112928761",
+        "created_at": "2026-12-28T13:06:30.000Z",
+        "url": "https://weibo.com/1112928761/Ry4z285U9",
+        "text": "在美国的古巴裔润人，上街庆祝美国轰炸古巴。\n#古巴谴责美国侵略##美国打击古巴# 深海小天的微博视频",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 2,
+      "attitudes": 49,
+      "pics": []
+    },
+    {
+      "id": "5381207711028896",
+      "created_at": "2026-12-28T13:09:19.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry4Ab4jF6",
+      "text": "//@盲龙V://@江宇行舟:考试选拔的进步意义是打破了出身，大家凭本事说话。结果这些优待政策还召唤着出身，说得不客气点，这叫“洋复辟”。//@作家圆圆:[微笑]//@布鲁托016:全世界唯一对外国人比对本国人好的地方",
+      "text_truncated": false,
+      "retweeted_status_id": "5379446521727428",
+      "retweet_from": "盲龙V",
+      "retweeted_status": {
+        "id": "5379446521727428",
+        "author": "盲龙V",
+        "author_id": "5134620908",
+        "created_at": "2026-12-23T16:30:59.000Z",
+        "url": "https://weibo.com/5134620908/RxkLy7fnK",
+        "text": "留学生从小学开始一直到大学都有奖学金。太让人羡慕了。",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/005Bulsggy1ikb9yhql9gj310o1trws5.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 8,
+      "comments": 2,
+      "attitudes": 39,
+      "pics": []
+    },
+    {
+      "id": "5381201156112945",
+      "created_at": "2026-12-28T12:43:15.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry4pBpEfT",
+      "text": "回复@拾破烂的超级通吃猴:千问，豆包都可以//@拾破烂的超级通吃猴:回复@挖地瓜的超级鹿鼎公:用什么做的",
+      "text_truncated": false,
+      "retweeted_status_id": "5381029992859549",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5381029992859549",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-28T01:23:08.000Z",
+        "url": "https://weibo.com/3962719063/RxZXxbZTL",
+        "text": "换头像了，牛魔王和他的铝朋友",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 0,
+      "comments": 6,
+      "attitudes": 38,
+      "pics": []
+    },
+    {
+      "id": "5381195312398707",
+      "created_at": "2026-12-28T12:20:02.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry4gba40P",
+      "text": "回复@雪飘千万里:对阿三有偏见，对我们是有利还是有弊？//@雪飘千万里:真相一点不重要，大家都是活在自己的信信茧房罢了//@挖地瓜的超级鹿鼎公:回复@lenew了牛:以前我也跟你一样这么认为//@lenew了牛:真相还是重要的，这和辱华的那些人说中国公共厕所全是旱厕没区别//@挖地瓜的超级鹿鼎公:回复@summer小螃蟹007:我转发不代表我相信和支持，仅转发//@summer小螃蟹007:公公怎么老是转这些一眼假的东西呢？孟买那么大城市，本月才有第一个现代",
+      "text_truncated": false,
+      "retweeted_status_id": "5380315502608716",
+      "retweet_from": "后沙月光本尊",
+      "retweeted_status": {
+        "id": "5380315502608716",
+        "author": "后沙月光本尊",
+        "author_id": "2624755655",
+        "created_at": "2026-12-26T02:04:00.000Z",
+        "url": "https://weibo.com/2624755655/RxHn8aWE4",
+        "text": "印度历史上第一个现代化公共游泳池本月在孟买开业。\n三哥三嫂下水前和下水后的水色\n知道的是游泳池，不知道的还以为是化粪池。",
+        "text_truncated": false,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/9c7297c7gy1ike17hfo49j20sc14yagi.jpg",
+          "https://wx3.sinaimg.cn/mw2000/9c7297c7gy1ike17n8uzwj20sb14i44s.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 10,
+      "attitudes": 63,
+      "pics": [],
+      "text_before_full": "回复@雪飘千万里:对阿三有偏见，对我们是有利还是有弊？//@雪飘千万里:真相一点不重要，大家都是活在自己的信信茧房罢了//@挖地瓜的超级鹿鼎公:回复@lenew了牛:以前我也跟你一样这么认为//@lenew了牛:真相还是重要的，这和辱华的那些人说中国公共厕所全是旱厕没区别[doge]//@挖地瓜的超级鹿鼎公:回复",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-28T13:35:23.907Z"
+    },
+    {
+      "id": "5381190791202467",
+      "created_at": "2026-12-28T12:02:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ry48T52OD",
+      "text": "2026年12月28日CCI指数\n5500大卡 1120 （+7）\n5000大卡 1009 （+9）\n4500大卡 890 （+9）",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 0,
+      "comments": 6,
+      "attitudes": 143,
+      "pics": []
+    },
+    {
+      "id": "5381190655676370",
+      "created_at": "2026-12-28T12:01:33.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry48FnOGm",
+      "text": "//@燕公子钰09:转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5377817629951724",
+      "retweet_from": "斯图卡98",
+      "retweeted_status": {
+        "id": "5377817629951724",
+        "author": "斯图卡98",
+        "author_id": "3279710155",
+        "created_at": "2026-12-19T04:38:21.000Z",
+        "url": "https://weibo.com/3279710155/RwEoiFKTG",
+        "text": "多伦多地铁，一名印度裔女子公开在车厢里排便\n印度人一直认为世界多国排斥他们，认为是种族歧视\n实际上，只是大家不愿意与肮脏为伍 斯图卡98的微博视频",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 14,
+      "comments": 8,
+      "attitudes": 56,
+      "pics": []
+    },
+    {
+      "id": "5381134357628298",
+      "created_at": "2026-12-28T08:17:50.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry2FRw0t4",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5381127200048045",
+      "retweet_from": "杭州交警",
+      "retweeted_status": {
+        "id": "5381127200048045",
+        "author": "杭州交警",
+        "author_id": "3171234714",
+        "created_at": "2026-12-28T07:49:24.000Z",
+        "url": "https://weibo.com/3171234714/Ry2uk0cuV",
+        "text": "#警情通报#",
+        "text_truncated": false,
+        "pics": [
+          "https://wx2.sinaimg.cn/mw2000/bd05339agy1ikgn05ex7vj21o02yoh9o.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 5,
+      "comments": 58,
+      "attitudes": 144,
+      "pics": []
+    },
+    {
+      "id": "5381134101778078",
+      "created_at": "2026-12-28T08:16:49.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry2Fs7syG",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5381119797106113",
+      "retweet_from": "鸿鹄拾趣",
+      "retweeted_status": {
+        "id": "5381119797106113",
+        "author": "鸿鹄拾趣",
+        "author_id": "7808066409",
+        "created_at": "2026-12-28T07:19:59.000Z",
+        "url": "https://weibo.com/7808066409/Ry2intOCJ",
+        "text": "#杭州一白色轿车冲撞斑马线行人# 路口突发严重车祸，警车紧急到场处置。网传求证：2026年12月28日13：16：55，浙江杭州湖滨商圈，延安路与学士路交叉口（龙翔桥附近）发生车祸 行人正在过斑马线时，一辆白色小轿车冲撞人群，现场多人倒地受伤 肇事司机已被控制。 网页链接",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 3,
+      "comments": 15,
+      "attitudes": 100,
+      "pics": []
+    },
+    {
+      "id": "5381133799527593",
+      "created_at": "2026-12-28T08:15:37.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ry2EXDYyR",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5381113017010470",
+      "retweet_from": "潇湘晨报",
+      "retweeted_status": {
+        "id": "5381113017010470",
+        "author": "潇湘晨报",
+        "author_id": "1655444627",
+        "created_at": "2026-12-28T06:53:02.000Z",
+        "url": "https://weibo.com/1655444627/Ry27rtpK6",
+        "text": "【#警方回应杭州一斑马线发生交通事故#，#120回应杭州一斑马线发生交通事故#】据潮新闻报道，12月28日，一则监控视频显示，在杭州延安路一辆白色小车撞击在斑马线上的行人。@潇湘晨报 ·晨视频记者致电湖滨路派出所，工作人员告诉记者已经知晓此事。“目前现场情况已经被控制。”记者随后提问司机状况是 ...全文",
+        "text_truncated": true,
+        "pics": []
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 1,
+      "comments": 2,
+      "attitudes": 62,
+      "pics": []
+    },
+    {
+      "id": "5381132333884202",
+      "created_at": "2026-12-28T08:09:48.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ry2CBgisq",
+      "text": "今日回血2滴多一点，还有3个交易日，血槽还有29滴血",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 1,
+      "comments": 44,
+      "attitudes": 463,
+      "pics": []
+    },
     {
       "id": "5381037192381573",
       "created_at": "2026-12-28T01:51:44.000Z",
@@ -21,9 +307,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 48,
-      "attitudes": 489,
+      "reposts": 12,
+      "comments": 59,
+      "attitudes": 665,
       "pics": []
     },
     {
@@ -47,8 +333,8 @@
       },
       "source": "微博网页版",
       "reposts": 2,
-      "comments": 24,
-      "attitudes": 260,
+      "comments": 28,
+      "attitudes": 335,
       "pics": []
     },
     {
@@ -62,9 +348,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 23,
-      "comments": 386,
-      "attitudes": 1830,
+      "reposts": 28,
+      "comments": 441,
+      "attitudes": 2209,
       "pics": []
     },
     {
@@ -87,9 +373,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 1,
-      "comments": 8,
-      "attitudes": 162,
+      "reposts": 2,
+      "comments": 9,
+      "attitudes": 196,
       "pics": []
     },
     {
@@ -103,9 +389,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 19,
-      "attitudes": 364,
+      "reposts": 13,
+      "comments": 22,
+      "attitudes": 425,
       "pics": [
         "https://wx1.sinaimg.cn/mw2000/ec324b57ly1ikgbav5t1nj20ho0jegud.jpg"
       ]
@@ -130,9 +416,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 19,
-      "attitudes": 203,
+      "reposts": 5,
+      "comments": 24,
+      "attitudes": 248,
       "pics": []
     },
     {
@@ -155,13 +441,13 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 0,
-      "comments": 30,
-      "attitudes": 154,
+      "reposts": 1,
+      "comments": 32,
+      "attitudes": 187,
       "pics": []
     }
   ],
-  "pages": 1,
+  "pages": 3,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }

@@ -1,27 +1,27 @@
 {
   "date": "2026-12-28",
-  "checked_at": "2026-12-28T05:33:36.455Z",
+  "checked_at": "2026-12-28T13:35:31.383Z",
   "ok": true,
   "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
   "optional_sources": {
     "tankers_international": {
       "ok": true,
       "record_count": 55,
-      "checked_at_bj": "2026-12-28T13:33:36+08:00",
+      "checked_at_bj": "2026-12-28T21:35:30+08:00",
       "source": "Tankers International VLCC Fixture App — public/basic feed"
     }
   },
   "files": [
     {
       "file": "data/xueqiu/9493911686/2026-12-28.json",
-      "saved_copies": 13,
+      "saved_copies": 17,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
     },
     {
       "file": "data/xueqiu/1910783512/2026-12-28.json",
-      "saved_copies": 11,
+      "saved_copies": 20,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -35,7 +35,7 @@
     },
     {
       "file": "data/weibo/3962719063/2026-12-28.json",
-      "saved_copies": 7,
+      "saved_copies": 19,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -49,7 +49,7 @@
     },
     {
       "file": "data/following/2026-12-28.json",
-      "saved_copies": 90,
+      "saved_copies": 208,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"
@@ -62,8 +62,22 @@
       "stop": "reached-yesterday"
     },
     {
+      "file": "data/stock_hot/SH601872_2026-12-28_21-30.json",
+      "saved_copies": 112,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
       "file": "data/stock_hot/SZ000933_2026-12-28_13-31.json",
       "saved_copies": 24,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2026-12-28_21-30.json",
+      "saved_copies": 45,
       "unresolved": 0,
       "unavailable": [],
       "stop": "reached-yesterday"

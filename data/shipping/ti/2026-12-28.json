@@ -153,6 +153,72 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-28T21:35:30+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 55,
+      "status_counts": {
+        "On Subs": 11,
+        "Fixed": 37,
+        "Failed": 7
+      },
+      "latest_publication_timestamp": "2026-12-23T15:13:13",
+      "comparison_file": "2026-12-28.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [
+          {
+            "id": "1236a1aa-d70e-4b15-8a31-d39ae9ca14dc",
+            "vessel": "Amphitrite (2010)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 279,806",
+                "to": "USD 277,662"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "279K/Day",
+                "to": "277K/Day"
+              },
+              "total_days": {
+                "from": "94.42 days",
+                "to": "95.20 days"
+              }
+            }
+          },
+          {
+            "id": "22d9b36f-78c6-4255-85cb-0d847dc53545",
+            "vessel": "Kalamos I (2026)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 361,820",
+                "to": "USD 361,814"
+              }
+            }
+          },
+          {
+            "id": "230b0fef-0e75-4481-a68c-af0ae89a127b",
+            "vessel": "Universal Challenger (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 409,952",
+                "to": "USD 412,316"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "409K/Day",
+                "to": "412K/Day"
+              },
+              "total_days": {
+                "from": "32.86 days",
+                "to": "32.65 days"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
     }
   ],
   "records": [
@@ -280,11 +346,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 279,806",
-      "tce_per_day_inc_idle": "279K/Day",
-      "tce_per_day_ex_idle": "USD 270,886",
-      "total_days": "94.42 days",
-      "rv_days": "96.75 days",
+      "actual_tce_per_day": "USD 277,662",
+      "tce_per_day_inc_idle": "277K/Day",
+      "tce_per_day_ex_idle": "USD 271,072",
+      "total_days": "95.20 days",
+      "rv_days": "96.74 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -560,9 +626,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 361,820",
+      "actual_tce_per_day": "USD 361,814",
       "tce_per_day_inc_idle": "361K/Day",
-      "tce_per_day_ex_idle": "USD 324,930",
+      "tce_per_day_ex_idle": "USD 324,924",
       "total_days": "47.03 days",
       "rv_days": "51.88 days",
       "idle_days": null,
@@ -770,11 +836,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 409,952",
-      "tce_per_day_inc_idle": "409K/Day",
-      "tce_per_day_ex_idle": "USD 262,584",
-      "total_days": "32.86 days",
-      "rv_days": "48.55 days",
+      "actual_tce_per_day": "USD 412,316",
+      "tce_per_day_inc_idle": "412K/Day",
+      "tce_per_day_ex_idle": "USD 262,322",
+      "total_days": "32.65 days",
+      "rv_days": "48.56 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
