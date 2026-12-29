@@ -3,27 +3,240 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/29 13:31:34",
+  "crawled_at_beijing": "2026/12/29 21:32:04",
   "crawled_date": "2026-12-29",
-  "harvested": 30,
-  "in24h": 25,
+  "harvested": 40,
+  "in24h": 33,
   "login_wall": false,
-  "post_count": 25,
+  "post_count": 34,
   "posts": [
+    {
+      "id": "5381567967138433",
+      "created_at": "2026-12-29T13:00:51.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RydXetX21",
+      "text": "这个价不对吧，陕西火电机制电价的价格还没出来，光伏0.313元，同比跌10.57%，风电0.329元，跌6.53%",
+      "text_truncated": false,
+      "retweeted_status_id": "5381532685697568",
+      "retweet_from": "侏罗纪木质素",
+      "retweeted_status": {
+        "id": "5381532685697568",
+        "author": "侏罗纪木质素",
+        "author_id": "1228542043",
+        "created_at": "2026-12-29T10:40:39.000Z",
+        "url": "https://weibo.com/1228542043/Ryd2knUcg",
+        "text": "各地电价出来了 各有千秋呀",
+        "text_truncated": false,
+        "pics": [
+          "https://wx4.sinaimg.cn/mw2000/493a105bly1ikhxlfe3pnj20gv0pltpz.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 2,
+      "comments": 6,
+      "attitudes": 51,
+      "pics": []
+    },
+    {
+      "id": "5381493560189846",
+      "created_at": "2026-12-29T08:05:11.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ryc1e0No2",
+      "text": "今日失血12滴，还有2个交易日，血槽还有17滴血",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 4,
+      "comments": 74,
+      "attitudes": 564,
+      "pics": []
+    },
+    {
+      "id": "5381490720640837",
+      "created_at": "2026-12-29T07:53:54.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RybWE2GI5",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5381488141929025",
+      "retweet_from": "大象观点",
+      "retweeted_status": {
+        "id": "5381488141929025",
+        "author": "大象观点",
+        "author_id": "1944375784",
+        "created_at": "2026-12-29T07:43:39.000Z",
+        "url": "https://weibo.com/1944375784/RybSu85Pj",
+        "text": "#鸿茅药酒案当事人谭秦东医生去世#\n谭秦东医生因病去世…\n有些人该死不死！\n\n2018年，广东医生谭秦东因发文质疑鸿茅药酒，被跨省羁押97天。\n\n获释后，他患上创伤后应激障碍(PTSD)，一 乱语、情绪失控，甚至出现自伤行为，被送往医院治疗，最终撤案。\n2024年，他又因肾病提前病退。\n案件结束了，但一个 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/73e4d1e8gy1ikhshy0sxbj20i60xcn09.jpg",
+          "https://wx4.sinaimg.cn/mw2000/73e4d1e8gy1ikhsi41i3aj20ih0ihmyj.jpg",
+          "https://wx2.sinaimg.cn/mw2000/73e4d1e8gy1ikhsi9hoptj20eo09u3zc.jpg",
+          "https://wx2.sinaimg.cn/mw2000/73e4d1e8gy1ikhsif5j5mj20go0cimz9.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 90,
+      "comments": 33,
+      "attitudes": 192,
+      "pics": []
+    },
+    {
+      "id": "5381490012590578",
+      "created_at": "2026-12-29T07:51:05.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RybVvaRVw",
+      "text": "有意思的是某电解铝股票都是10天出一次股东人数的，但是这个月一次都没出",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 7,
+      "comments": 64,
+      "attitudes": 556,
+      "pics": []
+    },
+    {
+      "id": "5381487306473835",
+      "created_at": "2026-12-29T07:40:19.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RybR8ra8H",
+      "text": "回复@路遥jx666:主要是期货主力做空，带动生产商套保，形成价格趋势，期货又带动现货大跌//@路遥jx666:谢老舅分享[鲜花]目前这情况究竟是加息预期叠加淡季下Z本做空，还是真的远期产能过剩需求萎缩，俺没这个本事预测，控制好仓位，相信常识和企业基本面，俺要等到看底牌",
+      "text_truncated": false,
+      "retweeted_status_id": "5381481814032868",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5381481814032868",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-29T07:18:30.000Z",
+        "url": "https://weibo.com/3962719063/RybIhgV8g",
+        "text": "电解铝主要问题，在于对于现货价格的波动幅度认知不足，只注重看了最近几年，历史看的比较少，对于历史波动认知不足，以为现货在4500红线下不太会有以前的那种动辄腰斩的波动出现，但是惯性使然，虽然有4500红线，但是市场资金还是没改过来，跟22年的煤炭一样，当时我预计动力煤跌到650最多了，但是实 ...全文",
+        "text_truncated": true,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 10,
+      "comments": 11,
+      "attitudes": 153,
+      "pics": []
+    },
+    {
+      "id": "5381486952056354",
+      "created_at": "2026-12-29T07:38:55.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RybQz8CX0",
+      "text": "回复@迦勒底的尼禄:0.465同比涨了25%//@迦勒底的尼禄:老舅广东电价出来了",
+      "text_truncated": false,
+      "retweeted_status_id": "5381481814032868",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5381481814032868",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-29T07:18:30.000Z",
+        "url": "https://weibo.com/3962719063/RybIhgV8g",
+        "text": "电解铝主要问题，在于对于现货价格的波动幅度认知不足，只注重看了最近几年，历史看的比较少，对于历史波动认知不足，以为现货在4500红线下不太会有以前的那种动辄腰斩的波动出现，但是惯性使然，虽然有4500红线，但是市场资金还是没改过来，跟22年的煤炭一样，当时我预计动力煤跌到650最多了，但是实 ...全文",
+        "text_truncated": true,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 5,
+      "comments": 4,
+      "attitudes": 113,
+      "pics": []
+    },
+    {
+      "id": "5381481814032868",
+      "created_at": "2026-12-29T07:18:30.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/3962719063/RybIhgV8g",
+      "text": "电解铝主要问题，在于对于现货价格的波动幅度认知不足，只注重看了最近几年，历史看的比较少，对于历史波动认知不足，以为现货在4500红线下不太会有以前的那种动辄腰斩的波动出现，但是惯性使然，虽然有4500红线，但是市场资金还是没改过来，跟22年的煤炭一样，当时我预计动力煤跌到650最多了，但是实际淡季直接杀到590元去了\n\n认知错了，就要买单，被套了，不过我对于4500红线还是有信心的，现在再腰斩去12500的可能是不会有了，至于到哪里，我不敢说，也没本事去猜，继续守着纪律，耐心等待吧",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 71,
+      "comments": 138,
+      "attitudes": 783,
+      "pics": [],
+      "text_before_full": "电解铝主要问题，在于对于现货价格的波动幅度认知不足，只注重看了最近几年，历史看的比较少，对于历史波动认知不足，以为现货在4500红线下不太会有以前的那种动辄腰斩的波动出现，但是惯性使然，虽然有4500红线，但是市场资金还是没改过来，跟22年的煤炭一样，当时我预计动力煤跌到650最多了，但是实 ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-29T13:35:29.631Z"
+    },
+    {
+      "id": "5381472762724581",
+      "created_at": "2026-12-29T06:42:31.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RybtGbqMR",
+      "text": "//@川江老水手:哎，好人命不长啊，一路走好[蜡烛][蜡烛][蜡烛]",
+      "text_truncated": false,
+      "retweeted_status_id": "5381470856414077",
+      "retweet_from": "科罗廖夫",
+      "retweeted_status": {
+        "id": "5381470856414077",
+        "author": "科罗廖夫",
+        "author_id": "1403915120",
+        "created_at": "2026-12-29T06:34:58.000Z",
+        "url": "https://weibo.com/1403915120/RybqBqUAR",
+        "text": "刘璇：谭秦东医生因病去世！！\n\n \n\n#谭秦东去世##鸿茅药酒案当事人谭秦东医生去世#",
+        "text_truncated": false,
+        "pics": [
+          "https://wx2.sinaimg.cn/mw2000/001x0Gsgly1ikhqi33vajj60zu25o4bt02.jpg",
+          "https://wx2.sinaimg.cn/mw2000/001x0Gsgly1ikhqi3mzowj60zu17xtit02.jpg",
+          "https://wx4.sinaimg.cn/mw2000/001x0Gsgly1ikhqi4m363j60u017wdq502.jpg"
+        ]
+      },
+      "source": "微博网页版",
+      "reposts": 64,
+      "comments": 32,
+      "attitudes": 289,
+      "pics": []
+    },
+    {
+      "id": "5381457855121070",
+      "created_at": "2026-12-29T05:43:18.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/Ryb5DludU",
+      "text": "很多人认为6万，结果有点拉//@J-AC-K:之江排屋合院  ，好多人期待，没想到",
+      "text_truncated": false,
+      "retweeted_status_id": "5381454812942049",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5381454812942049",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-29T05:31:13.000Z",
+        "url": "https://weibo.com/3962719063/Ryb0Jclmp",
+        "text": "杭州拍地最近有点凉，华润连下两城，拿下申花宅地星月地块楼面单价3.2万+，溢价20%\n\n之江排屋合院 宝地也被华润拿下，楼面单价4.35万，溢价7%\n\n滨江拿下钱二地块，单价3.06万，溢价0.7%",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 4,
+      "comments": 9,
+      "attitudes": 126,
+      "pics": []
+    },
     {
       "id": "5381454812942049",
       "created_at": "2026-12-29T05:31:13.000Z",
       "kind": "status",
       "url": "https://weibo.com/3962719063/Ryb0Jclmp",
-      "text": "杭州拍地最近有点凉，华润连下两城，拿下申花宅地星月地块楼面单价3.2万+，溢价20%\n\n之江排屋合院宝地也被华润拿下，楼面单价4.35万，溢价7%\n\n滨江拿下钱二地块，单价3.2万，溢价0.7%",
+      "text": "杭州拍地最近有点凉，华润连下两城，拿下申花宅地星月地块楼面单价3.2万+，溢价20%\n\n之江排屋合院 宝地也被华润拿下，楼面单价4.35万，溢价7%\n\n滨江拿下钱二地块，单价3.06万，溢价0.7%",
       "text_truncated": false,
       "retweeted_status_id": null,
       "retweet_from": null,
       "retweeted_status": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 0,
-      "comments": 0,
-      "attitudes": 1,
+      "reposts": 8,
+      "comments": 19,
+      "attitudes": 244,
       "pics": []
     },
     {
@@ -49,9 +262,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 12,
-      "comments": 4,
-      "attitudes": 72,
+      "reposts": 36,
+      "comments": 13,
+      "attitudes": 201,
       "pics": []
     },
     {
@@ -65,9 +278,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 3,
-      "comments": 27,
-      "attitudes": 268,
+      "reposts": 8,
+      "comments": 51,
+      "attitudes": 633,
       "pics": []
     },
     {
@@ -90,9 +303,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 1,
-      "comments": 6,
-      "attitudes": 111,
+      "reposts": 7,
+      "comments": 13,
+      "attitudes": 237,
       "pics": []
     },
     {
@@ -115,9 +328,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 1,
-      "comments": 7,
-      "attitudes": 85,
+      "reposts": 3,
+      "comments": 12,
+      "attitudes": 168,
       "pics": []
     },
     {
@@ -131,9 +344,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 31,
-      "comments": 191,
-      "attitudes": 783,
+      "reposts": 79,
+      "comments": 356,
+      "attitudes": 1772,
       "pics": [],
       "text_before_full": "电解铝一跌，我反正被人骂死了，\n说我水平差，我是认的\n说我坑人，我是不认的，我亏得比你还多，\n还有说我跟随浙江产业资本做多电解铝，找人托盘，我操，这故事讲的我都信了，问题是我的亏损那个产业资本补给我一毛钱？我也想那个产业资本把我亏损补了，遇上这种人，我连辩都不去辩，直接拉黑算了 ...全文",
       "text_full": true,
@@ -160,9 +373,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 6,
+      "reposts": 8,
       "comments": 23,
-      "attitudes": 144,
+      "attitudes": 190,
       "pics": []
     },
     {
@@ -176,9 +389,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 11,
-      "comments": 26,
-      "attitudes": 244,
+      "reposts": 27,
+      "comments": 40,
+      "attitudes": 382,
       "pics": []
     },
     {
@@ -192,9 +405,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 10,
-      "comments": 24,
-      "attitudes": 191,
+      "reposts": 13,
+      "comments": 26,
+      "attitudes": 267,
       "pics": []
     },
     {
@@ -208,9 +421,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 5,
-      "comments": 13,
-      "attitudes": 199,
+      "reposts": 6,
+      "comments": 15,
+      "attitudes": 267,
       "pics": []
     },
     {
@@ -233,9 +446,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 7,
-      "comments": 41,
-      "attitudes": 392,
+      "reposts": 8,
+      "comments": 43,
+      "attitudes": 423,
       "pics": []
     },
     {
@@ -258,9 +471,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 7,
-      "comments": 21,
-      "attitudes": 274,
+      "reposts": 8,
+      "comments": 22,
+      "attitudes": 294,
       "pics": []
     },
     {
@@ -274,9 +487,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 22,
-      "comments": 26,
-      "attitudes": 655,
+      "reposts": 23,
+      "comments": 30,
+      "attitudes": 773,
       "pics": []
     },
     {
@@ -290,9 +503,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 26,
-      "comments": 38,
-      "attitudes": 740,
+      "reposts": 29,
+      "comments": 41,
+      "attitudes": 845,
       "pics": []
     },
     {
@@ -315,9 +528,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 2,
+      "reposts": 3,
       "comments": 8,
-      "attitudes": 167,
+      "attitudes": 190,
       "pics": [],
       "text_before_full": "回复@Mark丶90:如果你是朝鲜权力核心呢，立场不同而已，如果你代表全体人民利益，那么你该让阿三免费来中国呢，还是完全不让阿三来中国//@Mark丶90:有些政权真的该被推翻 比如朝鲜//@挖地瓜的超级鹿鼎公:美国那么多上街的，是不是代表美国该被灭[嘻嘻]//@我取的名字无法通过:难道不应该看被打击的国家",
       "text_full": true,
@@ -345,8 +558,8 @@
       },
       "source": "微博网页版",
       "reposts": 6,
-      "comments": 14,
-      "attitudes": 168,
+      "comments": 16,
+      "attitudes": 187,
       "pics": [],
       "text_before_full": "回复@用户7842884468:哪有什么普世价值，按照伊斯兰教标准，你就是邪祟，如果你是伊斯兰教教徒，按照基督教标准你也是邪祟//@用户7842884468:普世价值是错误的？//@挖地瓜的超级鹿鼎公:美国那么多上街的，是不是代表美国该被灭[嘻嘻]//@我取的名字无法通过:难道不应该看被打击的国家老百姓的反应吗？为",
       "text_full": true,
@@ -373,9 +586,9 @@
         "pics": []
       },
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 27,
-      "comments": 48,
-      "attitudes": 357,
+      "reposts": 28,
+      "comments": 49,
+      "attitudes": 371,
       "pics": []
     },
     {
@@ -389,9 +602,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 88,
-      "comments": 103,
-      "attitudes": 1269,
+      "reposts": 95,
+      "comments": 113,
+      "attitudes": 1358,
       "pics": []
     },
     {
@@ -439,9 +652,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 44,
-      "comments": 23,
-      "attitudes": 231,
+      "reposts": 48,
+      "comments": 24,
+      "attitudes": 258,
       "pics": []
     },
     {
@@ -464,9 +677,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 19,
-      "comments": 17,
-      "attitudes": 166,
+      "reposts": 22,
+      "comments": 19,
+      "attitudes": 181,
       "pics": []
     },
     {
@@ -491,9 +704,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 16,
-      "comments": 14,
-      "attitudes": 165,
+      "reposts": 20,
+      "comments": 15,
+      "attitudes": 187,
       "pics": []
     },
     {
@@ -507,9 +720,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 48,
-      "comments": 65,
-      "attitudes": 829,
+      "reposts": 51,
+      "comments": 68,
+      "attitudes": 897,
       "pics": []
     },
     {
@@ -536,7 +749,7 @@
       "source": "微博网页版",
       "reposts": 4,
       "comments": 9,
-      "attitudes": 120,
+      "attitudes": 127,
       "pics": []
     },
     {
@@ -550,13 +763,13 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 20,
+      "reposts": 21,
       "comments": 28,
-      "attitudes": 446,
+      "attitudes": 492,
       "pics": []
     }
   ],
-  "pages": 3,
+  "pages": 4,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary"
 }
