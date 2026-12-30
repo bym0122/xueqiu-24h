@@ -2,17 +2,27 @@
   "user_id": "8790885129",
   "profile_url": "https://xueqiu.com/u/8790885129",
   "window": "today",
-  "posts": [],
-  "crawled_at_beijing": "2026-12-30T05:30:23.590Z",
+  "posts": [
+    {
+      "id": "422859972",
+      "created_at": "2026-12-30T08:23:03.000Z",
+      "kind": "status",
+      "url": "https://xueqiu.com/8790885129/422859972",
+      "text": "明天是游戏仓今年最后一个交易日，还有41滴血（差不多2+%）可以挥霍,77%仓位的我，今年有保本的概率了，惨不忍睹的水平，不敢直视的业绩，跟黑丝差了18条大街，却心感侥幸",
+      "text_truncated": false,
+      "likes": 1400,
+      "comments": 228,
+      "retweets": 2,
+      "symbol": null,
+      "retweet_from": null,
+      "retweeted_status": null
+    }
+  ],
+  "crawled_at_beijing": "2026-12-30T14:23:28.253Z",
   "crawled_date": "2026-12-30",
   "deep": false,
-  "post_count": 0,
+  "post_count": 1,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary",
-  "cross_check": {
-    "at": "2026-12-30T05:33:49.158Z",
-    "observed": 544,
-    "added": 0
-  }
+  "coverage": "reached-day-boundary"
 }
