@@ -10,12 +10,21 @@
       "url": "https://xueqiu.com/8790885129/422859972",
       "text": "明天是游戏仓今年最后一个交易日，还有41滴血（差不多2+%）可以挥霍,77%仓位的我，今年有保本的概率了，惨不忍睹的水平，不敢直视的业绩，跟黑丝差了18条大街，却心感侥幸",
       "text_truncated": false,
-      "likes": 1400,
-      "comments": 228,
+      "likes": 1417,
+      "comments": 230,
       "retweets": 2,
       "symbol": null,
       "retweet_from": null,
-      "retweeted_status": null
+      "retweeted_status": null,
+      "author": "超级鹿鼎公",
+      "author_id": 8790885129,
+      "created_at_bj": "2026/12/30 16:23:03",
+      "like_count": 1417,
+      "reply_count": 230,
+      "retweet_count": 2,
+      "is_retweet": false,
+      "time_before": "今天 16:23",
+      "recovered_from": "following-cross-check"
     }
   ],
   "crawled_at_beijing": "2026-12-30T14:23:28.253Z",
@@ -24,5 +33,10 @@
   "post_count": 1,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary"
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-30T14:33:08.130Z",
+    "observed": 1183,
+    "added": 0
+  }
 }

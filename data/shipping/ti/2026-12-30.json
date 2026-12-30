@@ -5,10 +5,10 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 62,
+  "record_count": 64,
   "status_counts": {
-    "On Subs": 6,
-    "Fixed": 48,
+    "On Subs": 7,
+    "Fixed": 49,
     "Failed": 8
   },
   "runs": [
@@ -308,9 +308,219 @@
           }
         ]
       }
+    },
+    {
+      "checked_at_bj": "2026-12-30T22:36:04+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 64,
+      "status_counts": {
+        "On Subs": 7,
+        "Fixed": 49,
+        "Failed": 8
+      },
+      "latest_publication_timestamp": "2026-12-30T10:34:30",
+      "comparison_file": "2026-12-30.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "866f681d-d2d9-4f0e-b024-dc8008abaa74",
+          "b8134657-18dc-455b-a7fb-2f8942e6408f"
+        ],
+        "updated": [
+          {
+            "id": "7459206b-f29a-4bb6-b3ba-f2d67493ecbb",
+            "vessel": "Nave Allegro (2020)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "7e85ef60-a8c9-4c2a-911e-293e2e048a1e",
+            "vessel": "DHT Bronco (2018)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 316,367",
+                "to": "USD 316,717"
+              }
+            }
+          },
+          {
+            "id": "230b0fef-0e75-4481-a68c-af0ae89a127b",
+            "vessel": "Universal Challenger (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 426,217",
+                "to": "USD 412,277"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "426K/Day",
+                "to": "412K/Day"
+              },
+              "total_days": {
+                "from": "31.60 days",
+                "to": "32.65 days"
+              }
+            }
+          },
+          {
+            "id": "0c369b85-50a8-4708-9d07-8b853bdff218",
+            "vessel": "Nissos Nikouria (2022)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 334,856",
+                "to": "USD 291,756"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "334K/Day",
+                "to": "291K/Day"
+              },
+              "total_days": {
+                "from": "36.73 days",
+                "to": "38.62 days"
+              }
+            }
+          },
+          {
+            "id": "c7600009-5790-4ac8-9dc8-a2fc9aa5b176",
+            "vessel": "Desh Vaibhav (2005)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 55,712",
+                "to": "USD 57,785"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "55K/Day",
+                "to": "57K/Day"
+              },
+              "total_days": {
+                "from": "57.64 days",
+                "to": "59.05 days"
+              }
+            }
+          },
+          {
+            "id": "d5cdcce2-8ffb-4096-a618-f2bb8e85e9f6",
+            "vessel": "Front Fraser (2026)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 248,785",
+                "to": "USD 255,586"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "248K/Day",
+                "to": "255K/Day"
+              },
+              "total_days": {
+                "from": "30.22 days",
+                "to": "27.97 days"
+              }
+            }
+          },
+          {
+            "id": "19675008-86dd-4555-8462-aa28e133feda",
+            "vessel": "Delos (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 222,854",
+                "to": "USD 227,489"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "222K/Day",
+                "to": "227K/Day"
+              },
+              "total_days": {
+                "from": "50.08 days",
+                "to": "49.08 days"
+              }
+            }
+          }
+        ],
+        "status_changes": [
+          {
+            "id": "7459206b-f29a-4bb6-b3ba-f2d67493ecbb",
+            "vessel": "Nave Allegro (2020)",
+            "from": "On Subs",
+            "to": "Fixed"
+          }
+        ]
+      }
     }
   ],
   "records": [
+    {
+      "id": "866f681d-d2d9-4f0e-b024-dc8008abaa74",
+      "fixture_id": 130518,
+      "vessel": "Olympic Laurel (2019)",
+      "vessel_age": 8,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "Stasco",
+      "charterer": "Petrobras",
+      "reported_time": "29 Dec 2026 17:00",
+      "publication_timestamp": "2026-12-30T10:34:30",
+      "trade": null,
+      "load_area": "Latin America",
+      "sub_load_area": "Brazil",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 313,898",
+      "tce_per_day_inc_idle": "313K/Day",
+      "tce_per_day_ex_idle": "USD 323,845",
+      "total_days": "91.65 days",
+      "rv_days": "88.94 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "b8134657-18dc-455b-a7fb-2f8942e6408f",
+      "fixture_id": 130513,
+      "vessel": "Universal Innovator (2019)",
+      "vessel_age": 7,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "HMM (Hyundai Merchant Marine)",
+      "charterer": "CNR",
+      "reported_time": "30 Dec 2026 07:30",
+      "publication_timestamp": "2026-12-30T10:19:26",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "Korea",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 441,542",
+      "tce_per_day_inc_idle": "441K/Day",
+      "tce_per_day_ex_idle": "USD 430,117",
+      "total_days": "45.82 days",
+      "rv_days": " days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "c4f308b4-1e42-4c1a-8093-0c60944fcc80",
       "fixture_id": 130508,
@@ -632,7 +842,7 @@
       "vessel": "Nave Allegro (2020)",
       "vessel_age": 6,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "ADMIC",
       "charterer": "Petrobras",
       "reported_time": "23 Dec 2026 13:24",
@@ -855,11 +1065,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 316,367",
+      "actual_tce_per_day": "USD 316,717",
       "tce_per_day_inc_idle": "316K/Day",
-      "tce_per_day_ex_idle": "USD 333,913",
+      "tce_per_day_ex_idle": "USD 326,808",
       "total_days": "53.86 days",
-      "rv_days": "51.07 days",
+      "rv_days": "52.25 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1170,10 +1380,10 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 426,217",
-      "tce_per_day_inc_idle": "426K/Day",
+      "actual_tce_per_day": "USD 412,277",
+      "tce_per_day_inc_idle": "412K/Day",
       "tce_per_day_ex_idle": "USD 262,283",
-      "total_days": "31.60 days",
+      "total_days": "32.65 days",
       "rv_days": "48.56 days",
       "idle_days": null,
       "cargo_size": null,
@@ -1345,11 +1555,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 334,856",
-      "tce_per_day_inc_idle": "334K/Day",
-      "tce_per_day_ex_idle": "USD 266,481",
-      "total_days": "36.73 days",
-      "rv_days": "45.00 days",
+      "actual_tce_per_day": "USD 291,756",
+      "tce_per_day_inc_idle": "291K/Day",
+      "tce_per_day_ex_idle": "USD 240,368",
+      "total_days": "38.62 days",
+      "rv_days": "45.58 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1415,11 +1625,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 55,712",
-      "tce_per_day_inc_idle": "55K/Day",
-      "tce_per_day_ex_idle": "USD 255,854",
-      "total_days": "57.64 days",
-      "rv_days": "15.83 days",
+      "actual_tce_per_day": "USD 57,785",
+      "tce_per_day_inc_idle": "57K/Day",
+      "tce_per_day_ex_idle": "USD 246,549",
+      "total_days": "59.05 days",
+      "rv_days": "17.24 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1660,11 +1870,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 248,785",
-      "tce_per_day_inc_idle": "248K/Day",
-      "tce_per_day_ex_idle": "USD 298,665",
-      "total_days": "30.22 days",
-      "rv_days": "25.19 days",
+      "actual_tce_per_day": "USD 255,586",
+      "tce_per_day_inc_idle": "255K/Day",
+      "tce_per_day_ex_idle": "USD 311,855",
+      "total_days": "27.97 days",
+      "rv_days": "22.94 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -2430,11 +2640,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 222,854",
-      "tce_per_day_inc_idle": "222K/Day",
-      "tce_per_day_ex_idle": "USD 419,357",
-      "total_days": "50.08 days",
-      "rv_days": "27.65 days",
+      "actual_tce_per_day": "USD 227,489",
+      "tce_per_day_inc_idle": "227K/Day",
+      "tce_per_day_ex_idle": "USD 435,282",
+      "total_days": "49.08 days",
+      "rv_days": "26.65 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,

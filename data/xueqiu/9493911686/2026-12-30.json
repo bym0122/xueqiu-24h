@@ -10,8 +10,8 @@
       "url": "https://xueqiu.com/9493911686/422898892",
       "text": "回复@宁错过也要买便宜: 并没有什么不妥的，奔着吃息去的本来就不是一种比较正确的逻辑。这样做的话，反而会让很多吃息佬退出，股东人数大幅度下降的话是有利于大股东的。大股东没有迫切的资金需求，他需要的是更多的话语权。电解铝是一种高度波动的品种，即使是他们行业类的管理层，也没有办法预知未来的一个价格，那么要注意些非常保险的打算。不能把电解铝板当作消费这些来看待。//@宁错过也要买便宜:回复@斯托伯的天空:云铝宁可买理财也不分红回购",
       "text_truncated": false,
-      "likes": 21,
-      "comments": 6,
+      "likes": 22,
+      "comments": 7,
       "retweets": 0,
       "symbol": null,
       "retweet_from": "斯托伯的天空",
@@ -24,17 +24,26 @@
         "text": "今天最好别看盘",
         "text_truncated": false,
         "pics": []
-      }
+      },
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 21:27:08",
+      "like_count": 22,
+      "reply_count": 7,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 21:27",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422898167",
       "created_at": "2026-12-30T13:20:31.000Z",
       "kind": "retweet",
       "url": "https://xueqiu.com/9493911686/422898167",
-      "text": "有大老师说某队买了一万多亿甚至两万亿…… 我给你说，凭我的直觉，肯定没有这个数，甚至还差一大截。 不要把某队当慈善家和傻子，他们对于风险的预判和控制比这市场99%的人都强。 记住，他们也是来挣钱的，挣大钱。 玩了十几把牌你还不知道哪个人是傻子，那么……",
+      "text": "有大老师说某队买了一万多亿甚至两万亿…… 我给你说\n，\n凭我的直觉\n，\n肯定没有这个数\n，\n甚至还差一大截\n。\n不要把某队当慈善家和傻子\n，\n他们对于风险的预判和控制比这市场99%的人都强\n。\n记住\n，\n他们也是来挣钱的\n，\n挣大钱\n。\n玩了十几把牌你还不知道哪个人是傻子\n，\n那么……",
       "text_truncated": false,
-      "likes": 56,
-      "comments": 12,
+      "likes": 60,
+      "comments": 13,
       "retweets": 0,
       "symbol": null,
       "retweet_from": "斯托伯的天空",
@@ -51,7 +60,29 @@
           "https://xqimg.imedao.com/1a2c707b82a12cd53feb199e.jpg",
           "https://xqimg.imedao.com/1a2c707df201270f3fca4535.jpg"
         ]
-      }
+      },
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 21:20:31",
+      "like_count": 60,
+      "reply_count": 13,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 21:20",
+      "recovered_from": "following-cross-check",
+      "text_full": true,
+      "text_before_full": "有大老师说某队买了一万多亿甚至两万亿…… 我给你说，凭我的直觉，肯定没有这个数，甚至还差一大截。 不要把某队当慈善家和傻子，他们对于风险的预判和控制比这市场99%的人都强。 记住，他们也是来挣钱的，挣大钱。 玩了十几把牌你还不知道哪个人是傻子，那么……",
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-30T14:35:42.672Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [
+        {
+          "url": "https://assets.imedao.com/ugc/images/face_regular/v1/emoji_38.png?v=1",
+          "alt": "[微笑]"
+        }
+      ],
+      "image_only": false
     },
     {
       "id": "422895459",
@@ -60,12 +91,21 @@
       "url": "https://xueqiu.com/9493911686/422895459",
       "text": "合一块看。",
       "text_truncated": false,
-      "likes": 42,
-      "comments": 31,
+      "likes": 44,
+      "comments": 32,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
-      "retweeted_status": null
+      "retweeted_status": null,
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 20:59:29",
+      "like_count": 44,
+      "reply_count": 32,
+      "retweet_count": 0,
+      "is_retweet": false,
+      "time_before": "今天 20:59",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422894933",
@@ -88,7 +128,16 @@
         "text": "今天最好别看盘",
         "text_truncated": false,
         "pics": []
-      }
+      },
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 20:54:39",
+      "like_count": 44,
+      "reply_count": 5,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 20:54",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422846562",
@@ -98,7 +147,7 @@
       "text": "今天果然不用看盘，明天再大涨一天今年就回本了，变盘的感觉挺好，开会开出思路了？和印尼收破烂的聊了一下，开始少量加仓神火云铝，持仓跨年。今天协办婚事无更新，2026年终总结周五或周六发出。查看图片",
       "text_truncated": false,
       "likes": 106,
-      "comments": 37,
+      "comments": 38,
       "retweets": 0,
       "symbol": null,
       "retweet_from": "斯托伯的天空",
@@ -111,7 +160,16 @@
         "text": "今天最好别看盘",
         "text_truncated": false,
         "pics": []
-      }
+      },
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 15:03:09",
+      "like_count": 106,
+      "reply_count": 38,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 15:03",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422844248",
@@ -120,7 +178,7 @@
       "url": "https://xueqiu.com/9493911686/422844248",
       "text": "你有成为高手的潜质，而且能很迅速 你也写一篇关于如何通过医疗手段提高大脑和身体对股市耐受力的文章吧，比如足疗和头部按摩有没有效果",
       "text_truncated": false,
-      "likes": 27,
+      "likes": 28,
       "comments": 2,
       "retweets": 0,
       "symbol": null,
@@ -138,14 +196,23 @@
           "https://xqimg.imedao.com/1a2c4fb3058113fd3fcce458.jpg",
           "https://xqimg.imedao.com/1a2c5245c32127b13fe244b1.png"
         ]
-      }
+      },
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 14:51:43",
+      "like_count": 28,
+      "reply_count": 2,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 14:51",
+      "recovered_from": "following-cross-check"
     },
     {
       "id": "422843712",
       "created_at": "2026-12-30T06:49:29.000Z",
       "kind": "retweet",
       "url": "https://xueqiu.com/9493911686/422843712",
-      "text": "祝新高，祝长虹。 期待王博能写一篇关于投资对大脑神经影响的文章，如果通过足疗或头部按摩提高大脑对A股耐受程度……",
+      "text": "祝新高\n，\n祝长虹\n。\n期待王博能写一篇关于投资对大脑神经影响的文章\n，\n如果通过足疗或头部按摩提高大脑对A股耐受程度……",
       "text_truncated": false,
       "likes": 28,
       "comments": 5,
@@ -168,7 +235,33 @@
           "https://xqimg.imedao.com/1a2c4d2f50f124263fdc0fff.jpeg",
           "https://xqimg.imedao.com/1a2c4d2f6e4124273fdd98c3.jpeg"
         ]
-      }
+      },
+      "author": "斯托伯的天空",
+      "author_id": 9493911686,
+      "created_at_bj": "2026/12/30 14:49:29",
+      "like_count": 28,
+      "reply_count": 5,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 14:49",
+      "recovered_from": "following-cross-check",
+      "text_full": true,
+      "text_before_full": "祝新高，祝长虹。 期待王博能写一篇关于投资对大脑神经影响的文章，如果通过足疗或头部按摩提高大脑对A股耐受程度……",
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-30T14:35:47.324Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [
+        {
+          "url": "https://assets.imedao.com/ugc/images/face_regular/v1/emoji_37_shakehands.png?v=1",
+          "alt": "[赞成]"
+        },
+        {
+          "url": "https://assets.imedao.com/ugc/images/face_regular/v1/emoji_37_shakehands.png?v=1",
+          "alt": "[赞成]"
+        }
+      ],
+      "image_only": false
     },
     {
       "id": "422818241",
@@ -186,11 +279,11 @@
       "author": "斯托伯的天空",
       "author_id": 9493911686,
       "created_at_bj": "2026/12/30 12:34:17",
-      "like_count": 74,
-      "reply_count": 14,
+      "like_count": 132,
+      "reply_count": 19,
       "retweet_count": 0,
       "is_retweet": false,
-      "time_before": "58分钟前",
+      "time_before": "今天 12:34",
       "recovered_from": "following-cross-check"
     },
     {
@@ -218,7 +311,7 @@
       "author": "斯托伯的天空",
       "author_id": 9493911686,
       "created_at_bj": "2026/12/30 08:49:43",
-      "like_count": 68,
+      "like_count": 72,
       "reply_count": 23,
       "retweet_count": 0,
       "is_retweet": true,
@@ -233,7 +326,7 @@
       "text": "今天最好别看盘",
       "text_truncated": false,
       "likes": 86,
-      "comments": 93,
+      "comments": 94,
       "retweets": 0,
       "symbol": null,
       "retweet_from": null,
@@ -241,8 +334,8 @@
       "author": "斯托伯的天空",
       "author_id": 9493911686,
       "created_at_bj": "2026/12/30 08:30:38",
-      "like_count": 83,
-      "reply_count": 48,
+      "like_count": 86,
+      "reply_count": 94,
       "retweet_count": 0,
       "is_retweet": false,
       "time_before": "今天 08:30",
@@ -273,7 +366,7 @@
       "author": "斯托伯的天空",
       "author_id": 9493911686,
       "created_at_bj": "2026/12/30 07:37:23",
-      "like_count": 30,
+      "like_count": 32,
       "reply_count": 9,
       "retweet_count": 0,
       "is_retweet": true,
@@ -296,7 +389,7 @@
       "author": "斯托伯的天空",
       "author_id": 9493911686,
       "created_at_bj": "2026/12/30 06:01:53",
-      "like_count": 57,
+      "like_count": 59,
       "reply_count": 23,
       "retweet_count": 1,
       "is_retweet": false,
@@ -310,5 +403,10 @@
   "post_count": 12,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary"
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-30T14:33:08.105Z",
+    "observed": 1183,
+    "added": 0
+  }
 }

@@ -3,7 +3,7 @@
   "profile_url": "https://weibo.com/u/4044309290",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/30 13:31:57",
+  "crawled_at_beijing": "2026/12/30 22:35:35",
   "crawled_date": "2026-12-30",
   "harvested": 11,
   "in24h": 0,
@@ -12,5 +12,12 @@
   "posts": [],
   "pages": 1,
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary"
+  "coverage": "reached-day-boundary",
+  "replies_policy": {
+    "min_like_exclusive": 10,
+    "pages_per_post": 3,
+    "child_threads_per_post": 3,
+    "request_budget_per_run": 40
+  },
+  "replies_requests": 0
 }

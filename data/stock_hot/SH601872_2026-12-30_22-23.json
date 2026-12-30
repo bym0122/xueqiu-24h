@@ -4,7 +4,7 @@
   "date": "2026-12-30",
   "source": "xueqiu讨论区(登录态xq-cdp,API翻页,全量抓至出现昨天)",
   "stop_reason": "reached-yesterday",
-  "coverage": "reached-day-boundary",
+  "coverage": "incomplete-snapshot-recovery",
   "page_stats": [
     {
       "page": 1,
@@ -618,7 +618,14 @@
       "retweet": 0,
       "text": "$招商轮船(SH601872)$ 昨天我卖了一部分啊……",
       "text_truncated": false,
-      "link": "https://xueqiu.com/9116036064/422848474"
+      "link": "https://xueqiu.com/9116036064/422848474",
+      "text_full": true,
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-30T14:36:01.247Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [],
+      "image_only": false
     },
     {
       "id": "422846114",
@@ -1812,9 +1819,17 @@
       "like": 3,
       "comment": 1,
       "retweet": 0,
-      "text": "$招商轮船(SH601872)$ 不到半个小时快7个亿的成交额了，这么大量，久违了……",
+      "text": "$招商轮船(SH601872)$ 不到半个小时快7个亿的成交额了\n，\n这么大量\n，\n久违了……",
       "text_truncated": false,
-      "link": "https://xueqiu.com/6107862118/422777322"
+      "link": "https://xueqiu.com/6107862118/422777322",
+      "text_before_full": "$招商轮船(SH601872)$ 不到半个小时快7个亿的成交额了，这么大量，久违了……",
+      "text_full": true,
+      "text_full_source": "xueqiu-detail-page",
+      "text_filled_at": "2026-12-30T05:34:06.472Z",
+      "literal_ellipsis_verified": true,
+      "detail_parser_version": 2,
+      "images": [],
+      "image_only": false
     },
     {
       "id": "422776446",
@@ -2377,9 +2392,9 @@
       "link": "https://xueqiu.com/3488328531/422750573"
     }
   ],
-  "hot_count": 26,
+  "hot_count": 27,
   "min_like": 10,
-  "note": "口径: today_total=当天讨论全量, hot=当天点赞>10 的子集",
+  "note": "today_total 仅为原始本轮接口抓到的讨论数，不是全天完整总数；hot 含此前快照补回帖，旧快照赞数未更新。原始 stop_reason 保留供审计。",
   "hot": [
     {
       "like": 83,
@@ -2763,6 +2778,22 @@
       "replies_hot": []
     },
     {
+      "like": 17,
+      "comment": 1,
+      "user": "莫问是谁",
+      "created_at": "2026-12-30T02:11:09.000Z",
+      "date": "2026/12/30 10:11:09",
+      "text": "一、湾外：15艘在港（2艘）：凯青、凯江在途（3艘）：凯兴、凱逸、凯梦返程（10艘）：凯丰（新增）、NEW RESOURCE（新增）、NEW COURAGE（新增）、凯辉（新增）、NEW PRIME、NEW PARADISE、凯航、凯润、New Vista、凯宁二、红海半绕：5艘返程（5艘）：凯豪、NEW CHAMPION、凯新、New Enterprise、凯珠（新增）三、南美：8艘在途（2艘）：凯昌、新伊敦返程（6艘）：凯歌、凯川、凯力、新海辽、凯杰、凯勇（新增）四、西非：6艘在港（1艘）：NEW CONSTANT在途（3艘）：凯撒、凯湘、凯冀返程（2艘）：凯名、NEW PROSPERITY五、美湾：1艘返程（1艘）：凯庆六、巴拿马、美西：3艘在途（1艘）：凯途返程（2艘）：凯路、凯拓七、待定（中国沿海、新加坡、好望角）：8艘新地平线（卸载）、NEW JOURNEY（卸载）、新先锋（卸载）、凯福（卸载）、凯安（卸载）、凯强（卸载）、凯志、新吉元八、在修：4 艘NEW WEALTH、凯旋、凯锦、凯能九、汇总载货：26艘（返程均为载货）。上期（12月22日）26艘载货，本期新增6艘载货（湾外4艘、红海半绕1艘、南美1艘）、6艘卸货。船位：湾外15艘、长航线23艘（含红海半绕5艘）、待定8艘、在修4艘（上期3艘）。待定：本期8艘，上期6艘，新增7艘、定载3艘、维修2艘$招商轮船(SH601872)$ $中远海能(SH600026)$",
+      "text_truncated": false,
+      "link": "https://xueqiu.com/4531216350/422785454",
+      "replies_scanned": 1,
+      "replies_total": 1,
+      "replies_stop": "below-threshold",
+      "replies_hot": [],
+      "recovered_from_snapshot": "SH601872_2026-12-30_13-30.json",
+      "observation_note": "正文、点赞及回复来自此前快照，未在本轮重新验证；不代表晚间点赞数或帖子仍可访问"
+    },
+    {
       "like": 16,
       "comment": 7,
       "user": "股市小萌新Jimmy",
@@ -2860,5 +2891,7 @@
       "replies_stop": "empty",
       "replies_hot": []
     }
-  ]
+  ],
+  "current_run_hot_count": 26,
+  "recovered_hot_count": 1
 }
