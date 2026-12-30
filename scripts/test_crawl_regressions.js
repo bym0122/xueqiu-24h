@@ -89,13 +89,22 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   const weiboSource = fs.readFileSync(path.join(__dirname, 'crawl_weibo_today.js'), 'utf8');
   const wstart = weiboSource.indexOf('const expression = `');
   const wend = weiboSource.indexOf('`;', wstart + 20) + 2;
-  const wt = { DAY_START: dayStart, uid: '3962719063', MAX_PAGES: 1, browserPace, browserAccess };
+  const { collectWeiboReplies } = require('./weibo_replies');
+  const wt = { DAY_START: Date.parse('2026-12-20T00:00:00+08:00'), uid: '3962719063', MAX_PAGES: 1, browserPace, browserAccess, collectWeiboReplies, repliesRemaining: 2 };
   vm.runInNewContext(weiboSource.slice(wstart, wend).replace('const expression =', 'globalThis.expression ='), wt);
   const wb = await vm.runInNewContext(wt.expression, {
-    document: { createElement: () => ({ textContent: '', set innerHTML(s) { this.textContent = s; } }) },
-    fetch: async () => ({
+    AbortSignal,
+    document: { createElement: () => ({
+      content: { textContent: '', querySelectorAll: () => [] },
+      set innerHTML(s) { this.content.textContent = s; },
+    }) },
+    fetch: async url => ({
       status: 200, headers: { get: () => null },
-      text: async () => JSON.stringify({
+      text: async () => JSON.stringify(url.startsWith('/comments/hotflow?') ? {
+        ok: 1, data: { max_id: 0, data: [{ idstr: '10', like_count: 10, total_number: 1 }] },
+      } : url.startsWith('/comments/hotFlowChild?cid=10&') ? {
+        ok: 1, data: { max_id: 0, data: [{ idstr: '11', like_count: 11, text: '高赞子回复' }] },
+      } : {
         ok: 1, data: {
           cardlistInfo: {},
           cards: [{
@@ -106,7 +115,7 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
                 raw_text: '原帖<b>正文</b>', bid: 'xyz', pics: [{ large: { url: 'https://img' } }],
               },
             },
-          }],
+          }, { mblog: { id: 48, created_at: 'Sat Dec 19 11:26:52 +0800 2026' } }],
         },
       }),
     }),
@@ -117,6 +126,11 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(wb.today[0].retweeted_status.text, '原帖正文');
   assert.equal(wb.today[0].retweeted_status.url, 'https://weibo.com/2/xyz');
   assert.equal(wb.today[0].retweeted_status.pics.join(','), 'https://img');
+  assert.equal(wb.stop, 'reached-yesterday');
+  assert.equal(wb.replies_requests, 2);
+  assert.equal(wb.today[0].replies_hot.length, 1);
+  assert.equal(wb.today[0].replies_hot[0].text, '高赞子回复');
+  assert.equal(wb.today[0].replies_hot[0].parent_id, '10');
   let blockedCalls = 0;
   await assert.rejects(() => vm.runInNewContext(at.expression, {
     fetch: async () => { blockedCalls++; return { status: 403, text: async () => '<html>Denied</html>' }; },

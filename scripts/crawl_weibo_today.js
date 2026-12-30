@@ -10,6 +10,7 @@ const fs = require("fs");
 const path = require("path");
 const { mergePost } = require('./crawl_integrity');
 const { browserPace } = require('./request_pace');
+const { collectWeiboReplies, mergeWeiboReplies } = require('./weibo_replies');
 const { assertReady, recordBlock, browserAccess, throwIfException } = require('./access_cooldown');
 const CDP = process.env.XQ_CDP || "http://127.0.0.1:9222";
 const ROOT = path.resolve(__dirname, "..");
@@ -18,6 +19,7 @@ const DAY_START = Date.parse(`${today}T00:00:00+08:00`);
 const args = process.argv.slice(2);
 const MAX_PAGES = Number((args.find((a) => a.startsWith("--max-pages=")) || "").split("=")[1] || 100);
 const uids = args.filter((a) => /^\d+$/.test(a));
+const REPLIES_BUDGET = 40;
 if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid> [uid...] [--max-pages=10]"); process.exit(1); }
 
 (async () => {
@@ -41,6 +43,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
       process.exit(2);
     }
 
+    let repliesRemaining = REPLIES_BUDGET;
     for (const uid of uids) {
       const expression = `(async () => {
         ${browserPace}
@@ -124,12 +127,30 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         }
         const items = [...all.values()].filter((p) => p.created_at && new Date(p.created_at).getTime() >= DAY_START)
           .sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
-        return { ok: true, pages, stop, err, fetched: all.size, today: items };
+        ${collectWeiboReplies.toString()}
+        const replies = stop === 'reached-yesterday' ? await collectWeiboReplies(items, async url => {
+          await requestPace();
+          const r = await fetch(url, { headers: hdr, credentials: 'include', signal: AbortSignal.timeout(12000) });
+          const raw = await r.text();
+          checkAccess(r, raw);
+          if ([401, 418, 432].includes(r.status)) throw new Error('WEIBO_STOP HTTP ' + r.status);
+          const j = JSON.parse(raw);
+          if (j?.ok === -100 || !j?.ok && /请先登录|请登录|频繁|访问受限/.test(j?.msg || '')) throw new Error('WEIBO_STOP API restricted');
+          return j;
+        }, html => {
+          const element = document.createElement('template');
+          element.innerHTML = String(html ?? '').replace(/<br\\s*\\/?>/gi, '\\n');
+          for (const img of element.content.querySelectorAll('img[alt]')) img.replaceWith(img.alt);
+          return element.content.textContent.trim();
+        }, toIso, { budget: ${repliesRemaining} }) : null;
+        for (const item of items) Object.assign(item, replies?.results[item.id] || { replies_stop: 'timeline-incomplete' });
+        return { ok: true, pages, stop, err, fetched: all.size, today: items, replies_requests: replies?.requests || 0, replies_halted: replies?.halted || null };
       })()`;
       const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
       throwIfException(res);
       const v = res && res.result ? res.result.value : null;
       if (!v || !v.ok) throw new Error(`[${uid}] failed: ` + JSON.stringify(res).slice(0, 600));
+      repliesRemaining -= v.replies_requests;
 
       const dir = path.join(ROOT, "data", "weibo", uid);
       fs.mkdirSync(dir, { recursive: true });
@@ -150,19 +171,32 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         pages: v.pages,
         stop_reason: v.stop,
         coverage: v.stop === 'reached-yesterday' ? 'reached-day-boundary' : 'unverified',
+        replies_policy: { min_like_exclusive: 10, pages_per_post: 3, child_threads_per_post: 3, request_budget_per_run: REPLIES_BUDGET },
+        replies_requests: v.replies_requests,
       };
       if (fs.existsSync(file)) {
         try {
           const prev = JSON.parse(fs.readFileSync(file, "utf8"));
           const byId = new Map((prev.posts || []).map((p) => [p.id, p]));
-          for (const p of v.today) byId.set(p.id, mergePost(byId.get(p.id), p));
+          for (const p of v.today) {
+            const old = byId.get(p.id);
+            const merged = mergePost(old, p);
+            if (old?.replies_hot || p.replies_hot) merged.replies_hot = mergeWeiboReplies(old?.replies_hot, p.replies_hot);
+            byId.set(p.id, merged);
+          }
           rec.posts = [...byId.values()].sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
           rec.post_count = rec.posts.length;
         } catch (e) { console.error("[warn] 合并失败: " + e.message); }
       }
       fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
       if (v.stop !== 'reached-yesterday') process.exitCode = 1;
-      console.log(JSON.stringify({ uid, file, pages: v.pages, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count }));
+      console.log(JSON.stringify({ uid, file, pages: v.pages, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count,
+        replies: rec.posts.reduce((n, p) => n + (p.replies_hot?.length || 0), 0), replies_requests: v.replies_requests }));
+      if (v.replies_halted) {
+        recordBlock('weibo', v.replies_halted);
+        console.warn(`[weibo] 评论抓取中止：${v.replies_halted}`);
+        break;
+      }
     }
   } finally { ws.close(); }
 })().catch((e) => { recordBlock('weibo', e.message); console.error("ERR: " + e.message); process.exitCode = 1; });
