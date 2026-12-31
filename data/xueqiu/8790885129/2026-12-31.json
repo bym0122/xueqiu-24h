@@ -1,0 +1,53 @@
+{
+  "user_id": "8790885129",
+  "profile_url": "https://xueqiu.com/u/8790885129",
+  "window": "today",
+  "posts": [
+    {
+      "id": "422927072",
+      "created_at": "2026-12-30T23:29:57.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/8790885129/422927072",
+      "text": "回复@SkyYunF: 1个人对于电解铝的波动率认知不足，以为4500红线下波动率会大比例缩小，但是实际走势虽然也缩小，但还是超出我的预期。2对于印尼电解铝配套电力认知有缺陷，虽然印尼不可能大规模提供电力支持，但是对于局部的电力供应，在建电力项目的潜在电力供应，我的认知还是不充分的//@SkyYunF:回复@超级鹿鼎公:大神，想问下，电解铝没做好的原因有整理过吗？现在看来铝还是属于周期行业，还是要在周期高点卖出，然后等下一个周期的到来。后面补仓是不是太早了。我也抄了大神的作业，这是我能想到的理由。",
+      "text_truncated": false,
+      "likes": 510,
+      "comments": 113,
+      "retweets": 4,
+      "symbol": null,
+      "retweet_from": "超级鹿鼎公",
+      "retweeted_status": {
+        "id": "422179533",
+        "author": "超级鹿鼎公",
+        "author_id": "8790885129",
+        "created_at": "2026-12-24T07:07:36.000Z",
+        "url": "https://xueqiu.com/8790885129/422179533",
+        "text": "还有5个交易日，今天亏损18滴血，还有33滴血的安全垫（图中游戏仓截止昨天的收益）当然主仓亏得就多了，亏损1%，不过主仓还有一个多月的时间机会",
+        "text_truncated": false,
+        "pics": [
+          "https://xqimg.imedao.com/1a2a6e0621f97333fe9e19c4.png"
+        ]
+      },
+      "author": "超级鹿鼎公",
+      "author_id": 8790885129,
+      "created_at_bj": "2026/12/31 07:29:57",
+      "like_count": 510,
+      "reply_count": 113,
+      "retweet_count": 4,
+      "is_retweet": true,
+      "time_before": "今天 07:29",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-31T05:30:43.733Z",
+  "crawled_date": "2026-12-31",
+  "deep": false,
+  "post_count": 1,
+  "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
+  "stop_reason": "reached-yesterday",
+  "coverage": "reached-day-boundary",
+  "cross_check": {
+    "at": "2026-12-31T05:35:39.120Z",
+    "observed": 534,
+    "added": 0
+  }
+}
