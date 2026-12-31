@@ -5,10 +5,10 @@
   "api_url": "https://fixturesappfunctionsproduction.azurewebsites.net/api/v1/fixtures",
   "access_note": "Unauthenticated basic feed; official TI says basic data is delayed. Only fields returned by the public app are archived; this is not a complete broker feed.",
   "retention": "All reported fixtures in the last 30 days, plus On Subs in the last 90 days; no deletion/failed/hidden record is inferred from absence.",
-  "record_count": 64,
+  "record_count": 66,
   "status_counts": {
-    "On Subs": 7,
-    "Fixed": 49,
+    "On Subs": 8,
+    "Fixed": 50,
     "Failed": 8
   },
   "runs": [
@@ -121,9 +121,163 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2026-12-31T21:43:09+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 66,
+      "status_counts": {
+        "On Subs": 8,
+        "Fixed": 50,
+        "Failed": 8
+      },
+      "latest_publication_timestamp": "2026-12-31T10:52:25",
+      "comparison_file": "2026-12-31.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [
+          "7b18aa9d-36c4-410e-ba89-e4650210155d",
+          "bdec0cac-d0d2-409e-86e1-df24f358ccc6"
+        ],
+        "updated": [
+          {
+            "id": "b8134657-18dc-455b-a7fb-2f8942e6408f",
+            "vessel": "Universal Innovator (2019)",
+            "changes": {
+              "charterer": {
+                "from": "CNR",
+                "to": "ADMIC"
+              },
+              "actual_tce_per_day": {
+                "from": "USD 441,542",
+                "to": "USD 441,742"
+              }
+            }
+          },
+          {
+            "id": "e9f01c3f-0fcb-4a02-9d10-2e6aa9b0c12d",
+            "vessel": "Maran Ariadne (2016)",
+            "changes": {
+              "status": {
+                "from": "On Subs",
+                "to": "Fixed"
+              }
+            }
+          },
+          {
+            "id": "7e85ef60-a8c9-4c2a-911e-293e2e048a1e",
+            "vessel": "DHT Bronco (2018)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 316,717",
+                "to": "USD 316,718"
+              }
+            }
+          },
+          {
+            "id": "46221aac-4862-4d83-99da-3e78141054f8",
+            "vessel": "Front Earl (2017)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 286,611",
+                "to": "USD 286,617"
+              }
+            }
+          },
+          {
+            "id": "37730574-7839-400f-a795-63fcf24ed8ef",
+            "vessel": "Kokkari (2008)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 228,026",
+                "to": "USD 228,889"
+              }
+            }
+          }
+        ],
+        "status_changes": [
+          {
+            "id": "e9f01c3f-0fcb-4a02-9d10-2e6aa9b0c12d",
+            "vessel": "Maran Ariadne (2016)",
+            "from": "On Subs",
+            "to": "Fixed"
+          }
+        ]
+      }
     }
   ],
   "records": [
+    {
+      "id": "7b18aa9d-36c4-410e-ba89-e4650210155d",
+      "fixture_id": 130593,
+      "vessel": "Agios Fanourios I (2016)",
+      "vessel_age": 10,
+      "vessel_category": "Modern (Scrubber)",
+      "status": "On Subs",
+      "operator": "EastMed",
+      "charterer": "Vitol",
+      "reported_time": "31 Dec 2026 08:30",
+      "publication_timestamp": "2026-12-31T10:52:25",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 464,385",
+      "tce_per_day_inc_idle": "464K/Day",
+      "tce_per_day_ex_idle": "USD 484,587",
+      "total_days": "45.52 days",
+      "rv_days": "43.76 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
+    {
+      "id": "bdec0cac-d0d2-409e-86e1-df24f358ccc6",
+      "fixture_id": 130592,
+      "vessel": "New Assurance (2018)",
+      "vessel_age": 8,
+      "vessel_category": "Modern (VLSFO)",
+      "status": "On Subs",
+      "operator": "AMCL",
+      "charterer": "ADMIC",
+      "reported_time": "30 Dec 2026 06:30",
+      "publication_timestamp": "2026-12-31T10:49:11",
+      "trade": null,
+      "load_area": "AG+RSea",
+      "sub_load_area": "AG",
+      "sub_discharge_area": "China",
+      "rate": null,
+      "rate_type": null,
+      "equivalent_ws_rate": null,
+      "rate_detail": null,
+      "actual_tce_per_day": "USD 392,971",
+      "tce_per_day_inc_idle": "392K/Day",
+      "tce_per_day_ex_idle": "USD 398,728",
+      "total_days": "45.22 days",
+      "rv_days": "44.67 days",
+      "idle_days": null,
+      "cargo_size": null,
+      "laycan_dates": null,
+      "coming_from": null,
+      "open_date": null,
+      "rate_is_estimated": false,
+      "trade_is_estimated": false,
+      "charterer_is_estimated": false,
+      "vessel_is_estimated": false,
+      "laycan_is_estimated": false
+    },
     {
       "id": "866f681d-d2d9-4f0e-b024-dc8008abaa74",
       "fixture_id": 130518,
@@ -167,7 +321,7 @@
       "vessel_category": "Modern (Scrubber)",
       "status": "On Subs",
       "operator": "HMM (Hyundai Merchant Marine)",
-      "charterer": "CNR",
+      "charterer": "ADMIC",
       "reported_time": "30 Dec 2026 07:30",
       "publication_timestamp": "2026-12-30T10:19:26",
       "trade": null,
@@ -178,9 +332,9 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 441,542",
+      "actual_tce_per_day": "USD 441,742",
       "tce_per_day_inc_idle": "441K/Day",
-      "tce_per_day_ex_idle": "USD 430,117",
+      "tce_per_day_ex_idle": "USD 430,317",
       "total_days": "45.82 days",
       "rv_days": " days",
       "idle_days": null,
@@ -340,7 +494,7 @@
       "vessel": "Maran Ariadne (2016)",
       "vessel_age": 10,
       "vessel_category": "Modern (Scrubber)",
-      "status": "On Subs",
+      "status": "Fixed",
       "operator": "Mercuria",
       "charterer": "ATC",
       "reported_time": "28 Dec 2026 15:30",
@@ -738,11 +892,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 316,717",
+      "actual_tce_per_day": "USD 316,718",
       "tce_per_day_inc_idle": "316K/Day",
       "tce_per_day_ex_idle": "USD 326,808",
       "total_days": "53.86 days",
-      "rv_days": "52.25 days",
+      "rv_days": "52.24 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -808,11 +962,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 286,611",
+      "actual_tce_per_day": "USD 286,617",
       "tce_per_day_inc_idle": "286K/Day",
-      "tce_per_day_ex_idle": "USD 309,598",
+      "tce_per_day_ex_idle": "USD 309,605",
       "total_days": "56.89 days",
-      "rv_days": "52.88 days",
+      "rv_days": "52.87 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -983,11 +1137,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 228,026",
+      "actual_tce_per_day": "USD 228,889",
       "tce_per_day_inc_idle": "228K/Day",
-      "tce_per_day_ex_idle": "USD 246,199",
+      "tce_per_day_ex_idle": "USD 232,034",
       "total_days": "49.16 days",
-      "rv_days": "45.61 days",
+      "rv_days": "48.58 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -1545,7 +1699,7 @@
       "rate_detail": null,
       "actual_tce_per_day": "USD 254,725",
       "tce_per_day_inc_idle": "254K/Day",
-      "tce_per_day_ex_idle": "USD 310,580",
+      "tce_per_day_ex_idle": "USD 310,581",
       "total_days": "28.06 days",
       "rv_days": "23.03 days",
       "idle_days": null,

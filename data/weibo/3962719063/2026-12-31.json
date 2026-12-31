@@ -3,13 +3,438 @@
   "profile_url": "https://weibo.com/u/3962719063",
   "window": "today",
   "source": "local-chromium-logged-in-paged",
-  "crawled_at_beijing": "2026/12/31 13:33:55",
+  "crawled_at_beijing": "2026/12/31 21:39:05",
   "crawled_date": "2026-12-31",
-  "harvested": 29,
-  "in24h": 23,
+  "harvested": 39,
+  "in24h": 32,
   "login_wall": false,
-  "post_count": 23,
+  "post_count": 32,
   "posts": [
+    {
+      "id": "5382294301051799",
+      "created_at": "2026-12-31T13:07:02.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/RywQK4pCv",
+      "text": "最好的人生是每隔一段时间有一个进步，偶尔有个挫折，挫折后还能进步，一步一步走的踏实走的稳定，努力了就多多少少看得到回报，日子渐渐好起来\n\n生在罗马或者少年成名发财，并不见得是好事 ，这种孩子就像新开英雄无敌三就自带天使套装和土系气系满级魔法，开始很爽，但是很快就厌烦了",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 16,
+      "comments": 31,
+      "attitudes": 258,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382262959903384",
+      "created_at": "2026-12-31T11:02:30.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ryw2bFyk0",
+      "text": "随着今天最后两块地上拍，杭州今年共计拍地66块c,成交金额990亿，十年最低，依然全国第三",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 4,
+      "comments": 6,
+      "attitudes": 186,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382262364313354",
+      "created_at": "2026-12-31T11:00:08.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ryw1ei66e",
+      "text": "潞安超区域开采被罚两亿多，底部果然利空不断",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 10,
+      "comments": 33,
+      "attitudes": 317,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382250860121530",
+      "created_at": "2026-12-31T10:14:25.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RyvIG0vCa",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5382124127388647",
+      "retweet_from": "大象观点",
+      "retweeted_status": {
+        "id": "5382124127388647",
+        "author": "大象观点",
+        "author_id": "1944375784",
+        "created_at": "2026-12-31T01:50:50.000Z",
+        "url": "https://weibo.com/1944375784/Rysqgv07J",
+        "text": "2026最后一天，一条硬核消息压轴登场——\n《中华人民共和国反间谍法实施条例》来了！严格说，条例是12月28日由李强总理签署国务院令第855号，12月30日全网发布，今天（12月31日）《人民日报》等头版刊出。6章46条，2027年2月1日正式施行。\n\n它不是突然“加码”，而是把2023年修订的反间谍法，翻译成一 ...全文",
+        "text_truncated": true,
+        "pics": [
+          "https://wx3.sinaimg.cn/mw2000/73e4d1e8ly1ikjtiked6uj20i70xcju0.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 11,
+      "comments": 16,
+      "attitudes": 105,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382250373842060",
+      "created_at": "2026-12-31T10:12:28.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RyvHTg7uI",
+      "text": "有啊，身边就有70多老头找40多50岁的[嘻嘻][嘻嘻][嘻嘻]",
+      "text_truncated": false,
+      "retweeted_status_id": "5382162509467131",
+      "retweet_from": "厦门雄少",
+      "retweeted_status": {
+        "id": "5382162509467131",
+        "author": "厦门雄少",
+        "author_id": "5945439275",
+        "created_at": "2026-12-31T04:23:21.000Z",
+        "url": "https://weibo.com/5945439275/RytqaDIPF",
+        "text": "必须有啊 厦门雄少的微博视频",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 4,
+      "comments": 12,
+      "attitudes": 91,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382249945501616",
+      "created_at": "2026-12-31T10:10:47.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RyvHcn5dK",
+      "text": "转发微博",
+      "text_truncated": false,
+      "retweeted_status_id": "5382171875344387",
+      "retweet_from": "清宁日月v",
+      "retweeted_status": {
+        "id": "5382171875344387",
+        "author": "清宁日月v",
+        "author_id": "6065607249",
+        "created_at": "2026-12-31T05:00:33.000Z",
+        "url": "https://weibo.com/6065607249/RytFhmqjN",
+        "text": "孙怡手机壳标注着“远离男人”，再见爱人，营造大女主人设，结果被爆料当天才认识的男人就睡在一起，这波“打脸”够幽默 \n\n 当时就有网友在下面评论越是这样把远离男人挂嘴边的，越爱男人。真的对男人失望的人是不会买这种手机壳的",
+        "text_truncated": false,
+        "pics": [
+          "https://wx2.sinaimg.cn/mw2000/006CuFwZgy1ikk9icwm9ej30u014sgrl.jpg",
+          "https://wx1.sinaimg.cn/mw2000/006CuFwZgy1ikjz6bi1usj30d40n8wg1.jpg",
+          "https://wx2.sinaimg.cn/mw2000/006CuFwZgy1ikjz6c16j0j30j60lpmz5.jpg",
+          "https://wx4.sinaimg.cn/mw2000/006CuFwZgy1ikk9k5mq3cj30qw18b0yk.jpg"
+        ]
+      },
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 3,
+      "comments": 8,
+      "attitudes": 77,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382212712137484",
+      "created_at": "2026-12-31T07:42:49.000Z",
+      "kind": "retweet",
+      "url": "https://weibo.com/3962719063/RyuJ98Y3y",
+      "text": "回复@套在绿铝的淡淡:O-F619突变单倍群//@套在绿铝的淡淡:F619是啥？[二哈]",
+      "text_truncated": false,
+      "retweeted_status_id": "5382171663534836",
+      "retweet_from": "挖地瓜的超级鹿鼎公",
+      "retweeted_status": {
+        "id": "5382171663534836",
+        "author": "挖地瓜的超级鹿鼎公",
+        "author_id": "3962719063",
+        "created_at": "2026-12-31T04:59:43.000Z",
+        "url": "https://weibo.com/3962719063/RytEWePzu",
+        "text": "浙江每七个人中，就有一个F-619，越国王族后裔，越王勾践也是",
+        "text_truncated": false,
+        "pics": []
+      },
+      "source": "微博网页版",
+      "reposts": 1,
+      "comments": 4,
+      "attitudes": 110,
+      "pics": [],
+      "replies_hot": [],
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
+    },
+    {
+      "id": "5382196112393860",
+      "created_at": "2026-12-31T06:36:52.000Z",
+      "kind": "long",
+      "url": "https://weibo.com/3962719063/Ryuina2KE",
+      "text": "2026年游戏仓总结\n年初1759.7万，提现50万元，（与去年年底的数据有3万左右差异，主要是当时截图是3点结束，后面港股又交易了一个小时，基数少了3万）\n\n本年结束账目资金1770.8万元，本年度盈利金额61.1万元，盈利比例3.47%\n\n上证指数下跌9.02% 本游戏仓跑赢12.49%\n\n今年最应该讲的就是两个错误，\n\n第一个是电解铝，高位虽然走了一些，但是近半仓位还看着当时的5,6PE，没有获利了结，等6月大跌，7月反弹后不但没有减仓，还建立了一个相当庞大的仓位，然后撞上期现联手大跌，被揍的满头是包，游戏仓电解铝仓位从高点下来损失260万，问题之前检讨过了，认知低是主要问题，对ETF减持不重视是第二个问题，\n\n第二个是山西煤，5月事故后看了几个月，10月份对于复产信心十足，说到底毛糙了，还好仓位不高，没有下重手，损失比例不小，金额不高\n\n今年相对做的比较好的是高抛了华能猛电，做了一波长江电力，在陕煤上吃了很多差价\n\n年底仓位\n\n电解铝一共33%仓位，大头在低成本的新疆电解铝上，云南和河南的还有一些，单股都不到6%\n\n煤炭一共17%仓位 大头还是还是破净的央企，两只山西煤分别有2%和5%\n\n火电有14%不到一点，仅一只股票，煤电联动的火电\n\n海油5%，新城4%+其他还有紫金，宝丰都是2.5%左右\n\n仙晶413个。仓位占比23.3%\n\n图一是到昨天为止的收益，图二是今天的收益，券商没有即时年度收益，只能先这样，等晚上券商结算后改成全年的，",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "HUAWEI Mate 70 Pro",
+      "reposts": 167,
+      "comments": 212,
+      "attitudes": 1485,
+      "pics": [
+        "https://wx3.sinaimg.cn/mw2000/ec324b57gy1ikk1sq76hyj20u01attax.jpg",
+        "https://wx1.sinaimg.cn/mw2000/ec324b57gy1ikk2u8av18j210i0f8n21.jpg"
+      ],
+      "replies_hot": [
+        {
+          "id": "5382208728861062",
+          "user": "思考蔗",
+          "user_id": "2213549973",
+          "created_at": "2026-12-31T07:27:00.000Z",
+          "like": 141,
+          "text": "神火22% 云铝5.5% 中孚5.5% 中煤h10% 山煤2% 潞安5% 陕能14% 海油h5% 新城4% 紫金2.5% 宝丰2.5% 现金23%",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382209101890050",
+          "user": "挖地瓜的超级鹿鼎公",
+          "user_id": "3962719063",
+          "created_at": "2026-12-31T07:28:29.000Z",
+          "like": 64,
+          "text": "怎么可能",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382208551389600",
+          "text_truncated": false
+        },
+        {
+          "id": "5382207686575849",
+          "user": "用户7767619137",
+          "user_id": "7767619137",
+          "created_at": "2026-12-31T07:22:52.000Z",
+          "like": 63,
+          "text": "猜测仅供参考",
+          "pics": [
+            "https://wx3.sinaimg.cn/large/008tG8zDly1ikk34fwy0yj30kz0jok5n.jpg",
+            "https://ss1.sinaimg.cn/large/&690"
+          ],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382228261472195",
+          "user": "知易行难慢慢来",
+          "user_id": "6232576222",
+          "created_at": "2026-12-31T08:44:37.000Z",
+          "like": 23,
+          "text": "仅供参考，希望老舅指证一下。",
+          "pics": [
+            "https://wx2.sinaimg.cn/large/006NNfMWgy1ikk5h1s33sj30vm0q84d6.jpg",
+            "https://ss1.sinaimg.cn/large/&690"
+          ],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382208119377315",
+          "user": "吕建中爱送茅台",
+          "user_id": "3824163109",
+          "created_at": "2026-12-31T07:24:35.000Z",
+          "like": 21,
+          "text": "买了老登股",
+          "pics": [
+            "https://wx1.sinaimg.cn/large/e3f01925gy1ikk35sl49nj20u01byq6f.jpg",
+            "https://ss1.sinaimg.cn/large/&690"
+          ],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382210592968906",
+          "user": "Victoria-Sophia",
+          "user_id": "7553680224",
+          "created_at": "2026-12-31T07:34:25.000Z",
+          "like": 21,
+          "text": "回复@挖地瓜的超级鹿鼎公:就是神火，神火本身就是“新疆低成本 + 云南水电 + 河南煤炭”三合一：新疆准东 80 万吨（自备坑口煤电，吨铝电费约 2700–3100 元，全球成本曲线左端），云南 90 万吨（水电），总部/煤炭在河南永城。",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382208551389600",
+          "text_truncated": false
+        },
+        {
+          "id": "5382217330065754",
+          "user": "amazingWADE1121",
+          "user_id": "2165311414",
+          "created_at": "2026-12-31T08:01:10.000Z",
+          "like": 20,
+          "text": "鹿公太稳了[点赞]神火22% 云铝5.5% 中孚5.5% 中煤h10% 山煤2% 潞安5% 陕能14% 海油h5% 新城4% 紫金2.5% 宝丰2.5% 现金23%",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382209741522571",
+          "user": "被占用的快乐小宇宙",
+          "user_id": "2664140095",
+          "created_at": "2026-12-31T07:31:02.000Z",
+          "like": 17,
+          "text": "神火新疆也有产能的",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382208551389600",
+          "text_truncated": false
+        },
+        {
+          "id": "5382227496012459",
+          "user": "你啷个恁个那个也",
+          "user_id": "7521358970",
+          "created_at": "2026-12-31T08:41:35.000Z",
+          "like": 14,
+          "text": "成绩差的别乱分析[惊恐]",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382208551389600",
+          "text_truncated": false
+        }
+      ],
+      "replies_scanned": 98,
+      "replies_pages": 3,
+      "replies_threads": 3,
+      "replies_total": 212,
+      "replies_stop": "page-limit",
+      "replies_child_gaps": [
+        "thread-limit"
+      ],
+      "replies_checked_at": "2026-12-31T13:37:22.893Z",
+      "text_before_full": "2026年游戏仓总结\n年初1759.7万，提现50万元，（与去年年底的数据有3万左右差异，主要是当时截图是3点结束，后面港股又交易了一个小时，基数少了3万）\n\n本年结束账目资金1770.8万元，本年度盈利金额61.1万元，盈利比例3.47%\n\n上证指数下跌9.02%      本游戏仓跑赢12.49%\n\n今年最应该讲的就是两个错误， ...全文",
+      "text_full": true,
+      "text_full_source": "weibo-statuses-extend",
+      "text_filled_at": "2026-12-31T13:42:57.641Z"
+    },
+    {
+      "id": "5382187574889740",
+      "created_at": "2026-12-31T06:02:57.000Z",
+      "kind": "status",
+      "url": "https://weibo.com/3962719063/Ryu4Bkw2M",
+      "text": "游戏仓今年应该不会亏了，剩下就看主仓了，春节前一点都不能跌，稍微一跌就要亏",
+      "text_truncated": false,
+      "retweeted_status_id": null,
+      "retweet_from": null,
+      "retweeted_status": null,
+      "source": "微博网页版",
+      "reposts": 3,
+      "comments": 101,
+      "attitudes": 703,
+      "pics": [],
+      "replies_hot": [
+        {
+          "id": "5382190169066973",
+          "user": "葫芦的麻麻700",
+          "user_id": "5930864064",
+          "created_at": "2026-12-31T06:13:15.000Z",
+          "like": 22,
+          "text": "今年-18% 仓位没控制好 长电卖的太早加绿铝上了 [泪] 珊妹也卖的早[泪] 神火莫名其妙的早早高位接回来  亏麻的一年[泪]",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382189152734859",
+          "user": "田富力穷",
+          "user_id": "5848669083",
+          "created_at": "2026-12-31T06:09:13.000Z",
+          "like": 17,
+          "text": "[不愧是你]2026定能安稳渡过，祝公公2027顺风顺水顺财神[嘻嘻]。",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382194906268920",
+          "user": "紫幽风001",
+          "user_id": "1773150517",
+          "created_at": "2026-12-31T06:32:05.000Z",
+          "like": 11,
+          "text": "你是我兄弟[泪]",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382190169066973",
+          "text_truncated": false
+        }
+      ],
+      "replies_scanned": 71,
+      "replies_pages": 3,
+      "replies_threads": 3,
+      "replies_total": 101,
+      "replies_stop": "page-limit",
+      "replies_child_gaps": [
+        "child-page-limit"
+      ],
+      "replies_checked_at": "2026-12-31T13:37:42.814Z"
+    },
     {
       "id": "5382171982565947",
       "created_at": "2026-12-31T05:00:59.000Z",
@@ -30,9 +455,9 @@
         "pics": []
       },
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 1,
-      "comments": 2,
-      "attitudes": 58,
+      "reposts": 2,
+      "comments": 13,
+      "attitudes": 148,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -41,7 +466,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z",
+      "replies_checked_at": "2026-12-31T13:39:05.381Z",
       "text_before_full": "回复@没有梦想成真只有破事一堆:可以开空，永不做空[嘻嘻][嘻嘻][嘻嘻][嘻嘻]//@没有梦想成真只有破事一堆:公公不是也可以做空么//@挖地瓜的超级鹿鼎公:人家可以场内平仓[允悲]//@Morphling_YHZ:国际铝空头都快被打爆了，还盆满钵满，沪铝空头确实是挣钱了，伦铝都挤仓了，要不是交易所出面，都轧空了",
       "text_full": true,
       "text_full_source": "weibo-statuses-extend",
@@ -58,9 +483,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 1,
-      "comments": 11,
-      "attitudes": 103,
+      "reposts": 6,
+      "comments": 27,
+      "attitudes": 288,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -69,7 +494,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382156752783216",
@@ -91,9 +516,9 @@
         "pics": []
       },
       "source": "HUAWEI Mate 70 Pro",
-      "reposts": 5,
-      "comments": 14,
-      "attitudes": 154,
+      "reposts": 9,
+      "comments": 15,
+      "attitudes": 230,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -102,7 +527,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382141991195424",
@@ -126,9 +551,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 5,
-      "comments": 5,
-      "attitudes": 100,
+      "reposts": 8,
+      "comments": 9,
+      "attitudes": 130,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -137,7 +562,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382141676621536",
@@ -150,9 +575,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 21,
-      "comments": 68,
-      "attitudes": 497,
+      "reposts": 25,
+      "comments": 77,
+      "attitudes": 600,
       "pics": [],
       "replies_hot": [
         {
@@ -160,7 +585,7 @@
           "user": "Morphling_YHZ",
           "user_id": "3289851851",
           "created_at": "2026-12-31T03:02:21.000Z",
-          "like": 25,
+          "like": 28,
           "text": "这不是好事，推高铜价，极有可能让美联储继续加息",
           "pics": [],
           "is_child": false,
@@ -168,27 +593,51 @@
           "text_truncated": false
         },
         {
+          "id": "5382144526386649",
+          "user": "Komiter",
+          "user_id": "6212060958",
+          "created_at": "2026-12-31T03:11:53.000Z",
+          "like": 14,
+          "text": "加啊，有本事加到 10%，我印象美国之前也加过 20% 多吧，来嘛，不破不立，赶紧加！",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382142127246468",
+          "text_truncated": false
+        },
+        {
           "id": "5382144106956686",
           "user": "行稳慢富",
           "user_id": "6561077578",
           "created_at": "2026-12-31T03:10:13.000Z",
-          "like": 11,
+          "like": 12,
           "text": "[哈哈]潜伏这么久一把回来还有多余[哈哈]",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382141895770402",
+          "user": "张叔叔来了",
+          "user_id": "7933927642",
+          "created_at": "2026-12-31T03:01:25.000Z",
+          "like": 12,
+          "text": "牛批啊，特朗普",
           "pics": [],
           "is_child": false,
           "parent_id": null,
           "text_truncated": false
         }
       ],
-      "replies_scanned": 66,
+      "replies_scanned": 71,
       "replies_pages": 3,
       "replies_threads": 3,
-      "replies_total": 68,
+      "replies_total": 77,
       "replies_stop": "page-limit",
       "replies_child_gaps": [
         "child-page-limit"
       ],
-      "replies_checked_at": "2026-12-31T05:33:04.709Z"
+      "replies_checked_at": "2026-12-31T13:38:33.751Z"
     },
     {
       "id": "5382140684140609",
@@ -201,9 +650,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 16,
-      "comments": 74,
-      "attitudes": 581,
+      "reposts": 23,
+      "comments": 81,
+      "attitudes": 757,
       "pics": [],
       "replies_hot": [
         {
@@ -211,7 +660,7 @@
           "user": "有些小帅的acer",
           "user_id": "6217939080",
           "created_at": "2026-12-31T02:57:54.000Z",
-          "like": 25,
+          "like": 30,
           "text": "美国白宫：美国总统特朗普签署公告，调整美国铜进口政策。美国将于2027年1月1日对精炼铜征收15%的关税，并将于2028年1月1日把精炼铜关税上调至30%。是这原因吧",
           "pics": [],
           "is_child": false,
@@ -219,13 +668,15 @@
           "text_truncated": false
         }
       ],
-      "replies_scanned": 69,
+      "replies_scanned": 73,
       "replies_pages": 3,
       "replies_threads": 2,
-      "replies_total": 74,
+      "replies_total": 82,
       "replies_stop": "page-limit",
-      "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:32:33.996Z"
+      "replies_child_gaps": [
+        "child-page-limit"
+      ],
+      "replies_checked_at": "2026-12-31T13:38:17.989Z"
     },
     {
       "id": "5382119280870823",
@@ -238,9 +689,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 23,
-      "comments": 72,
-      "attitudes": 577,
+      "reposts": 29,
+      "comments": 73,
+      "attitudes": 660,
       "pics": [],
       "replies_hot": [
         {
@@ -248,8 +699,20 @@
           "user": "雪中碳娃",
           "user_id": "8011049844",
           "created_at": "2026-12-31T01:39:07.000Z",
-          "like": 13,
+          "like": 14,
           "text": "沪铝还在杀，太猛了。这让我联想到了疫情期间的原油期货",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382121507783517",
+          "user": "wdlzx521",
+          "user_id": "1530480494",
+          "created_at": "2026-12-31T01:40:24.000Z",
+          "like": 12,
+          "text": "期货至少现在我觉得和基本面没关系了，纯是资金博弈加上企业套保",
           "pics": [],
           "is_child": false,
           "parent_id": null,
@@ -259,10 +722,10 @@
       "replies_scanned": 67,
       "replies_pages": 3,
       "replies_threads": 1,
-      "replies_total": 72,
+      "replies_total": 73,
       "replies_stop": "page-limit",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:32:45.099Z"
+      "replies_checked_at": "2026-12-31T13:38:43.826Z"
     },
     {
       "id": "5382117651651216",
@@ -284,9 +747,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 7,
+      "reposts": 8,
       "comments": 7,
-      "attitudes": 88,
+      "attitudes": 100,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -295,7 +758,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382117334974468",
@@ -308,9 +771,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 16,
-      "comments": 40,
-      "attitudes": 335,
+      "reposts": 18,
+      "comments": 41,
+      "attitudes": 382,
       "pics": [
         "https://wx3.sinaimg.cn/mw2000/ec324b57ly1ikjsqzu2a9j20ho0je47c.jpg"
       ],
@@ -331,13 +794,13 @@
           "text_truncated": false
         }
       ],
-      "replies_scanned": 40,
-      "replies_pages": 2,
-      "replies_threads": 2,
-      "replies_total": 40,
-      "replies_stop": "api-unavailable",
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:27.913Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382091290185322",
@@ -359,9 +822,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 51,
-      "comments": 25,
-      "attitudes": 364,
+      "reposts": 54,
+      "comments": 28,
+      "attitudes": 391,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -370,7 +833,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382090994747353",
@@ -392,9 +855,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 9,
+      "reposts": 10,
       "comments": 12,
-      "attitudes": 117,
+      "attitudes": 128,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -403,7 +866,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382090376872681",
@@ -428,9 +891,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 9,
+      "reposts": 12,
       "comments": 7,
-      "attitudes": 102,
+      "attitudes": 114,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -439,7 +902,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382084627792436",
@@ -461,9 +924,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 23,
-      "comments": 40,
-      "attitudes": 221,
+      "reposts": 26,
+      "comments": 46,
+      "attitudes": 257,
       "pics": [],
       "replies_hot": [
         {
@@ -471,7 +934,7 @@
           "user": "奶爸爱玩股",
           "user_id": "8441883735",
           "created_at": "2026-12-30T23:27:34.000Z",
-          "like": 37,
+          "like": 44,
           "text": "拿着摄像头相亲，我是男的，拒绝这种局！摆拍太明显了吧[费解]",
           "pics": [],
           "is_child": false,
@@ -479,15 +942,15 @@
           "text_truncated": false
         }
       ],
-      "replies_scanned": 40,
+      "replies_scanned": 46,
       "replies_pages": 2,
-      "replies_threads": 1,
-      "replies_total": 40,
-      "replies_stop": "cursor-exhausted",
+      "replies_threads": 0,
+      "replies_total": 46,
+      "replies_stop": "request-budget",
       "replies_child_gaps": [
-        "child-api-unavailable"
+        "request-budget"
       ],
-      "replies_checked_at": "2026-12-31T05:33:36.077Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382080201490789",
@@ -501,8 +964,8 @@
       "retweeted_status": null,
       "source": "微博网页版",
       "reposts": 0,
-      "comments": 37,
-      "attitudes": 474,
+      "comments": 38,
+      "attitudes": 514,
       "pics": [],
       "replies_hot": [
         {
@@ -542,13 +1005,13 @@
           "text_truncated": false
         }
       ],
-      "replies_scanned": 37,
-      "replies_pages": 2,
-      "replies_threads": 2,
-      "replies_total": 37,
-      "replies_stop": "api-unavailable",
+      "replies_scanned": 0,
+      "replies_pages": 0,
+      "replies_threads": 0,
+      "replies_total": null,
+      "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:47.448Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382080156139928",
@@ -573,9 +1036,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 34,
-      "comments": 15,
-      "attitudes": 258,
+      "reposts": 37,
+      "comments": 16,
+      "attitudes": 296,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -584,7 +1047,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382077979559509",
@@ -598,8 +1061,8 @@
       "retweeted_status": null,
       "source": "微博网页版",
       "reposts": 4,
-      "comments": 89,
-      "attitudes": 1381,
+      "comments": 98,
+      "attitudes": 1575,
       "pics": [],
       "replies_hot": [
         {
@@ -607,11 +1070,35 @@
           "user": "阿狸不出门噢",
           "user_id": "7199169954",
           "created_at": "2026-12-30T22:52:01.000Z",
-          "like": 62,
+          "like": 68,
           "text": "你说法治我都觉得好笑",
           "pics": [],
           "is_child": false,
           "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382083343811897",
+          "user": "挖地瓜的超级鹿鼎公",
+          "user_id": "3962719063",
+          "created_at": "2026-12-30T23:08:46.000Z",
+          "like": 25,
+          "text": "应该没有，那个案子影响太大了，所以当地看守所肯定在尺度以内，大概率还算善待",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382082264039853",
+          "text_truncated": false
+        },
+        {
+          "id": "5382107067058797",
+          "user": "琉璃行者-紫破府",
+          "user_id": "7796878363",
+          "created_at": "2026-12-31T00:43:02.000Z",
+          "like": 24,
+          "text": "托吧",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382101135264174",
           "text_truncated": false
         },
         {
@@ -627,35 +1114,11 @@
           "text_truncated": false
         },
         {
-          "id": "5382107067058797",
-          "user": "琉璃行者-紫破府",
-          "user_id": "7796878363",
-          "created_at": "2026-12-31T00:43:02.000Z",
-          "like": 18,
-          "text": "托吧",
-          "pics": [],
-          "is_child": true,
-          "parent_id": "5382101135264174",
-          "text_truncated": false
-        },
-        {
-          "id": "5382083343811897",
-          "user": "挖地瓜的超级鹿鼎公",
-          "user_id": "3962719063",
-          "created_at": "2026-12-30T23:08:46.000Z",
-          "like": 16,
-          "text": "应该没有，那个案子影响太大了，所以当地看守所肯定在尺度以内，大概率还算善待",
-          "pics": [],
-          "is_child": true,
-          "parent_id": "5382082264039853",
-          "text_truncated": false
-        },
-        {
           "id": "5382081451657818",
           "user": "用户7814000928",
           "user_id": "7814000928",
           "created_at": "2026-12-30T23:01:15.000Z",
-          "like": 15,
+          "like": 16,
           "text": "这个机制后面存在很大寻租空间",
           "pics": [],
           "is_child": false,
@@ -667,8 +1130,32 @@
           "user": "行走在黑夜里的小蚂蚁",
           "user_id": "2253554863",
           "created_at": "2026-12-30T22:50:59.000Z",
-          "like": 15,
+          "like": 16,
           "text": "这种事太多了，被爆出来的少的可怜",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382081142326452",
+          "user": "用户7838728618",
+          "user_id": "7838728618",
+          "created_at": "2026-12-30T23:00:01.000Z",
+          "like": 12,
+          "text": "我们这里最近有人派出所跳楼身亡，网上疯狂删消息，不过本地小区爹爹婆婆都知道了。没有外地媒体报道 ，应该被压住了",
+          "pics": [],
+          "is_child": false,
+          "parent_id": null,
+          "text_truncated": false
+        },
+        {
+          "id": "5382081669499575",
+          "user": "文025",
+          "user_id": "5608951859",
+          "created_at": "2026-12-30T23:02:07.000Z",
+          "like": 12,
+          "text": "让人没有安全感，不敢说话[捂嘴哭]",
           "pics": [],
           "is_child": false,
           "parent_id": null,
@@ -685,18 +1172,30 @@
           "is_child": false,
           "parent_id": null,
           "text_truncated": false
+        },
+        {
+          "id": "5382127514550962",
+          "user": "InfiniteGM_Player",
+          "user_id": "5153993894",
+          "created_at": "2026-12-31T02:04:16.000Z",
+          "like": 11,
+          "text": "在柬埔寨就好好掏心掏肺，别来丢人现眼[无聊]",
+          "pics": [],
+          "is_child": true,
+          "parent_id": "5382101135264174",
+          "text_truncated": false
         }
       ],
-      "replies_scanned": 73,
+      "replies_scanned": 79,
       "replies_pages": 3,
       "replies_threads": 3,
-      "replies_total": 89,
+      "replies_total": 98,
       "replies_stop": "page-limit",
       "replies_child_gaps": [
         "child-page-limit",
         "thread-limit"
       ],
-      "replies_checked_at": "2026-12-31T05:32:21.060Z"
+      "replies_checked_at": "2026-12-31T13:38:04.585Z"
     },
     {
       "id": "5382076591505714",
@@ -720,9 +1219,9 @@
         ]
       },
       "source": "微博网页版",
-      "reposts": 0,
-      "comments": 44,
-      "attitudes": 203,
+      "reposts": 1,
+      "comments": 53,
+      "attitudes": 260,
       "pics": [],
       "replies_hot": [
         {
@@ -730,7 +1229,7 @@
           "user": "川儿baby",
           "user_id": "2409742583",
           "created_at": "2026-12-30T22:46:45.000Z",
-          "like": 20,
+          "like": 24,
           "text": "白米混点粗粮做杂粮饭;土豆丝是主食不建议做菜;现在提倡干湿分离，吃饭不喝汤;水果最好不要随餐吃，放在餐间少量吃。来自一个悲催控糖人的第一反应[单身狗]",
           "pics": [],
           "is_child": false,
@@ -738,13 +1237,13 @@
           "text_truncated": false
         }
       ],
-      "replies_scanned": 44,
-      "replies_pages": 2,
-      "replies_threads": 1,
-      "replies_total": 44,
+      "replies_scanned": 53,
+      "replies_pages": 3,
+      "replies_threads": 2,
+      "replies_total": 53,
       "replies_stop": "cursor-exhausted",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:12.344Z"
+      "replies_checked_at": "2026-12-31T13:38:55.927Z"
     },
     {
       "id": "5382076123841029",
@@ -766,9 +1265,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 28,
+      "reposts": 31,
       "comments": 9,
-      "attitudes": 117,
+      "attitudes": 126,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -777,7 +1276,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382075238582228",
@@ -791,8 +1290,8 @@
       "retweeted_status": null,
       "source": "微博网页版",
       "reposts": 1,
-      "comments": 27,
-      "attitudes": 188,
+      "comments": 31,
+      "attitudes": 220,
       "pics": [],
       "replies_hot": [
         {
@@ -808,15 +1307,13 @@
           "text_truncated": false
         }
       ],
-      "replies_scanned": 24,
-      "replies_pages": 2,
+      "replies_scanned": 0,
+      "replies_pages": 0,
       "replies_threads": 0,
-      "replies_total": 27,
-      "replies_stop": "api-unavailable",
-      "replies_child_gaps": [
-        "request-budget"
-      ],
-      "replies_checked_at": "2026-12-31T05:33:55.290Z"
+      "replies_total": null,
+      "replies_stop": "request-budget",
+      "replies_child_gaps": [],
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382074544423937",
@@ -831,7 +1328,7 @@
       "source": "微博网页版",
       "reposts": 2,
       "comments": 17,
-      "attitudes": 330,
+      "attitudes": 361,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -840,7 +1337,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z",
+      "replies_checked_at": "2026-12-31T13:39:05.381Z",
       "text_before_full": "网络管辖权，不仅仅是该网站管理人员，还有地方的网络办以及地方权力\n\n所以很多匪夷所思的事情，就是这么产生的，为了保护地方局部利益，当地企业利益，当地名誉。\n\n还记得上次我为什么封号吧，我是比较早说大清湖畔冬云莲这件事情的人，讲的也是完全符合最顶层精神的，但是我说早了，半月谈文章还没出 ...全文",
       "text_full": true,
       "text_full_source": "weibo-statuses-extend",
@@ -866,9 +1363,9 @@
         "pics": []
       },
       "source": "微博网页版",
-      "reposts": 6,
-      "comments": 15,
-      "attitudes": 191,
+      "reposts": 7,
+      "comments": 17,
+      "attitudes": 203,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -877,7 +1374,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382069658058924",
@@ -890,9 +1387,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 9,
-      "comments": 18,
-      "attitudes": 297,
+      "reposts": 11,
+      "comments": 19,
+      "attitudes": 325,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -901,7 +1398,7 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     },
     {
       "id": "5382052987797562",
@@ -914,9 +1411,9 @@
       "retweet_from": null,
       "retweeted_status": null,
       "source": "微博网页版",
-      "reposts": 10,
+      "reposts": 11,
       "comments": 27,
-      "attitudes": 425,
+      "attitudes": 458,
       "pics": [],
       "replies_hot": [],
       "replies_scanned": 0,
@@ -925,10 +1422,10 @@
       "replies_total": null,
       "replies_stop": "request-budget",
       "replies_child_gaps": [],
-      "replies_checked_at": "2026-12-31T05:33:55.291Z"
+      "replies_checked_at": "2026-12-31T13:39:05.381Z"
     }
   ],
-  "pages": 3,
+  "pages": 4,
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary",
   "replies_policy": {

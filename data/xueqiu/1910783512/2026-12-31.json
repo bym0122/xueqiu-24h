@@ -2,17 +2,50 @@
   "user_id": "1910783512",
   "profile_url": "https://xueqiu.com/u/1910783512",
   "window": "today",
-  "posts": [],
-  "crawled_at_beijing": "2026-12-31T05:30:33.960Z",
+  "posts": [
+    {
+      "id": "423013694",
+      "created_at": "2026-12-31T07:28:57.000Z",
+      "kind": "retweet",
+      "url": "https://xueqiu.com/1910783512/423013694",
+      "text": "这里的消费，应该指的是内需。",
+      "text_truncated": false,
+      "likes": 16,
+      "comments": 9,
+      "retweets": 0,
+      "symbol": null,
+      "retweet_from": "行中衡",
+      "retweeted_status": {
+        "id": "423011109",
+        "author": "行中衡",
+        "author_id": "1553799558",
+        "created_at": "2026-12-31T07:17:13.000Z",
+        "url": "https://xueqiu.com/1553799558/423011109",
+        "text": "2027年是历史意义的一年，慢牛长牛开始第一年。要持续关心政策。以消费为中心，关注三低板块，低PB、低PE，历史股价位置低，下跌5-6年的行业板块更好。1、超过50%的A股上涨。2、消费板块进入慢牛长牛行情，成为替代红利板块的机构必配。汽车、地产等都属于消费。3、上半年关注...",
+        "text_truncated": false,
+        "pics": []
+      },
+      "author": "看好股市的新人",
+      "author_id": 1910783512,
+      "created_at_bj": "2026/12/31 15:28:57",
+      "like_count": 16,
+      "reply_count": 9,
+      "retweet_count": 0,
+      "is_retweet": true,
+      "time_before": "今天 15:28",
+      "recovered_from": "following-cross-check"
+    }
+  ],
+  "crawled_at_beijing": "2026-12-31T13:34:26.711Z",
   "crawled_date": "2026-12-31",
   "deep": false,
-  "post_count": 0,
+  "post_count": 1,
   "source": "登录态 xq-cdp(API /v4/statuses/user_timeline.json,按今天北京日期筛)",
   "stop_reason": "reached-yesterday",
   "coverage": "reached-day-boundary",
   "cross_check": {
-    "at": "2026-12-31T05:35:39.119Z",
-    "observed": 534,
+    "at": "2026-12-31T13:42:50.294Z",
+    "observed": 1129,
     "added": 0
   }
 }
