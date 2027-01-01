@@ -203,6 +203,58 @@
         ],
         "status_changes": []
       }
+    },
+    {
+      "checked_at_bj": "2027-01-01T21:35:12+08:00",
+      "api_count": 220,
+      "api_has_more": false,
+      "retained_count": 65,
+      "status_counts": {
+        "On Subs": 8,
+        "Fixed": 49,
+        "Failed": 8
+      },
+      "latest_publication_timestamp": "2026-12-31T10:52:25",
+      "comparison_file": "2027-01-01.json",
+      "delta": {
+        "baseline_available": true,
+        "new": [],
+        "updated": [
+          {
+            "id": "cd2d38d9-84b7-404f-aeb0-12c9d4f5d58b",
+            "vessel": "New Journey (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 286,973",
+                "to": "USD 287,368"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "286K/Day",
+                "to": "287K/Day"
+              }
+            }
+          },
+          {
+            "id": "19675008-86dd-4555-8462-aa28e133feda",
+            "vessel": "Delos (2019)",
+            "changes": {
+              "actual_tce_per_day": {
+                "from": "USD 217,848",
+                "to": "USD 230,366"
+              },
+              "tce_per_day_inc_idle": {
+                "from": "217K/Day",
+                "to": "230K/Day"
+              },
+              "total_days": {
+                "from": "51.32 days",
+                "to": "48.48 days"
+              }
+            }
+          }
+        ],
+        "status_changes": []
+      }
     }
   ],
   "records": [
@@ -540,11 +592,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 286,973",
-      "tce_per_day_inc_idle": "286K/Day",
-      "tce_per_day_ex_idle": "USD 327,874",
+      "actual_tce_per_day": "USD 287,368",
+      "tce_per_day_inc_idle": "287K/Day",
+      "tce_per_day_ex_idle": "USD 325,369",
       "total_days": "69.24 days",
-      "rv_days": "61.43 days",
+      "rv_days": "61.96 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
@@ -2430,11 +2482,11 @@
       "rate_type": null,
       "equivalent_ws_rate": null,
       "rate_detail": null,
-      "actual_tce_per_day": "USD 217,848",
-      "tce_per_day_inc_idle": "217K/Day",
-      "tce_per_day_ex_idle": "USD 402,006",
-      "total_days": "51.32 days",
-      "rv_days": "28.89 days",
+      "actual_tce_per_day": "USD 230,366",
+      "tce_per_day_inc_idle": "230K/Day",
+      "tce_per_day_ex_idle": "USD 445,437",
+      "total_days": "48.48 days",
+      "rv_days": "26.05 days",
       "idle_days": null,
       "cargo_size": null,
       "laycan_dates": null,
