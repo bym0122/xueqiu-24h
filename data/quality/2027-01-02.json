@@ -1,0 +1,84 @@
+{
+  "date": "2027-01-02",
+  "checked_at": "2027-01-02T14:40:33.120Z",
+  "ok": false,
+  "scope": "Retained author/stock/high-like text and API date boundaries. Raw following observations are summaries used for reconciliation, not full-text archives. No guarantee of zero platform omissions, images/OCR or all comments.",
+  "optional_sources": {
+    "tankers_international": {
+      "ok": true,
+      "record_count": 62,
+      "checked_at_bj": "2027-01-02T22:40:32+08:00",
+      "source": "Tankers International VLCC Fixture App — public/basic feed"
+    }
+  },
+  "files": [
+    {
+      "file": "data/xueqiu/9493911686/2027-01-02.json",
+      "saved_copies": 16,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/1910783512/2027-01-02.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/xueqiu/8790885129/2027-01-02.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/3962719063/2027-01-02.json",
+      "saved_copies": 19,
+      "unresolved": 1,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/weibo/4044309290/2027-01-02.json",
+      "saved_copies": 0,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "api:null"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2027-01-02_21-30.json",
+      "saved_copies": 131,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SH601872_2027-01-02_21-39.json",
+      "saved_copies": 133,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2027-01-02_21-30.json",
+      "saved_copies": 20,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    },
+    {
+      "file": "data/stock_hot/SZ000933_2027-01-02_21-39.json",
+      "saved_copies": 21,
+      "unresolved": 0,
+      "unavailable": [],
+      "stop": "reached-yesterday"
+    }
+  ],
+  "issues": [
+    "missing:data/following/2027-01-02.json",
+    "text:data/weibo/3962719063/2027-01-02.json:1",
+    "coverage:data/weibo/4044309290/2027-01-02.json:api:null"
+  ]
+}

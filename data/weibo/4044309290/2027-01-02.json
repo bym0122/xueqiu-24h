@@ -1,0 +1,23 @@
+{
+  "user_id": "4044309290",
+  "profile_url": "https://weibo.com/u/4044309290",
+  "window": "today",
+  "source": "local-chromium-logged-in-paged",
+  "crawled_at_beijing": "2027/1/2 21:34:11",
+  "crawled_date": "2027-01-02",
+  "harvested": 0,
+  "in24h": 0,
+  "login_wall": true,
+  "post_count": 0,
+  "posts": [],
+  "pages": 0,
+  "stop_reason": "api:null",
+  "coverage": "unverified",
+  "replies_policy": {
+    "min_like_exclusive": 10,
+    "pages_per_post": 3,
+    "child_threads_per_post": 3,
+    "request_budget_per_run": 40
+  },
+  "replies_requests": 0
+}
