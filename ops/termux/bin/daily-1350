@@ -97,6 +97,35 @@ fi
 
 [ "$DRY" = "0" ] && echo "$DATE" > "$STAMP"
 crawl_fail=0
+ATTEMPT="${DAILY_FIRST_ATTEMPT:-1}"
+case "$ATTEMPT" in 1|2) ;; *) log "DAILY_FIRST_ATTEMPT 只能为 1 或 2"; exit 1 ;; esac
+
+quality_ok() {
+  "$BIN/node" - "$REPO/data/quality/$DATE.json" "$DATE" <<'VERIFY'
+const fs = require('fs');
+try {
+  const q = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+  if (q.date !== process.argv[3] || q.ok !== true || !Array.isArray(q.issues) || q.issues.length !== 0) process.exit(1);
+} catch (_) { process.exit(1); }
+VERIFY
+}
+
+active_platform_cooldown() {
+  "$BIN/node" - <<'COOLDOWN'
+const fs = require('fs');
+const rows = [];
+for (const platform of ['xueqiu', 'weibo']) {
+  try {
+    const q = JSON.parse(fs.readFileSync(process.env.HOME + '/.local/share/crawl-' + platform + '-cooldown.json', 'utf8'));
+    if (['waf', 'rate-limit'].includes(q.kind) && Number.isFinite(q.until) && Date.now() < q.until) {
+      rows.push(`${platform}:${q.kind}:until=${new Date(q.until).toISOString()}`);
+    }
+  } catch (_) {}
+}
+if (rows.length) { console.log(rows.join(',')); process.exit(0); }
+process.exit(1);
+COOLDOWN
+}
 
 # ---- 1. 起浏览器（抓取全靠登录态 CDP）→ 全量抓取 → 关浏览器 ----
 BROWSER_OURS=0
@@ -108,26 +137,80 @@ stop_browser() {
 trap stop_browser EXIT
 
 if [ "$DRY" = "0" ]; then
-  log "=== 起浏览器 ==="
-  if "$BIN/xq-browser" status 2>/dev/null | grep -q "运行中"; then
-    log "浏览器已在运行，直接复用（跑完不关）"
-  elif "$BIN/xq-browser" start >> "$LOG" 2>&1; then
-    BROWSER_OURS=1
+  if cooldown=$(active_platform_cooldown 2>/dev/null); then
+    crawl_fail=1
+    log "⚠️ 平台仍在保护窗（$cooldown），本时段不启动浏览器、不访问平台"
   else
-    log "⚠️ 浏览器起不来，抓取大概率失败（看 $PREFIX/tmp/opencode/xq-browser.log）"
+    log "=== 起浏览器 ==="
+    if "$BIN/xq-browser" status 2>/dev/null | grep -q "运行中"; then
+      log "浏览器已在运行，直接复用（跑完不关）"
+    elif "$BIN/xq-browser" start >> "$LOG" 2>&1; then
+      BROWSER_OURS=1
+    else
+      log "⚠️ 浏览器起不来，抓取大概率失败（看 $PREFIX/tmp/opencode/xq-browser.log）"
+    fi
+    while [ "$ATTEMPT" -le 2 ]; do
+      crawl_fail=0
+      log "=== 第 $ATTEMPT/2 次全量抓取 $DATE（$SLOT_LABEL）==="
+      ( cd "$REPO" && bash scripts/daily.sh "$DATE" ) >> "$LOG" 2>&1 || crawl_fail=$?
+      if [ "$crawl_fail" = 2 ]; then
+        crawl_fail=1
+        log "⚠️ 抓取要求停止（登录或访问限制），本时段不重试"
+        break
+      fi
+      if [ "$crawl_fail" = "0" ] && quality_ok >> "$LOG" 2>&1; then
+        log "第 $ATTEMPT 次抓取验收通过"
+        break
+      fi
+      crawl_fail=1
+      # 明确撞到 WAF/429 时绝不能把「验收失败」当成普通缺口立即重跑。
+      if cooldown=$(active_platform_cooldown 2>/dev/null); then
+        log "⚠️ 平台已明确限流/风控（$cooldown），本时段停止重试，避免延长限制"
+        break
+      fi
+      if [ "$ATTEMPT" = "2" ]; then
+        log "⚠️ 两次抓取后仍不全：标明缺口，推送已有数据并通知 muse 基于不完整数据分析"
+        break
+      fi
+      ATTEMPT=2
+      log "首次未通过验收，先补抓一次，暂不推送、不发送分析任务"
+      # 非风控失败至少等待5分钟；明确风控已在上面直接停止。
+      wait_seconds=$("$BIN/node" - <<'WAIT'
+const fs = require('fs');
+// 非明确风控的临时失败也至少等 5 分钟再做第二轮，避免短时间重复整轮访问。
+let until = Date.now() + 300000;
+for (const platform of ['xueqiu', 'weibo']) {
+  try {
+    const q = JSON.parse(fs.readFileSync(process.env.HOME + '/.local/share/crawl-' + platform + '-cooldown.json', 'utf8'));
+    if (['waf','rate-limit'].includes(q.kind) && Number.isFinite(q.until)) until = Math.max(until, q.until);
+  } catch (_) {}
+}
+console.log(Math.max(300, Math.ceil((until - Date.now()) / 1000)));
+WAIT
+      )
+      log "补抓前等待 ${wait_seconds} 秒（含必要冷却）"
+      # 只重启本任务自己启动的浏览器，避免第二轮再次使用失去响应的页面。
+      restart_browser=$BROWSER_OURS
+      if [ "$restart_browser" = 1 ]; then
+        stop_browser
+        BROWSER_OURS=0
+      fi
+      "$BIN/sleep" "$wait_seconds"
+      if [ "$restart_browser" = 1 ]; then
+        if "$BIN/xq-browser" status 2>/dev/null | grep -q '运行中'; then
+          log "复用等待期间已启动的浏览器"
+        elif "$BIN/xq-browser" start >> "$LOG" 2>&1; then
+          BROWSER_OURS=1
+        else
+          log "⚠️ 补抓前浏览器启动失败"
+          break
+        fi
+      fi
+    done
+    stop_browser
+    BROWSER_OURS=0
   fi
-  log "=== 开始全量抓取 $DATE（$SLOT_LABEL）==="
-  ( cd "$REPO" && bash scripts/daily.sh "$DATE" ) >> "$LOG" 2>&1 || crawl_fail=1
-  if [ "$crawl_fail" = "0" ]; then log "抓取完成"; else log "⚠️ 抓取有步骤失败（详见日志），继续推已抓到的部分"; fi
-  stop_browser
-  BROWSER_OURS=0
-
-  # 抓取失败就别把当天锁死：清掉印章，让 15 分钟后的那一轮再试一次
-  # （窗口到 13:45 为止，过时不再自动启动或补跑）
-  if [ "$crawl_fail" != "0" ]; then
-    rm -f "$STAMP"
-    log "已清掉当天印章，下一轮（窗口内）会重试"
-  fi
+  # 同一时段最多两次，不再清掉印章触发第三次。
 fi
 
 # ---- 2. 提交 + 推送 ----

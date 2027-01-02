@@ -131,6 +131,51 @@ const post = (id, time = dayStart + 1000) => ({ id, created_at: time, user_id: 1
   assert.equal(wb.today[0].replies_hot.length, 1);
   assert.equal(wb.today[0].replies_hot[0].text, '高赞子回复');
   assert.equal(wb.today[0].replies_hot[0].parent_id, '10');
+  // A timeline timeout is not a login wall or a successful empty day.
+  let attempts = 0;
+  const timedOut = await vm.runInNewContext(wt.expression, {
+    AbortSignal, setTimeout: fn => fn(),
+    fetch: async (url, options) => {
+      attempts++;
+      assert(options.signal instanceof AbortSignal);
+      throw new DOMException('request stalled', 'TimeoutError');
+    },
+  });
+  assert.equal(attempts, 3);
+  assert.equal(timedOut.stop, 'page-1:request-timeout');
+  // Exercise the CLI's real socket lifecycle without a browser or disk writes.
+  for (const [mode, reason] of [['connect', 'connect: timeout'], ['freeze', 'Page.enable: timeout'],
+    ['disconnect', 'Page.enable: disconnected'], ['error', 'Page.enable: rejected']]) {
+    let closed = false, message = '';
+    class FakeSocket {
+      static OPEN = 1;
+      readyState = 1;
+      constructor() { if (mode !== 'connect') queueMicrotask(() => this.onopen()); }
+      send(raw) {
+        if (mode === 'disconnect') this.onclose();
+        if (mode === 'error') this.onmessage({ data: JSON.stringify({ id: JSON.parse(raw).id, error: { message: 'rejected' } }) });
+      }
+      close() { closed = true; }
+    }
+    const cli = { argv: ['node', 'crawler', '1'], env: {} };
+    await vm.runInNewContext(weiboSource, {
+      process: cli, __dirname, WebSocket: FakeSocket, AbortSignal, queueMicrotask,
+      require: name => name === './access_cooldown' ? { assertReady() {}, recordBlock() {} } : require(name),
+      fetch: async () => ({ json: async () => [{ type: 'page' }] }),
+      console: { error: s => { message = s; } },
+      setTimeout: fn => setTimeout(fn, 5), clearTimeout,
+    });
+    assert.equal(cli.exitCode, 1);
+    assert(closed && message.includes(reason), `${mode}: ${message}`);
+  }
+  for (const [status, body] of [[200, '{"ok":-100}'], [401, ''], [429, '']]) {
+    let calls = 0;
+    await assert.rejects(vm.runInNewContext(wt.expression, {
+      AbortSignal, setTimeout: fn => fn(),
+      fetch: async () => { calls++; return { status, text: async () => body }; },
+    }), /WEIBO_STOP|CRAWL_ACCESS/);
+    assert.equal(calls, 1);
+  }
   let blockedCalls = 0;
   await assert.rejects(() => vm.runInNewContext(at.expression, {
     fetch: async () => { blockedCalls++; return { status: 403, text: async () => '<html>Denied</html>' }; },

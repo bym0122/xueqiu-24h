@@ -24,15 +24,42 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
 
 (async () => {
   assertReady('weibo');
-  const list = await (await fetch(`${CDP}/json/list`)).json();
+  const list = await (await fetch(`${CDP}/json/list`, { signal: AbortSignal.timeout(10000) })).json();
   const page = list.find((t) => t.type === "page");
   if (!page) throw new Error("没有页面，先 xq-browser start");
   const ws = new WebSocket(page.webSocketDebuggerUrl);
-  let id = 0; const pend = new Map();
-  const send = (m, p) => new Promise((r) => { const mid = ++id; pend.set(mid, r); ws.send(JSON.stringify({ id: mid, method: m, params: p || {} })); });
-  ws.onmessage = (e) => { const m = JSON.parse(e.data); if (m.id && pend.has(m.id)) { pend.get(m.id)(m.result); pend.delete(m.id); } };
-  await new Promise((r) => (ws.onopen = r));
+  // Commands are serial. Reset the idle deadline only on our own request progress,
+  // so long timelines keep working but a frozen renderer cannot hold the job.
+  let id = 0, pending, timer, stage = 'connect';
+  const fail = reason => pending?.reject(new Error(`CDP ${stage}: ${reason}`));
+  const arm = ms => {
+    clearTimeout(timer);
+    timer = setTimeout(() => fail('timeout'), ms);
+  };
+  const wait = (label, start) => new Promise((resolve, reject) => {
+    stage = label;
+    pending = { resolve, reject };
+    arm(label === 'connect' ? 10000 : 45000);
+    start();
+  }).finally(() => { clearTimeout(timer); pending = null; });
+  const send = (method, params = {}, label = method) => wait(label, () => {
+    if (ws.readyState !== WebSocket.OPEN) return fail('not connected');
+    ws.send(JSON.stringify({ id: ++id, method, params }));
+  });
+  ws.onerror = () => fail('socket error');
+  ws.onclose = () => fail('disconnected');
+  ws.onmessage = e => {
+    if (!pending) return;
+    const m = JSON.parse(e.data);
+    if (m.method === 'Runtime.bindingCalled' && m.params.name === '__weiboCrawlProgress') {
+      arm(45000);
+    } else if (m.id === id) {
+      if (m.error) fail(m.error.message);
+      else pending.resolve(m.result);
+    }
+  };
   try {
+    await wait('connect', () => { ws.onopen = () => pending?.resolve(); });
     // 先切到微博域名（cookie 分域，停在雪球页看不到 SUBP），再确认登录态
     await send("Page.enable");
     await send("Page.navigate", { url: "https://m.weibo.cn/" });
@@ -43,6 +70,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
       process.exit(2);
     }
 
+    await send('Runtime.addBinding', { name: '__weiboCrawlProgress' });
     let repliesRemaining = REPLIES_BUDGET;
     for (const uid of uids) {
       const expression = `(async () => {
@@ -68,16 +96,24 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
           let j = null;
           for (let t = 0; t < 3; t++) {
             try {
+              globalThis.__weiboCrawlProgress?.('timeline');
               await requestPace();
-              const r = await fetch(url, { headers: hdr, credentials: 'include' });
+              const r = await fetch(url, { headers: hdr, credentials: 'include', signal: AbortSignal.timeout(15000) });
               const raw = await r.text();
               checkAccess(r, raw);
+              if ([401, 418, 432].includes(r.status)) throw new Error('WEIBO_STOP HTTP ' + r.status);
+              if (r.status >= 400) throw new Error('HTTP ' + r.status);
               j = JSON.parse(raw);
-              if (j && j.ok) break;
-            } catch (e) { if (String(e).includes('CRAWL_ACCESS ')) throw e; err = String(e); }
-            await new Promise((s) => setTimeout(s, [4000, 10000][t] || 10000));
+              if (j?.ok === -100 || !j?.ok && /请先登录|请登录|频繁|访问受限/.test(j?.msg || '')) throw new Error('WEIBO_STOP API restricted');
+              if (j?.ok === 1 && Array.isArray(j.data?.cards)) { err = null; break; }
+              err = 'api:' + (j?.code ?? j?.ok ?? 'null');
+            } catch (e) {
+              if (/CRAWL_ACCESS |WEIBO_STOP /.test(String(e))) throw e;
+              err = e.name === 'SyntaxError' ? 'invalid-json' : e.name === 'TimeoutError' ? 'request-timeout' : e.message;
+            }
+            if (t < 2) await new Promise((s) => setTimeout(s, [4000, 10000][t]));
           }
-          if (!j || !j.ok) { stop = 'api:' + JSON.stringify(j && (j.msg || j.code)).slice(0, 40); break; }
+          if (err) { stop = 'page-' + (pages + 1) + ':' + err; break; }
           const info = (j.data && j.data.cardlistInfo) || {};
           const cards = (j.data && j.data.cards) || [];
           let minMs = Infinity, added = 0;
@@ -129,6 +165,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
           .sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
         ${collectWeiboReplies.toString()}
         const replies = stop === 'reached-yesterday' ? await collectWeiboReplies(items, async url => {
+          globalThis.__weiboCrawlProgress?.('comments');
           await requestPace();
           const r = await fetch(url, { headers: hdr, credentials: 'include', signal: AbortSignal.timeout(12000) });
           const raw = await r.text();
@@ -146,7 +183,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         for (const item of items) Object.assign(item, replies?.results[item.id] || { replies_stop: 'timeline-incomplete' });
         return { ok: true, pages, stop, err, fetched: all.size, today: items, replies_requests: replies?.requests || 0, replies_halted: replies?.halted || null };
       })()`;
-      const res = await send("Runtime.evaluate", { expression, returnByValue: true, awaitPromise: true });
+      const res = await send('Runtime.evaluate', { expression, returnByValue: true, awaitPromise: true }, `uid=${uid}`);
       throwIfException(res);
       const v = res && res.result ? res.result.value : null;
       if (!v || !v.ok) throw new Error(`[${uid}] failed: ` + JSON.stringify(res).slice(0, 600));
@@ -165,7 +202,7 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
         crawled_date: today,
         harvested: v.fetched,
         in24h: v.today.length,
-        login_wall: v.fetched === 0,
+        login_wall: false, // 网络失败或空页不是登录失效的证据
         post_count: v.today.length,
         posts: v.today,
         pages: v.pages,
@@ -186,17 +223,24 @@ if (!uids.length) { console.log("用法: node scripts/crawl_weibo_today.js <uid>
           }
           rec.posts = [...byId.values()].sort((a, b) => String(b.created_at).localeCompare(String(a.created_at)));
           rec.post_count = rec.posts.length;
-        } catch (e) { console.error("[warn] 合并失败: " + e.message); }
+        } catch (e) { throw new Error(`[${uid}] 保留旧文件，合并失败: ${e.message}`); }
       }
-      fs.writeFileSync(file, JSON.stringify(rec, null, 2), "utf8");
+      const tmp = `${file}.${process.pid}.tmp`;
+      fs.writeFileSync(tmp, JSON.stringify(rec, null, 2), 'utf8');
+      fs.renameSync(tmp, file);
       if (v.stop !== 'reached-yesterday') process.exitCode = 1;
       console.log(JSON.stringify({ uid, file, pages: v.pages, stop: v.stop, fetched: v.fetched, today: v.today.length, merged: rec.post_count,
         replies: rec.posts.reduce((n, p) => n + (p.replies_hot?.length || 0), 0), replies_requests: v.replies_requests }));
       if (v.replies_halted) {
         recordBlock('weibo', v.replies_halted);
         console.warn(`[weibo] 评论抓取中止：${v.replies_halted}`);
+        process.exitCode = 2;
         break;
       }
     }
   } finally { ws.close(); }
-})().catch((e) => { recordBlock('weibo', e.message); console.error("ERR: " + e.message); process.exitCode = 1; });
+})().catch(e => {
+  recordBlock('weibo', e.message);
+  console.error('ERR: ' + e.message);
+  process.exitCode = /CRAWL_ACCESS |WEIBO_STOP |cooling down/.test(e.message) ? 2 : 1;
+});

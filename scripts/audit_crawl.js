@@ -47,6 +47,10 @@ if (require.main === module) {
   const date = process.argv[2];
   if (!/^\d{4}-\d{2}-\d{2}$/.test(date || '')) throw new Error('Pass YYYY-MM-DD');
   const report = audit(date);
+  if (process.env.CRAWL_FAILURE) {
+    report.issues.push(process.env.CRAWL_FAILURE);
+    report.ok = false;
+  }
   const dir = path.join(ROOT, 'data/quality'); fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, `${date}.json`), JSON.stringify(report, null, 2));
   console.log(JSON.stringify(report, null, 2));
